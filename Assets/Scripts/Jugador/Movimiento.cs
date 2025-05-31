@@ -1,18 +1,32 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class Movimiento : MonoBehaviour
 {
-    // Start is called before the first frame update
+    [SerializeField] private float walkSpeed;
+
+    private Vector3 movment;
+    private CharacterController controller;
+    
     void Start()
     {
-        
+        controller = GetComponent<CharacterController>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+        MovementInputs();
+        MovePlayer();
+    }
+
+    private void MovementInputs()
+    {
+        movment = new Vector3(Input.GetAxisRaw("Horizontal"),0,Input.GetAxisRaw("Vertical"));
+    }
+    private void MovePlayer()
+    {
+        controller.Move(movment * walkSpeed * Time.deltaTime);
     }
 }
