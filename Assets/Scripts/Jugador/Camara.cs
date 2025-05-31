@@ -29,6 +29,7 @@ public class Camara : MonoBehaviour
     void Update()
     {
         WheelInputs();
+        ApplyZoom();
         MoveCamera();
     }
 
@@ -40,6 +41,9 @@ public class Camara : MonoBehaviour
     private void WheelInputs()
     {
        scrollWheel = Input.GetAxis("Mouse ScrollWheel");
+    }
+    private void ApplyZoom()
+    {
         if (scrollWheel != 0)
         {
             cam.orthographicSize -= scrollWheel;
@@ -53,5 +57,4 @@ public class Camara : MonoBehaviour
             }
         }
     }
-
 }
