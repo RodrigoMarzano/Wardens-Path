@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Movimiento : MonoBehaviour
+public class MovimientoJugador : MonoBehaviour
 {
     [SerializeField] private float walkSpeed;
 

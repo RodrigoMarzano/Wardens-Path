@@ -419,7 +419,7 @@ GameObject:
   - component: {fileID: 8810852274665755035}
   - component: {fileID: 1973396668641124471}
   m_Layer: 6
-  m_Name: character-male-f
+  m_Name: Jugador
   m_TagString: Jugador
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
