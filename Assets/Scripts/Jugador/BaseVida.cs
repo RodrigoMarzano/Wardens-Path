@@ -4,13 +4,17 @@ using UnityEngine;
 
 public class BaseVida : MonoBehaviour
 {
-    void Start()
-    {
-        
-    }
 
-    void Update()
+    [SerializeField] private float vida;
+
+    private void Update()
     {
-        
+        Debug.Log("vida = " + vida);
+    }
+    public void PerderVida(float danio)
+    {
+        vida -= danio;
+        if (vida <= 0) 
+            vida = 0;
     }
 }
