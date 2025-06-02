@@ -9,7 +9,7 @@ public class BaseVida : MonoBehaviour
 
     private void Update()
     {
-        Debug.Log("vida = " + vida);
+        //Debug.Log("vida = " + vida);
     }
     public void PerderVida(float danio)
     {
