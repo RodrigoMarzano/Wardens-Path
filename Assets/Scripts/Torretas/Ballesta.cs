@@ -1,13 +1,10 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(AudioSource))]
 public class Ballesta : MonoBehaviour
 {
     [Header("Configuración")]
-    public float detectionRange = 10f;
-    public float viewAngle = 90f;
     public float bulletSpeed = 20f;
     public float timeBetweenShots = 1.5f;
 
@@ -15,14 +12,14 @@ public class Ballesta : MonoBehaviour
     public GameObject bulletPrefab;
     public Transform shootPoint;
 
+    [Header("Zona de detección")]
+    public Collider detectionZone;
+
     [Header("Efectos")]
     public AudioClip shootSound;
     private AudioSource audioSource;
 
-    [Header("Debug")]
-    public Color gizmoColor = new Color(1f, 0.5f, 0f, 0.25f);
-
-    private List<Transform> enemiesInRange = new List<Transform>();
+    private Transform targetEnemy;
     private float lastShotTime = -Mathf.Infinity;
     private Animator animator;
     private bool isShooting = false;
@@ -31,56 +28,35 @@ public class Ballesta : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         audioSource = GetComponent<AudioSource>();
+
+        
+        if (detectionZone == null)
+            Debug.LogError("Falta asignar la zona de detección.");
     }
 
     void Update()
     {
-        if (isShooting) return;
+        if (isShooting || targetEnemy == null) return;
 
-        enemiesInRange.RemoveAll(e => e == null);
-
-        if (enemiesInRange.Count == 0)
-        {
-            if (animator != null)
-                animator.SetTrigger("Idle");
-            return;
-        }
-
-        Transform target = enemiesInRange[0];
-        if (target == null) return;
-
-        Vector3 directionToTarget = (target.position - transform.position).normalized;
-
-        // Girar solo en el eje Y
-        Vector3 lookDirection = directionToTarget;
-        lookDirection.y = 0f;
-        Quaternion targetRotation = Quaternion.LookRotation(lookDirection);
+        
+        Vector3 directionToTarget = (targetEnemy.position - transform.position).normalized;
+        directionToTarget.y = 0f;
+        Quaternion targetRotation = Quaternion.LookRotation(directionToTarget);
         transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 5f * Time.deltaTime);
 
-        float distanceToTarget = Vector3.Distance(transform.position, target.position);
-        float angleToTarget = Vector3.Angle(transform.forward, directionToTarget);
-
-        if (distanceToTarget <= detectionRange && angleToTarget <= viewAngle * 0.5f)
+        
+        if (Time.time >= lastShotTime + timeBetweenShots)
         {
-            if (Time.time >= lastShotTime + timeBetweenShots)
-            {
-                StartCoroutine(ShootRoutine(target));
-            }
-        }
-        else
-        {
-            if (animator != null)
-                animator.SetTrigger("Idle");
+            StartCoroutine(ShootRoutine(targetEnemy));
         }
     }
 
     IEnumerator ShootRoutine(Transform target)
     {
         isShooting = true;
-        if (animator != null)
-            animator.SetTrigger("Shoot");
+        if (animator != null) animator.SetTrigger("Shoot");
 
-        yield return new WaitForSeconds(0.5f); // espera animación de preparación
+        yield return new WaitForSeconds(0.5f);
 
         PlaySound(shootSound);
 
@@ -92,34 +68,24 @@ public class Ballesta : MonoBehaviour
             rb.velocity = shootDir * bulletSpeed;
         }
 
-        Destroy(bullet, 5f); // limpiar la bala luego de un tiempo
+        Destroy(bullet, 5f);
         lastShotTime = Time.time;
         isShooting = false;
     }
 
-    private void OnCollisionEnter(Collision collision)
+    private void OnTriggerEnter(Collider other)
     {
-        if (collision.gameObject.CompareTag("Enemigo"))
+        if (other.CompareTag("Enemigo"))
         {
-
-            Debug.Log("Choco");
-
-            Transform enemy = collision.transform;
-            if (!enemiesInRange.Contains(enemy))
-            {
-                enemiesInRange.Add(enemy);
-            }
+            targetEnemy = other.transform;
         }
     }
 
-
-    private void OnCollisionExit(Collision collision)
+    private void OnTriggerExit(Collider other)
     {
-        if (collision.gameObject.CompareTag("Enemigo"))
+        if (other.CompareTag("Enemigo"))
         {
-
-            Transform enemy = collision.transform;
-            enemiesInRange.Remove(enemy);
+            targetEnemy = null;
         }
     }
 
@@ -129,29 +95,5 @@ public class Ballesta : MonoBehaviour
         {
             audioSource.PlayOneShot(clip);
         }
-    }
-
-    // Función futura para aplicar daño
-    void ApplyDamage(GameObject enemy)
-    {
-        // TODO: implementar sistema de daño aquí
-    }
-
-    // Dibuja el rango de visión en escena
-    private void OnDrawGizmosSelected()
-    {
-        Gizmos.color = gizmoColor;
-        Gizmos.DrawWireSphere(transform.position, detectionRange);
-
-        // Ángulo de visión (solo como referencia)
-        Vector3 forward = transform.forward * detectionRange;
-        Quaternion leftRotation = Quaternion.Euler(0, -viewAngle * 0.5f, 0);
-        Quaternion rightRotation = Quaternion.Euler(0, viewAngle * 0.5f, 0);
-        Vector3 left = leftRotation * forward;
-        Vector3 right = rightRotation * forward;
-
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawRay(transform.position, left);
-        Gizmos.DrawRay(transform.position, right);
     }
 }
