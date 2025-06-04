@@ -182,3 +182,416 @@ Received Import Request.
 Start importing Assets/Prefabs/Base.prefab using Guid(596e439e0b6f9ef4f9d29c1b62b67cca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7db727f5b7e9cd9cec9e45ebac424f11') in 0.859012 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 2493.385074 seconds.
+  path: Assets/Assets/Building/Hexagonal/path
+  artifactKey: Guid(098abaec09b62f14ea25043e7e5c9d3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/path using Guid(098abaec09b62f14ea25043e7e5c9d3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d1b723b31b921067ff0bb842e208b6e') in 0.042757 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2762.609332 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration
+  artifactKey: Guid(452041a339ad9714fa390be4276794b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration using Guid(452041a339ad9714fa390be4276794b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '73b09d7dcc67bb6a54ff49f629c3ff1e') in 0.009135 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.388070 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props
+  artifactKey: Guid(9c8f592e1af09f94ebf3cf27da7dcad4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props using Guid(9c8f592e1af09f94ebf3cf27da7dcad4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '09df49cf94bb4578d81d183e9a457480') in 0.011893 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.107221 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/barrel.fbx
+  artifactKey: Guid(d3a20e25b799307439a064c1e4124328) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/barrel.fbx using Guid(d3a20e25b799307439a064c1e4124328) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '376244a42a916f2c95fe9fcff98cdeb2') in 1.199046 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_yellow.fbx
+  artifactKey: Guid(ace5a038004e47747aa9690908593b7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_yellow.fbx using Guid(ace5a038004e47747aa9690908593b7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39626df12496fc19e7d63c3e1421e2ec') in 0.154725 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/crate_B_small.fbx
+  artifactKey: Guid(460b43667b5e06b429d7eac8f9ab42d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/crate_B_small.fbx using Guid(460b43667b5e06b429d7eac8f9ab42d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eb2d1a5187a2671d76b52ec442837bba') in 0.083632 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_blue.fbx
+  artifactKey: Guid(2a86d358103d1d940bdb0bb8278756cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_blue.fbx using Guid(2a86d358103d1d940bdb0bb8278756cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e7e1c2d568705a97ed6eef0569baa64') in 0.079707 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_red.fbx
+  artifactKey: Guid(095ddea710644254585e8f506d7a7e30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_red.fbx using Guid(095ddea710644254585e8f506d7a7e30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82e3cf82aa0da4447149e83ebb683411') in 0.079570 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_green.fbx
+  artifactKey: Guid(f9dfc86240cbf1c489a9d2b5094dd054) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/flag_green.fbx using Guid(f9dfc86240cbf1c489a9d2b5094dd054) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed90e9bfeec55adb64196cb97516346c') in 0.084876 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/bucket_empty.fbx
+  artifactKey: Guid(dcdea170648e8e54fb5f892fa84d2ab3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/bucket_empty.fbx using Guid(dcdea170648e8e54fb5f892fa84d2ab3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b1a59ae4cf29d0d66e5ce4891b126997') in 0.082863 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/crate_long_C.fbx
+  artifactKey: Guid(0d215607b7e76a447aaf1282759577fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/crate_long_C.fbx using Guid(0d215607b7e76a447aaf1282759577fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a921441a2ff19a616d1a2f00ee47fe2') in 0.085166 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.554635 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/ladder.fbx
+  artifactKey: Guid(c0a9c9e4776fd944d894ee7c6021c84c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/ladder.fbx using Guid(c0a9c9e4776fd944d894ee7c6021c84c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '114c0f090085faefb4e767a803249968') in 0.091226 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.139042 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/resource_stone.fbx
+  artifactKey: Guid(db66c81a1e10dac4db9dd4871cf5cf70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/resource_stone.fbx using Guid(db66c81a1e10dac4db9dd4871cf5cf70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '17faf1b4e11a53aaabb7f838b02d3c93') in 0.054225 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/tent.fbx
+  artifactKey: Guid(1245a5930cf8c4347900922aef749911) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/tent.fbx using Guid(1245a5930cf8c4347900922aef749911) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6e05725f8fdce7ad7824c46be2b63d6d') in 0.082185 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/props/weaponrack.fbx
+  artifactKey: Guid(fdc9055d7f6ddd34693a5a39e3dc07bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/props/weaponrack.fbx using Guid(fdc9055d7f6ddd34693a5a39e3dc07bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc5394b111d18ea74f6fb4dbca469925') in 0.082219 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 3.010179 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature
+  artifactKey: Guid(525d14716e2e6044db44d56061c140cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature using Guid(525d14716e2e6044db44d56061c140cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '080bff7f18cb591c5c19084e98872a49') in 0.001228 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.663182 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/cloud_big.fbx
+  artifactKey: Guid(45ea0bbeffba9c64680084af866a0118) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/cloud_big.fbx using Guid(45ea0bbeffba9c64680084af866a0118) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4912185ad950df5f5c6b6a8f426ca0d3') in 0.082860 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hill_single_A.fbx
+  artifactKey: Guid(e0a465f9ba26c104990befa87ecd7d20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hill_single_A.fbx using Guid(e0a465f9ba26c104990befa87ecd7d20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'badc7ce71d0eaa862c3b782ba35c31bd') in 0.078838 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_A.fbx
+  artifactKey: Guid(e5a4769962c1cba43a0b10a2857db098) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_A.fbx using Guid(e5a4769962c1cba43a0b10a2857db098) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '034ecb1578c15193a29eb71b370e9de8') in 0.072483 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000449 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_B.fbx
+  artifactKey: Guid(7bc8a4a85a2d3d84d95abff1c341dded) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_B.fbx using Guid(7bc8a4a85a2d3d84d95abff1c341dded) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b55db95e2b05c53623a262a3628c478e') in 0.082738 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hills_C_trees.fbx
+  artifactKey: Guid(c4bba3336524cc149b77691e588c2254) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hills_C_trees.fbx using Guid(c4bba3336524cc149b77691e588c2254) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8665d6a0192b25117f93e171c7f276ab') in 0.075337 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hills_C.fbx
+  artifactKey: Guid(c7dd881b12f6494418b90c73455d7b18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hills_C.fbx using Guid(c7dd881b12f6494418b90c73455d7b18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe108f7c6eeec8387e3ccb5d96fd15fc') in 0.080727 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hills_A_trees.fbx
+  artifactKey: Guid(b6db97599472165448f504e1d2210d12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hills_A_trees.fbx using Guid(b6db97599472165448f504e1d2210d12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd919a888f75406585644953a8e9f7992') in 0.081084 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hill_single_C.fbx
+  artifactKey: Guid(9565dd7651d43fa4486c79eff0d53f88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/hill_single_C.fbx using Guid(9565dd7651d43fa4486c79eff0d53f88) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ae77a4d834ea201a088328ddcbb23e3') in 0.070410 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.640370 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_B_grass_trees.fbx
+  artifactKey: Guid(9a2755585db92214e9f42fb5976c7c10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_B_grass_trees.fbx using Guid(9a2755585db92214e9f42fb5976c7c10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e4a69a2c6f1dcb15d87b4ffe4f977256') in 0.072658 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_C_grass_trees.fbx
+  artifactKey: Guid(25bf202098d95b2489156da9d7b32eed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/mountain_C_grass_trees.fbx using Guid(25bf202098d95b2489156da9d7b32eed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '477a1436d2f8d918fdc440e59a97e347') in 0.079668 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/rock_single_C.fbx
+  artifactKey: Guid(eb17c48897c2640458d51b340d39cf2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/rock_single_C.fbx using Guid(eb17c48897c2640458d51b340d39cf2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a62a1425aed779631cce0437445f996c') in 0.075277 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/rock_single_A.fbx
+  artifactKey: Guid(19dde824592c8df469a2f82252bf3a8f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/rock_single_A.fbx using Guid(19dde824592c8df469a2f82252bf3a8f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3437d50ee5cb9c547b0fb210048eb2b') in 0.078465 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.292174 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/rock_single_E.fbx
+  artifactKey: Guid(339d084c78f2143429657742193dd561) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/rock_single_E.fbx using Guid(339d084c78f2143429657742193dd561) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c5d4841c9b5ddc5819200b1cd3ab847') in 0.059662 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/tree_single_B.fbx
+  artifactKey: Guid(cea14f8f415982d43ae41f18e43fd3bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/tree_single_B.fbx using Guid(cea14f8f415982d43ae41f18e43fd3bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '13db5c6ff27c414dc0e0a2e8d6404333') in 0.083007 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_A_cut.fbx
+  artifactKey: Guid(2ae01c13ba3e35e4c837c9d9c9f2e893) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_A_cut.fbx using Guid(2ae01c13ba3e35e4c837c9d9c9f2e893) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '706db0bc04c4cb26d08fc941db22d8c8') in 0.077601 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_A_large.fbx
+  artifactKey: Guid(b5ef5b057fab7f443ac3ec9bf936e2fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_A_large.fbx using Guid(b5ef5b057fab7f443ac3ec9bf936e2fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4c5f1707daec68df3e1e71b75fa4d2a9') in 0.080551 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_A_small.fbx
+  artifactKey: Guid(ce99c1eb929cf0145b4e734c00470d37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_A_small.fbx using Guid(ce99c1eb929cf0145b4e734c00470d37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7d065c3a01d9fa931f32e6decf68f8a1') in 0.083471 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_B_medium.fbx
+  artifactKey: Guid(c1d3dfba9f6a47e48a3490a2b4c40050) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_B_medium.fbx using Guid(c1d3dfba9f6a47e48a3490a2b4c40050) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a0be8ad760291b86f95a8ebb8e77c17f') in 0.085541 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.292665 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_B_small.fbx
+  artifactKey: Guid(55e5e10eae7a1634f89df43d688616ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/trees_B_small.fbx using Guid(55e5e10eae7a1634f89df43d688616ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fcb0da0eb5a0c4eb939e27efd54f8010') in 0.063389 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/waterplant_A.fbx
+  artifactKey: Guid(ed1073b137e3dc745af8aa2739b0707b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/decoration/nature/waterplant_A.fbx using Guid(ed1073b137e3dc745af8aa2739b0707b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7c38e7312579488a7cb1cd8d2e8e2a81') in 0.088542 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 16.778506 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green
+  artifactKey: Guid(d345401d6ea50c24f8960bad625d511a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green using Guid(d345401d6ea50c24f8960bad625d511a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa5ba4ac956f9c9cb35448e4d8a2abfa') in 0.001504 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.266369 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_archeryrange_green.fbx
+  artifactKey: Guid(20203052fe1b19f4e8bf6ebf5617ccd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_archeryrange_green.fbx using Guid(20203052fe1b19f4e8bf6ebf5617ccd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '850f95cce5634a6c1e143a26fc617b5e') in 0.057575 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_catapult_green.fbx
+  artifactKey: Guid(c80e93835569e444c8db8820ab4c632b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_catapult_green.fbx using Guid(c80e93835569e444c8db8820ab4c632b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '966a006841c23134c739a7cacfb017d0') in 0.132509 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_B_green.fbx
+  artifactKey: Guid(b0402827d86dab346a8ddaac00573fe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_B_green.fbx using Guid(b0402827d86dab346a8ddaac00573fe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02c58fa62b2eb43016a20cab6b684c37') in 0.104883 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tavern_green.fbx
+  artifactKey: Guid(01cb886c26f35c84f8f8b9632f72905b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tavern_green.fbx using Guid(01cb886c26f35c84f8f8b9632f72905b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0684d3564055bb1f0e9953b13a9804ab') in 0.057572 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_base_green.fbx
+  artifactKey: Guid(bfa15862db6fba74792593476ea1f57e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_base_green.fbx using Guid(bfa15862db6fba74792593476ea1f57e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '986655124cc4166456e4feee693ed78f') in 0.077805 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_well_green.fbx
+  artifactKey: Guid(42b2acd46554fc246ad6a30064fd24c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_well_green.fbx using Guid(42b2acd46554fc246ad6a30064fd24c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '14ffd86cc2fb3db6dfbfa00ffce603d2') in 0.106197 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_blacksmith_green.fbx
+  artifactKey: Guid(12f1fd64686c2cc47b28ffb7521ac3dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_blacksmith_green.fbx using Guid(12f1fd64686c2cc47b28ffb7521ac3dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5b856433c4b02ae9bc8feacf3c21107') in 0.059704 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_A_green.fbx
+  artifactKey: Guid(0c6fa37612e9d3e4395a94b185d13367) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Hex Castle/fbx(unity)/buildings/green/building_tower_A_green.fbx using Guid(0c6fa37612e9d3e4395a94b185d13367) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a0a715b54d037ba3275b37b3ccfafe69') in 0.090512 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 922.292675 seconds.
+  path: Assets/Assets/Building/Hexagonal/Caminos
+  artifactKey: Guid(417747d7f9ec75b4eafe149ba2cd9c6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/Caminos using Guid(417747d7f9ec75b4eafe149ba2cd9c6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd4a6dcd622bb095d3e1695efeccadef') in 0.005085 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 9.874113 seconds.
+  path: Assets/Assets/Building/Hexagonal/Caminos/1.fbx
+  artifactKey: Guid(441dd965fd7408944a30be79f4ed3c72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/Caminos/1.fbx using Guid(441dd965fd7408944a30be79f4ed3c72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3a939acabc3852f92a50e227aa8fe613') in 0.138451 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 120.329913 seconds.
+  path: Assets/Assets/Building/Hexagonal/Caminos/2.fbx
+  artifactKey: Guid(86132cb3caeed4c4b8f4ab7fdec372c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/Caminos/2.fbx using Guid(86132cb3caeed4c4b8f4ab7fdec372c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7a629982f4b05ac2a5f616783f35e1a0') in 0.042769 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 2.668132 seconds.
+  path: Assets/Assets/Building/Hexagonal/Caminos/2 1.fbx
+  artifactKey: Guid(930272dadca5eb24b9245af5581e60f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/Caminos/2 1.fbx using Guid(930272dadca5eb24b9245af5581e60f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3f62b70a8aeb29034fedff0a28287dc5') in 0.050454 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 5.416425 seconds.
+  path: Assets/Assets/Building/Hexagonal/Caminos/2.5.fbx
+  artifactKey: Guid(930272dadca5eb24b9245af5581e60f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/Caminos/2.5.fbx using Guid(930272dadca5eb24b9245af5581e60f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '21b21c88010e675eb88034adae20a6fa') in 0.050970 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 311.872158 seconds.
+  path: Assets/Assets/Building/Hexagonal/Caminos/3.fbx
+  artifactKey: Guid(dfc8cd2b454301a44b18e4d674f6436e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Building/Hexagonal/Caminos/3.fbx using Guid(dfc8cd2b454301a44b18e4d674f6436e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3091318a042fabdc1f778d34c582327c') in 0.077688 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  5.426 seconds
+Refreshing native plugins compatible for Editor in 10.79 ms, found 4 plugins.
