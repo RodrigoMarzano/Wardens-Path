@@ -1,6 +1,6 @@
 Using pre-set license
 Built from '2022.3/staging' branch; Version is '2022.3.23f1 (dbb3f7c5b5c6) revision 14398455'; Using compiler version '192829333'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26100) 64bit CoreSingleLanguage' Language: 'es' Physical Memory: 7501 MB
+OS: 'Windows 11  (10.0.26100) 64bit CoreSingleLanguage' Language: 'es' Physical Memory: 16024 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
 
 COMMAND LINE ARGUMENTS:
@@ -11,13 +11,13 @@ C:\Program Files\Unity\Hub\Editor\2022.3.23f1\Editor\Unity.exe
 -name
 AssetImportWorker1
 -projectPath
-C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
+C:/Facultad/wardens-path
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-58828
-Successfully changed project path to: C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
-C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
+62552
+Successfully changed project path to: C:/Facultad/wardens-path
+C:/Facultad/wardens-path
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -49,65 +49,67 @@ C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [29992] Host "[IP] 192.168.1.24 [Port] 0 [Flags] 2 [Guid] 2753751625 [EditorId] 2753751625 [Version] 1048832 [Id] WindowsEditor(7,Notebook_Simon) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [21964] Host "[IP] 192.168.0.35 [Port] 0 [Flags] 2 [Guid] 1628067759 [EditorId] 1628067759 [Version] 1048832 [Id] WindowsEditor(7,Franco) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [29992] Host "[IP] 192.168.1.24 [Port] 0 [Flags] 2 [Guid] 2753751625 [EditorId] 2753751625 [Version] 1048832 [Id] WindowsEditor(7,Notebook_Simon) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [21964] Host "[IP] 192.168.0.35 [Port] 0 [Flags] 2 [Guid] 1628067759 [EditorId] 1628067759 [Version] 1048832 [Id] WindowsEditor(7,Franco) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
-[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
-Refreshing native plugins compatible for Editor in 264.47 ms, found 4 plugins.
+[Physics::Module] Initialized MultithreadedJobDispatcher with 11 workers.
+Refreshing native plugins compatible for Editor in 12.16 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.23f1 (dbb3f7c5b5c6)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path/Assets
+[Subsystems] Discovering subsystems at path C:/Facultad/wardens-path/Assets
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: AMD Radeon(TM) Graphics (ID=0x164c)
-    Vendor:   ATI
-    VRAM:     3750 MB
-    Driver:   31.0.21921.1000
+    Renderer: NVIDIA GeForce RTX 2050 (ID=0x25ad)
+    Vendor:   NVIDIA
+    VRAM:     3964 MB
+    Driver:   32.0.15.7602
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56760
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56852
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.012702 seconds.
-- Loaded All Assemblies, in  1.076 seconds
+Registered in 0.007811 seconds.
+- Loaded All Assemblies, in  0.344 seconds
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.492 seconds
-Domain Reload Profiling: 1566ms
-	BeginReloadAssembly (238ms)
+- Finished resetting the current domain, in  0.267 seconds
+Domain Reload Profiling: 610ms
+	BeginReloadAssembly (103ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (53ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (99ms)
-	LoadAllAssembliesAndSetupDomain (668ms)
-		LoadAssemblies (229ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (141ms)
+		LoadAssemblies (102ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (665ms)
-			TypeCache.Refresh (662ms)
-				TypeCache.ScanAssembly (635ms)
+		AnalyzeDomain (138ms)
+			TypeCache.Refresh (136ms)
+				TypeCache.ScanAssembly (123ms)
 			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (493ms)
+	FinalizeReload (268ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (386ms)
+		SetupLoadedEditorAssemblies (208ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (15ms)
-			SetLoadedEditorAssemblies (12ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (5ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (3ms)
-			ProcessInitializeOnLoadAttributes (255ms)
-			ProcessInitializeOnLoadMethodAttributes (101ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (144ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -115,116 +117,56 @@ Domain Reload Profiling: 1566ms
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in 11.775 seconds
-Refreshing native plugins compatible for Editor in 60.26 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.733 seconds
+Refreshing native plugins compatible for Editor in 4.17 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.316 seconds
-Domain Reload Profiling: 14048ms
-	BeginReloadAssembly (3530ms)
-		ExecutionOrderSort (1ms)
-		DisableScriptedObjects (245ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (4ms)
-		CreateAndSetChildDomain (629ms)
-	RebuildCommonClasses (121ms)
-	RebuildNativeTypeToScriptingClass (42ms)
-	initialDomainReloadingComplete (322ms)
-	LoadAllAssembliesAndSetupDomain (7713ms)
-		LoadAssemblies (8046ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (918ms)
-			TypeCache.Refresh (769ms)
-				TypeCache.ScanAssembly (479ms)
-			ScanForSourceGeneratedMonoScriptInfo (111ms)
-			ResolveRequiredComponents (35ms)
-	FinalizeReload (2319ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1790ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (28ms)
-			SetLoadedEditorAssemblies (20ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (212ms)
-			ProcessInitializeOnLoadAttributes (1167ms)
-			ProcessInitializeOnLoadMethodAttributes (332ms)
-			AfterProcessingInitializeOnLoad (30ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.19 seconds
-Refreshing native plugins compatible for Editor in 22.07 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 5781 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 86 unused Assets / (355.0 KB). Loaded Objects now: 6247.
-Memory consumption went from 226.5 MB to 226.1 MB.
-Total: 45.246300 ms (FindLiveObjects: 1.896800 ms CreateObjectMapping: 0.789600 ms MarkObjects: 34.934300 ms  DeleteObjects: 7.620300 ms)
-
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  2.000 seconds
-Refreshing native plugins compatible for Editor in 21.89 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  9.310 seconds
-Domain Reload Profiling: 11254ms
-	BeginReloadAssembly (534ms)
+- Finished resetting the current domain, in  0.701 seconds
+Domain Reload Profiling: 1431ms
+	BeginReloadAssembly (153ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (29ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (141ms)
-	RebuildCommonClasses (59ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (114ms)
-	LoadAllAssembliesAndSetupDomain (1217ms)
-		LoadAssemblies (1424ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (498ms)
+		LoadAssemblies (373ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (91ms)
-			TypeCache.Refresh (31ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (1ms)
-			ResolveRequiredComponents (52ms)
-	FinalizeReload (9312ms)
+		AnalyzeDomain (216ms)
+			TypeCache.Refresh (177ms)
+				TypeCache.ScanAssembly (158ms)
+			ScanForSourceGeneratedMonoScriptInfo (28ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (702ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1753ms)
+		SetupLoadedEditorAssemblies (532ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (21ms)
-			SetLoadedEditorAssemblies (16ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (242ms)
-			ProcessInitializeOnLoadAttributes (1157ms)
-			ProcessInitializeOnLoadMethodAttributes (286ms)
-			AfterProcessingInitializeOnLoad (30ms)
-			EditorAssembliesLoaded (1ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (339ms)
+			ProcessInitializeOnLoadMethodAttributes (94ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (55ms)
-Refreshing native plugins compatible for Editor in 36.27 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 8.04 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 5624 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 49 unused Assets / (320.6 KB). Loaded Objects now: 6253.
-Memory consumption went from 198.2 MB to 197.9 MB.
-Total: 11.634700 ms (FindLiveObjects: 1.084000 ms CreateObjectMapping: 0.342100 ms MarkObjects: 10.000300 ms  DeleteObjects: 0.205500 ms)
+Unloading 5781 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 86 unused Assets / (353.7 KB). Loaded Objects now: 6246.
+Memory consumption went from 226.3 MB to 225.9 MB.
+Total: 6.374100 ms (FindLiveObjects: 0.507500 ms CreateObjectMapping: 0.371000 ms MarkObjects: 5.075200 ms  DeleteObjects: 0.417500 ms)
 
-Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
   custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
@@ -238,125 +180,73 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 224371.754152 seconds.
-  path: Assets/Scripts/UI/MenuPrincipal.cs
-  artifactKey: Guid(7c1c72f23033e7a42829ee611dca7976) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Scripts/UI/MenuPrincipal.cs using Guid(7c1c72f23033e7a42829ee611dca7976) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '80bfa07adfc01d897fde9ded66210625') in 0.042190 seconds
+  Time since last request: 69969.676090 seconds.
+  path: Assets/Sprites/Bckg.png
+  artifactKey: Guid(dd7089a4a9679bb4aa362ec0bd5a851a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Bckg.png using Guid(dd7089a4a9679bb4aa362ec0bd5a851a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9881d3a3460cc85a3daeb4173c0d3e23') in 0.102500 seconds
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Sprites/Mountain.png
+  artifactKey: Guid(a5535039d542e734fb3be0a0469173b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/Mountain.png using Guid(a5535039d542e734fb3be0a0469173b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b84711193ea05a5737cda76ac2a215c') in 0.023968 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
 ========================================================================
 Received Prepare
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  3.416 seconds
-Refreshing native plugins compatible for Editor in 12.07 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.815 seconds
+Refreshing native plugins compatible for Editor in 10.54 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  4.524 seconds
-Domain Reload Profiling: 7944ms
-	BeginReloadAssembly (1248ms)
-		ExecutionOrderSort (2ms)
-		DisableScriptedObjects (158ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (4ms)
-		CreateAndSetChildDomain (513ms)
-	RebuildCommonClasses (57ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (62ms)
-	LoadAllAssembliesAndSetupDomain (2036ms)
-		LoadAssemblies (2333ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (86ms)
-			TypeCache.Refresh (50ms)
-				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (2ms)
-			ResolveRequiredComponents (32ms)
-	FinalizeReload (4527ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1070ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (24ms)
-			SetLoadedEditorAssemblies (23ms)
-			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (191ms)
-			ProcessInitializeOnLoadAttributes (686ms)
-			ProcessInitializeOnLoadMethodAttributes (136ms)
-			AfterProcessingInitializeOnLoad (9ms)
-			EditorAssembliesLoaded (1ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (48ms)
-Refreshing native plugins compatible for Editor in 8.06 ms, found 4 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 5624 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 49 unused Assets / (320.6 KB). Loaded Objects now: 6258.
-Memory consumption went from 200.1 MB to 199.8 MB.
-Total: 6.447300 ms (FindLiveObjects: 0.712900 ms CreateObjectMapping: 0.321100 ms MarkObjects: 5.251700 ms  DeleteObjects: 0.160000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-AssetImportParameters requested are different than current active one (requested -> active):
-  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
-  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
-  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
-  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
-  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
-  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
-  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
-  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
-  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
-  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
-  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
-========================================================================
-Received Prepare
-Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  0.750 seconds
-Refreshing native plugins compatible for Editor in 7.39 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.208 seconds
-Domain Reload Profiling: 2954ms
-	BeginReloadAssembly (223ms)
+- Finished resetting the current domain, in  2.348 seconds
+Domain Reload Profiling: 3155ms
+	BeginReloadAssembly (238ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (11ms)
+		DisableScriptedObjects (19ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (56ms)
-	RebuildCommonClasses (40ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (42ms)
-	LoadAllAssembliesAndSetupDomain (428ms)
-		LoadAssemblies (528ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (47ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (48ms)
+	LoadAllAssembliesAndSetupDomain (456ms)
+		LoadAssemblies (522ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (22ms)
-			TypeCache.Refresh (8ms)
+		AnalyzeDomain (63ms)
+			TypeCache.Refresh (13ms)
 				TypeCache.ScanAssembly (0ms)
-			ScanForSourceGeneratedMonoScriptInfo (0ms)
-			ResolveRequiredComponents (12ms)
-	FinalizeReload (2209ms)
+			ScanForSourceGeneratedMonoScriptInfo (34ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (2349ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (742ms)
+		SetupLoadedEditorAssemblies (770ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (9ms)
+			InitializePlatformSupportModulesInManaged (13ms)
 			SetLoadedEditorAssemblies (5ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (130ms)
-			ProcessInitializeOnLoadAttributes (482ms)
-			ProcessInitializeOnLoadMethodAttributes (105ms)
-			AfterProcessingInitializeOnLoad (10ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (494ms)
+			ProcessInitializeOnLoadMethodAttributes (122ms)
+			AfterProcessingInitializeOnLoad (15ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (34ms)
-Refreshing native plugins compatible for Editor in 8.11 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (37ms)
+Refreshing native plugins compatible for Editor in 10.03 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 5624 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 49 unused Assets / (320.7 KB). Loaded Objects now: 6263.
-Memory consumption went from 202.1 MB to 201.7 MB.
-Total: 5.384100 ms (FindLiveObjects: 0.768600 ms CreateObjectMapping: 0.391300 ms MarkObjects: 4.046700 ms  DeleteObjects: 0.174900 ms)
+Unloading 5625 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 49 unused Assets / (320.7 KB). Loaded Objects now: 6256.
+Memory consumption went from 198.0 MB to 197.7 MB.
+Total: 6.799200 ms (FindLiveObjects: 0.709900 ms CreateObjectMapping: 0.656200 ms MarkObjects: 5.151000 ms  DeleteObjects: 0.278800 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
   custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
@@ -368,3 +258,1163 @@ AssetImportParameters requested are different than current active one (requested
   custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
   custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.481 seconds
+Refreshing native plugins compatible for Editor in 4.58 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.185 seconds
+Domain Reload Profiling: 1662ms
+	BeginReloadAssembly (147ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (39ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (264ms)
+		LoadAssemblies (286ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (48ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (26ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1185ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (405ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (64ms)
+			ProcessInitializeOnLoadAttributes (262ms)
+			ProcessInitializeOnLoadMethodAttributes (65ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 6.79 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 5624 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 50 unused Assets / (321.3 KB). Loaded Objects now: 6260.
+Memory consumption went from 200.0 MB to 199.6 MB.
+Total: 5.454800 ms (FindLiveObjects: 0.590900 ms CreateObjectMapping: 0.408100 ms MarkObjects: 4.270200 ms  DeleteObjects: 0.184200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 176.861693 seconds.
+  path: Assets/Scripts/UI/Font/White Storm.otf
+  artifactKey: Guid(f69706372a15c1945b2cd3ea349fdab3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/UI/Font/White Storm.otf using Guid(f69706372a15c1945b2cd3ea349fdab3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4b6dce189f79db988a5c8fd634be180b') in 0.353499 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time since last request: 289.696350 seconds.
+  path: Assets/Assets/Ui/Uis/Tilesheets/Large tiles/Thick outline/tilemap_packed.png
+  artifactKey: Guid(5498e98b25ac3d64aad311c279b078b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tilesheets/Large tiles/Thick outline/tilemap_packed.png using Guid(5498e98b25ac3d64aad311c279b078b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f193206206ad139fe35d1b2f9479b3e5') in 0.045393 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 2.708844 seconds.
+  path: Assets/Assets/Ui/Uis/Tilesheets/Large tiles/Thin outline/tilemap_packed.png
+  artifactKey: Guid(a6c01852d2d720d46a13b4854eff455d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tilesheets/Large tiles/Thin outline/tilemap_packed.png using Guid(a6c01852d2d720d46a13b4854eff455d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3783a2d601315b20ceffe60183ebcb5') in 0.023943 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 4.147732 seconds.
+  path: Assets/Assets/Ui/Uis/Tilesheets/Small tiles/Thin outline/tilemap_packed.png
+  artifactKey: Guid(8238df068244d9c44bdc49d5e6ddb6b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tilesheets/Small tiles/Thin outline/tilemap_packed.png using Guid(8238df068244d9c44bdc49d5e6ddb6b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e0660d4d067369d14d8b75e69aaeaecc') in 0.024702 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 12.921691 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0001.png
+  artifactKey: Guid(0428efe59bda8204bada218954eb6c76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0001.png using Guid(0428efe59bda8204bada218954eb6c76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1e9f8caa24ee510502a46d107d10f8ac') in 0.022506 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0002.png
+  artifactKey: Guid(ec15cbe893b7c69449de2393cde85a26) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0002.png using Guid(ec15cbe893b7c69449de2393cde85a26) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0c92350a873a1f758dfd1680131fe0db') in 0.021230 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0006.png
+  artifactKey: Guid(73d18062fa6e8be48ba21f2e89194297) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0006.png using Guid(73d18062fa6e8be48ba21f2e89194297) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a98352fa6a95620c1382f881b40802b') in 0.019103 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000217 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0013.png
+  artifactKey: Guid(7fe1886dcbdb88f4bbfb7287d834fba7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0013.png using Guid(7fe1886dcbdb88f4bbfb7287d834fba7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '97bdb1420ac0255d7741eb81c0e337c0') in 0.028903 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000275 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0016.png
+  artifactKey: Guid(20ff1b6a7e923784d823d20a14e20dd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0016.png using Guid(20ff1b6a7e923784d823d20a14e20dd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2bcac17a12ec60e908c30491f630fa30') in 0.018185 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000132 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0015.png
+  artifactKey: Guid(60ff4838decdf2b42af80629f84e7be0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0015.png using Guid(60ff4838decdf2b42af80629f84e7be0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2a5a6699ad918192b3d352150f288e48') in 0.020793 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0023.png
+  artifactKey: Guid(090af91346daefc4896e147c98242c2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0023.png using Guid(090af91346daefc4896e147c98242c2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '04fd4bee57adb84aa1f6583dbb9da2b4') in 0.009463 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0020.png
+  artifactKey: Guid(a26fe074e46e77c4fafb16977ce69a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0020.png using Guid(a26fe074e46e77c4fafb16977ce69a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '263752c53426793081aa6a2ec62acfd0') in 0.025736 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0019.png
+  artifactKey: Guid(e5d205bccfb71004d8c235945f1d57ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0019.png using Guid(e5d205bccfb71004d8c235945f1d57ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45a995c24325edee30c2e1a32b33fa78') in 0.020885 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000159 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0007.png
+  artifactKey: Guid(bbbffd374d911f849aa1ad5c4034dc54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0007.png using Guid(bbbffd374d911f849aa1ad5c4034dc54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed2da1cea13f1182e7def603a73c3ccc') in 0.021922 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0012.png
+  artifactKey: Guid(90a2967936851ac44ab7c253eb73139b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0012.png using Guid(90a2967936851ac44ab7c253eb73139b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '14ac7643e3da11ce96719f10ce032e9b') in 0.007814 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0003.png
+  artifactKey: Guid(43a8db237467119458c2a1ec7321cfde) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0003.png using Guid(43a8db237467119458c2a1ec7321cfde) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4c7bda1338769769d73a80940959154a') in 0.021986 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.374596 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0026.png
+  artifactKey: Guid(a5b4b682f6efbb5459fad755c3f9ff40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0026.png using Guid(a5b4b682f6efbb5459fad755c3f9ff40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd53109e17d8e6bf940d7f41238b7bafe') in 0.022091 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000179 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0028.png
+  artifactKey: Guid(c8b4368d6ae55e74aaef4139c40dacf2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0028.png using Guid(c8b4368d6ae55e74aaef4139c40dacf2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '043dd8af4e37554c47980bb0b402bb3f') in 0.026072 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0032.png
+  artifactKey: Guid(7f6309af6aa88b5409350bdef7655907) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0032.png using Guid(7f6309af6aa88b5409350bdef7655907) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c32b907915762b8efb46f33de71e082d') in 0.022606 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.591009 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0034.png
+  artifactKey: Guid(f163e5616a419bb418f5b1e2dd20e2e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0034.png using Guid(f163e5616a419bb418f5b1e2dd20e2e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dea8721da5e4066355ea646cbe0b29db') in 0.018073 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000159 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0036.png
+  artifactKey: Guid(e66e5d3e7d6553a4a869b41bf51bf4c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0036.png using Guid(e66e5d3e7d6553a4a869b41bf51bf4c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '694f1ee920f8ddf7d8186e5945930998') in 0.007724 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000256 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0038.png
+  artifactKey: Guid(8ecdac3d6df39084698d77e413c87606) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0038.png using Guid(8ecdac3d6df39084698d77e413c87606) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c28b038aee24147c9c6d9ecc0f5eb826') in 0.012248 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0039.png
+  artifactKey: Guid(43d215370e9e5ae42afe943547941b18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0039.png using Guid(43d215370e9e5ae42afe943547941b18) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e967b534cd956da7df653ce92bef2556') in 0.021679 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.158306 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0042.png
+  artifactKey: Guid(63ed70334d2000549886483685d6c49b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0042.png using Guid(63ed70334d2000549886483685d6c49b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '10021b8619ceb46ff8f257c6d9547a7d') in 0.018259 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0045.png
+  artifactKey: Guid(849a0460e589b774b92687be26cee0a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0045.png using Guid(849a0460e589b774b92687be26cee0a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37f5b2997d26a415ca15d2d943163f61') in 0.023030 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0047.png
+  artifactKey: Guid(aa128f702ddf0c94cb4659639772059a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0047.png using Guid(aa128f702ddf0c94cb4659639772059a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '618bf7cb3150bdbd2d11a9c5d6149333') in 0.019868 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0048.png
+  artifactKey: Guid(0dccbad76f8b0af42a87623bf66356ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0048.png using Guid(0dccbad76f8b0af42a87623bf66356ef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '98c8991cc04379be278d7a5fd049fca1') in 0.024534 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.554144 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0050.png
+  artifactKey: Guid(916c8dec060ec46438a526ddff24c081) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0050.png using Guid(916c8dec060ec46438a526ddff24c081) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3028e503a9047f4334009c3c42656835') in 0.016799 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0053.png
+  artifactKey: Guid(8d6d912143ab2274e9a8582d58d40232) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0053.png using Guid(8d6d912143ab2274e9a8582d58d40232) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8dc7a69ad779b043f8261f55fd523949') in 0.020973 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0055.png
+  artifactKey: Guid(e095d7d3adff651449e9d530db9bba0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0055.png using Guid(e095d7d3adff651449e9d530db9bba0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '63614ea9fd8b4115025cafbc34ab069a') in 0.018275 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0051.png
+  artifactKey: Guid(7ad0bae5f49f89c499c076a80423c7cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0051.png using Guid(7ad0bae5f49f89c499c076a80423c7cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8107310ef8e38f52e4bc0124cc07eaba') in 0.019290 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.404731 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0058.png
+  artifactKey: Guid(175fdd9ab48b99d498b996588c52aad5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0058.png using Guid(175fdd9ab48b99d498b996588c52aad5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7860fc39817c3a7d5d4c36ca85411a48') in 0.021448 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000266 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0062.png
+  artifactKey: Guid(8a897f13cb9130c4b9e68889d97507b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0062.png using Guid(8a897f13cb9130c4b9e68889d97507b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe41b56e290dd1494c983a5bd0351c41') in 0.022136 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0064.png
+  artifactKey: Guid(9f7e2b9543fee6a41878db65458f46fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0064.png using Guid(9f7e2b9543fee6a41878db65458f46fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bccf72f6d0bbe2fb40745a45d33e8db9') in 0.025100 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0059.png
+  artifactKey: Guid(ca2268ec57a51b647bcd356f426b1b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0059.png using Guid(ca2268ec57a51b647bcd356f426b1b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4cba0b19cb0d03473163cf0ce5695b3f') in 0.020539 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.156914 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0066.png
+  artifactKey: Guid(7887351e867199a418ea97ddb4c25af0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0066.png using Guid(7887351e867199a418ea97ddb4c25af0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c0b910a9f01b762adf64b8cb1b082ef2') in 0.015940 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0069.png
+  artifactKey: Guid(a34ad188926ee174a9611a2fbb9c2f74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0069.png using Guid(a34ad188926ee174a9611a2fbb9c2f74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b09475985197511e7a460e8618f03a82') in 0.020099 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0070.png
+  artifactKey: Guid(215fa79b1a843de42952d03abe62bb1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0070.png using Guid(215fa79b1a843de42952d03abe62bb1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5270d1d55b8aeeaf98464e3cb5aa354d') in 0.018888 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0067.png
+  artifactKey: Guid(757d94ee4015f2842b4676ed51c212c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0067.png using Guid(757d94ee4015f2842b4676ed51c212c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f81c69fb741e8b7e28b1e82127008158') in 0.020694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.338418 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0074.png
+  artifactKey: Guid(d63cbc2230e419244a05a9605a99e398) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0074.png using Guid(d63cbc2230e419244a05a9605a99e398) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '707f174a06e782fd414c7fcfc6abf1b8') in 0.015894 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000114 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0077.png
+  artifactKey: Guid(7bcda3ad613284e4fbf0f8c50881ac7f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0077.png using Guid(7bcda3ad613284e4fbf0f8c50881ac7f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f1158652d63f760e04a520b111428d1d') in 0.020942 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0080.png
+  artifactKey: Guid(5511f7600521a644eae69b1824cf5ea7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0080.png using Guid(5511f7600521a644eae69b1824cf5ea7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b2706cdfc3432fdb85f75f002142c86') in 0.021222 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0076.png
+  artifactKey: Guid(66b9723bb0543b94aa4164b95d7bbd04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0076.png using Guid(66b9723bb0543b94aa4164b95d7bbd04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '90940e6170a218168f5e7ad3f9d945bb') in 0.021471 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.368928 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0082.png
+  artifactKey: Guid(c5716cd1a5f2a9d4d9261906a657a15b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0082.png using Guid(c5716cd1a5f2a9d4d9261906a657a15b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eecfc081e27c743006a3ecccc521023b') in 0.018261 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0085.png
+  artifactKey: Guid(187d35a7ca7374842abaa0e54025f61e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0085.png using Guid(187d35a7ca7374842abaa0e54025f61e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bebbb96a75bd2f8ffd7ed62c1cd0ae70') in 0.020188 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0083.png
+  artifactKey: Guid(dd3fbeb25de43f941824ba5e5c3d6f30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0083.png using Guid(dd3fbeb25de43f941824ba5e5c3d6f30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5707e696d26e7e6f318bffbb8ef86166') in 0.018140 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0089.png
+  artifactKey: Guid(0a5b3273f936e7e4dafad41fe004c0da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0089.png using Guid(0a5b3273f936e7e4dafad41fe004c0da) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e71d20a1614e80648180ba46329b992d') in 0.021061 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0087.png
+  artifactKey: Guid(5ada59a86d6d52149ae242752bd02fd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thick outline/tile_0087.png using Guid(5ada59a86d6d52149ae242752bd02fd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f79c981e46e52ce78e3ea330f60f000') in 0.022142 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 171.747058 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0001.png
+  artifactKey: Guid(2b4e7a4365fd61249895a1f23d9c10ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0001.png using Guid(2b4e7a4365fd61249895a1f23d9c10ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6ea08711e394872a61d2ccf7e73c81da') in 0.016937 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0004.png
+  artifactKey: Guid(20001a69e7a9b844c97a9a8e4a921617) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0004.png using Guid(20001a69e7a9b844c97a9a8e4a921617) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e62ac8203ea4e198baddf8fb983a5ed6') in 0.017289 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000223 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0006.png
+  artifactKey: Guid(baa34a4f21259624bb5e91eda508b380) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0006.png using Guid(baa34a4f21259624bb5e91eda508b380) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cc8bc88281e8848890ab8878d48042b9') in 0.019694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000186 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0009.png
+  artifactKey: Guid(17970ab71b7efda458dc33c7a1c3ee1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0009.png using Guid(17970ab71b7efda458dc33c7a1c3ee1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8fe67471e7b45aa27dc458701599682b') in 0.015734 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0016.png
+  artifactKey: Guid(c37e50de916dcbd43aa08afbaefb99ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0016.png using Guid(c37e50de916dcbd43aa08afbaefb99ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8f1fa86f4b8ee31a2a606cb1393be950') in 0.017467 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0020.png
+  artifactKey: Guid(1a7628ba7700a864fb4f6cf641fa2e70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0020.png using Guid(1a7628ba7700a864fb4f6cf641fa2e70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a517ccb5d4ee4a56caf89695fbaa25de') in 0.017892 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000214 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0027.png
+  artifactKey: Guid(0f5cd863c8e99a64a9f969f22cd8fcce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0027.png using Guid(0f5cd863c8e99a64a9f969f22cd8fcce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0daa9f777803972b814d5d7bb7e68343') in 0.019010 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0026.png
+  artifactKey: Guid(6b67a26c9c0c975498fe28cec672c64f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0026.png using Guid(6b67a26c9c0c975498fe28cec672c64f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9301ec0e24a0858371abfd07e7ab2cfc') in 0.017768 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0036.png
+  artifactKey: Guid(d6c4128be1a269b4a989ea5bc0941375) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0036.png using Guid(d6c4128be1a269b4a989ea5bc0941375) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6347e42e10b910774e97a23bf49e6472') in 0.008559 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0019.png
+  artifactKey: Guid(7d737b5652465dc44b914e5a4347f721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0019.png using Guid(7d737b5652465dc44b914e5a4347f721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '09b7309ba0a525bd47c824056a24119c') in 0.017965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0012.png
+  artifactKey: Guid(ccbebefe84bfb6e49b2e909c097c14c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0012.png using Guid(ccbebefe84bfb6e49b2e909c097c14c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7a526287cf34066e740b24bdfe1e127b') in 0.008512 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0034.png
+  artifactKey: Guid(f9bbc7d442e7d564f910b12984b77816) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0034.png using Guid(f9bbc7d442e7d564f910b12984b77816) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77bedda2589cc685062d375639adb3d4') in 0.020302 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0024.png
+  artifactKey: Guid(ec0561ec6e12fe94ea23c19616b481b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0024.png using Guid(ec0561ec6e12fe94ea23c19616b481b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '90173cfc239ae4dee4ad1b1b0358d59e') in 0.006919 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0015.png
+  artifactKey: Guid(8bbab5ee453915b47a879755c61f268d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0015.png using Guid(8bbab5ee453915b47a879755c61f268d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9690d1204a08932dd699e9ea4c8df11') in 0.019102 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0028.png
+  artifactKey: Guid(17c4875951441dd41aaaf0923fef6add) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0028.png using Guid(17c4875951441dd41aaaf0923fef6add) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '46b77abca08a30a6f61c86e0fd720845') in 0.017697 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0008.png
+  artifactKey: Guid(9afde911597b2d9409d7498477f67b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0008.png using Guid(9afde911597b2d9409d7498477f67b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1c8596c4c7be3473bac93bbfa8680ce7') in 0.017163 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0011.png
+  artifactKey: Guid(33f4d1e9c0b6d1548b19b11c08371cdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0011.png using Guid(33f4d1e9c0b6d1548b19b11c08371cdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '655e66ca4e5dc3d9cfe5795f52c4d3e7') in 0.007949 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0002.png
+  artifactKey: Guid(6fa0ed10c6ce2bf4cbb14fa35816a471) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0002.png using Guid(6fa0ed10c6ce2bf4cbb14fa35816a471) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37698aff9f44bb5756aa3e87d257b728') in 0.016590 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0018.png
+  artifactKey: Guid(417853a732ab1a44a83a172a759c06bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0018.png using Guid(417853a732ab1a44a83a172a759c06bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6f18ba7b6c9066eb7ebc799700b0576d') in 0.018096 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.663189 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0038.png
+  artifactKey: Guid(327a359ac34e53c47bd144c896bb94a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0038.png using Guid(327a359ac34e53c47bd144c896bb94a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7378fcc23f8802ee68ead237a9084b5e') in 0.007889 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0040.png
+  artifactKey: Guid(8b643f978abeca840a1681d303ceef72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0040.png using Guid(8b643f978abeca840a1681d303ceef72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2390839027e534bdcf3cd98d1a572f6e') in 0.016668 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0043.png
+  artifactKey: Guid(115025755d4eb2d4e8b6c00349be3188) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0043.png using Guid(115025755d4eb2d4e8b6c00349be3188) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ba1d2ae33b37c96a5ff695e0aa4fc4f8') in 0.018488 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0045.png
+  artifactKey: Guid(07b67897b0a220847aae64aa63dd4580) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0045.png using Guid(07b67897b0a220847aae64aa63dd4580) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eca79b328692e5f1937851fbe4569ffc') in 0.019237 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0044.png
+  artifactKey: Guid(db487749f4bb51342a0c38f5e3193d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0044.png using Guid(db487749f4bb51342a0c38f5e3193d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '20a9332f5ebb8959fbf98b4c2a87b774') in 0.018332 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.357677 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0047.png
+  artifactKey: Guid(33ae219ab4f4e1b47b71f981581245c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0047.png using Guid(33ae219ab4f4e1b47b71f981581245c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8096797fac13ada27b0682d1b1bd1a4b') in 0.017959 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0050.png
+  artifactKey: Guid(b8b7faddaa51d2f4c9ca1cf6f2426c9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0050.png using Guid(b8b7faddaa51d2f4c9ca1cf6f2426c9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a011a5ed30957cc6735d7bbb33570466') in 0.019862 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0054.png
+  artifactKey: Guid(5b1490ee9269c824ba37c6af1ae5759f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0054.png using Guid(5b1490ee9269c824ba37c6af1ae5759f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c397aac8dfdc36643cfbe33faa278d61') in 0.021080 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0053.png
+  artifactKey: Guid(23db509672f731946976bb0224ae8c01) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0053.png using Guid(23db509672f731946976bb0224ae8c01) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac886def59a9cc289d587b9b4e0ffe7b') in 0.022491 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.227520 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0056.png
+  artifactKey: Guid(3625f284070505943bbad8251101513f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0056.png using Guid(3625f284070505943bbad8251101513f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '72f8b93722df32c9666246aff3493996') in 0.015498 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0057.png
+  artifactKey: Guid(31f86b0feee872347b09b76d3cda325a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0057.png using Guid(31f86b0feee872347b09b76d3cda325a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '598d36e5ef632564eca134943e62bd28') in 0.015382 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0061.png
+  artifactKey: Guid(ce38cb4b8731c064bb0694cb0ac2ad41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0061.png using Guid(ce38cb4b8731c064bb0694cb0ac2ad41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e2650adc5aa6e9c0d316aa13965d97e') in 0.023644 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0062.png
+  artifactKey: Guid(e3f0033d77544c94382dbc54176997d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0062.png using Guid(e3f0033d77544c94382dbc54176997d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0351d7377d22414c387bc1115bc635ca') in 0.023952 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.209513 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0065.png
+  artifactKey: Guid(394bbca7fbb46ae4f85f9520aeec6e59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0065.png using Guid(394bbca7fbb46ae4f85f9520aeec6e59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '032b6da7a1d5c7bda15dcc42e01a2002') in 0.017159 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0068.png
+  artifactKey: Guid(88518fc4e6d7a04438feaec85e4019d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0068.png using Guid(88518fc4e6d7a04438feaec85e4019d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e7753e46ea0763ce64fc83e87130b106') in 0.021843 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0072.png
+  artifactKey: Guid(d237d85bd5bd5874eb9c2e12a37530b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0072.png using Guid(d237d85bd5bd5874eb9c2e12a37530b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '32c90a40229fddfe57eb66bdf0d36269') in 0.019601 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0070.png
+  artifactKey: Guid(715c3bb4b382ff3419ac0e86ee22b242) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0070.png using Guid(715c3bb4b382ff3419ac0e86ee22b242) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b8896787010eb70753a481dd898b734d') in 0.018235 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.312227 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0074.png
+  artifactKey: Guid(0087d2a257dc08e478db7a6eb094176c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0074.png using Guid(0087d2a257dc08e478db7a6eb094176c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1aa0fc212d2165dab18c08186eca2153') in 0.016696 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0077.png
+  artifactKey: Guid(795896b1897089e409a19283c882abc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0077.png using Guid(795896b1897089e409a19283c882abc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8bbeb3e5c1eb50f91cc4dedb086cdca') in 0.017078 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0079.png
+  artifactKey: Guid(6b1e10200bb2d69498d416f210fbba1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0079.png using Guid(6b1e10200bb2d69498d416f210fbba1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e596d3ea06c06f4dbebbe9e517c7995') in 0.024206 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0081.png
+  artifactKey: Guid(b781ccf9592f1dd41b28fc2e1b59dddf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0081.png using Guid(b781ccf9592f1dd41b28fc2e1b59dddf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cbaa203a03348dc895d2b4d9a2696872') in 0.019734 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 24.734004 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0083.png
+  artifactKey: Guid(9842135f1bf9c1f4fb2bfd6161e9b263) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0083.png using Guid(9842135f1bf9c1f4fb2bfd6161e9b263) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '841772104722dde2c5d3837d266d2eda') in 0.021779 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0085.png
+  artifactKey: Guid(2551f149363931f4db60ae650b695905) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0085.png using Guid(2551f149363931f4db60ae650b695905) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '92011bfb89c774c736ecc0463724f6e3') in 0.020571 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0090.png
+  artifactKey: Guid(4ef9469f75efa1a40965a682576e94a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0090.png using Guid(4ef9469f75efa1a40965a682576e94a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eeb757cad44be5807c28675f953b3805') in 0.024868 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0088.png
+  artifactKey: Guid(296b27b4a7c86294ea5ba95ae2a19385) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0088.png using Guid(296b27b4a7c86294ea5ba95ae2a19385) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '85a61789d5db87c858fcf69601ca7896') in 0.022838 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 62.285723 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0073.png
+  artifactKey: Guid(93bc3088ca06e484196db6b1b9eb0fec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0073.png using Guid(93bc3088ca06e484196db6b1b9eb0fec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da5258f9f1940b5e228f2b4fe0bfcc98') in 0.039213 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0075.png
+  artifactKey: Guid(f025a36151fce9f4ab3ff8d2931b748e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0075.png using Guid(f025a36151fce9f4ab3ff8d2931b748e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b0f754286d56b048dc46cd5e18e7988c') in 0.022313 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0084.png
+  artifactKey: Guid(5eeb5d175330cca4083432c12527e092) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0084.png using Guid(5eeb5d175330cca4083432c12527e092) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f6219b4117df9556f73f603394c5d8fd') in 0.025887 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0087.png
+  artifactKey: Guid(177f4e2fd62e5f24f902a80cface1520) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0087.png using Guid(177f4e2fd62e5f24f902a80cface1520) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2ad7bb7b91ede27c17bead1372ab88f9') in 0.028980 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0078.png
+  artifactKey: Guid(ece714c0500116a43aaf96de9fa19dc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0078.png using Guid(ece714c0500116a43aaf96de9fa19dc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fe666777936c63f32c47620b90ed050') in 0.026910 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0081.png
+  artifactKey: Guid(b781ccf9592f1dd41b28fc2e1b59dddf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0081.png using Guid(b781ccf9592f1dd41b28fc2e1b59dddf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b0e8ea3d593d597644e08d83aabaafa6') in 0.024041 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0076.png
+  artifactKey: Guid(80d20c229d4b80a4188791debd617df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0076.png using Guid(80d20c229d4b80a4188791debd617df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0abb9b224a662344e902ae5f17ff5fa3') in 0.023825 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0086.png
+  artifactKey: Guid(30c5bd2959d245c44b142b0d07e9c607) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0086.png using Guid(30c5bd2959d245c44b142b0d07e9c607) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '81c10382c29cbce8d748c6534aa99188') in 0.023767 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0089.png
+  artifactKey: Guid(dcc260d9bdffba443bbf5b8885444f50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0089.png using Guid(dcc260d9bdffba443bbf5b8885444f50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5b2dbfa4a40ed804bcfeb94cea633aaa') in 0.027721 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 1.245710 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0064.png
+  artifactKey: Guid(3857656396f989841bd78e54a65e6588) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0064.png using Guid(3857656396f989841bd78e54a65e6588) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd07c06c9bd813c1292ed48c321f0e444') in 0.027386 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0067.png
+  artifactKey: Guid(5467c2561bb6f73438a6a8d983a4467f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0067.png using Guid(5467c2561bb6f73438a6a8d983a4467f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fc05134d414595444936f5108b94a1e5') in 0.020352 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0060.png
+  artifactKey: Guid(ffcad8dc8b798984ca5c8e526ff099e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0060.png using Guid(ffcad8dc8b798984ca5c8e526ff099e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cb86eb656d84f4cba48f53980e16b71') in 0.023283 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0056.png
+  artifactKey: Guid(3625f284070505943bbad8251101513f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0056.png using Guid(3625f284070505943bbad8251101513f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2ad0b9f912973531971c965c02439813') in 0.023452 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0071.png
+  artifactKey: Guid(2c3bdc7ee9ffee94d83567cb57aaf0dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0071.png using Guid(2c3bdc7ee9ffee94d83567cb57aaf0dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12d63ae7b414e2acd0552943e034aa9c') in 0.024806 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0070.png
+  artifactKey: Guid(715c3bb4b382ff3419ac0e86ee22b242) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0070.png using Guid(715c3bb4b382ff3419ac0e86ee22b242) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c0e9c6cc5d51851600d88a0a93914d0') in 0.024487 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0057.png
+  artifactKey: Guid(31f86b0feee872347b09b76d3cda325a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0057.png using Guid(31f86b0feee872347b09b76d3cda325a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '01b3ae0f5571134738068cb12f855297') in 0.022397 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0062.png
+  artifactKey: Guid(e3f0033d77544c94382dbc54176997d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0062.png using Guid(e3f0033d77544c94382dbc54176997d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da660fc139e913f057dd20f0cc440e3c') in 0.025006 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0066.png
+  artifactKey: Guid(bc863a2c19983cb47a3bd26d3cdafaee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0066.png using Guid(bc863a2c19983cb47a3bd26d3cdafaee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c59cd5955a17c6ed1c84ad9f7aede0b0') in 0.022285 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.420202 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0046.png
+  artifactKey: Guid(bb8e3a5ba15916049833ec40f75aa149) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0046.png using Guid(bb8e3a5ba15916049833ec40f75aa149) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45a96c0f3f6cf49bcaf20b997da49321') in 0.022226 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0049.png
+  artifactKey: Guid(cd711ae58a7895a4cbcc38047b48ad33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0049.png using Guid(cd711ae58a7895a4cbcc38047b48ad33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bf6b160611f2ade4ea4335540a37b498') in 0.024407 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0047.png
+  artifactKey: Guid(33ae219ab4f4e1b47b71f981581245c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0047.png using Guid(33ae219ab4f4e1b47b71f981581245c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '639ebc514872176a0dc696b8ed345546') in 0.027542 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0041.png
+  artifactKey: Guid(39b7654f5de90da43b18e3ccc8637329) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0041.png using Guid(39b7654f5de90da43b18e3ccc8637329) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ae2481b60c9aa527603aada448797ca5') in 0.027623 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0037.png
+  artifactKey: Guid(ec7b3c0d305042e49b4d514f3b431d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0037.png using Guid(ec7b3c0d305042e49b4d514f3b431d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b269feca83d803caeca0c062779ae1b1') in 0.012909 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0042.png
+  artifactKey: Guid(ab0b4592f3e7c404e830c7b8d884c097) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0042.png using Guid(ab0b4592f3e7c404e830c7b8d884c097) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'afb06f709d0906ab20781d33cc81d45c') in 0.022931 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0044.png
+  artifactKey: Guid(db487749f4bb51342a0c38f5e3193d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0044.png using Guid(db487749f4bb51342a0c38f5e3193d8b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb4292370a1becc70427658683e98e77') in 0.023871 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0039.png
+  artifactKey: Guid(bceaff2d8572da44f9cca4429147cb09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0039.png using Guid(bceaff2d8572da44f9cca4429147cb09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c33003ef77932ca6e361944f8e81adaa') in 0.026245 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0038.png
+  artifactKey: Guid(327a359ac34e53c47bd144c896bb94a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0038.png using Guid(327a359ac34e53c47bd144c896bb94a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0d7c2db365710cf9ff50f16959b1be81') in 0.012807 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.067952 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0028.png
+  artifactKey: Guid(17c4875951441dd41aaaf0923fef6add) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0028.png using Guid(17c4875951441dd41aaaf0923fef6add) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bb9beb2425a10a64dc37cd5896cb127b') in 0.026916 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0033.png
+  artifactKey: Guid(37635157a9a755848a1802f514c7a4c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0033.png using Guid(37635157a9a755848a1802f514c7a4c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ea8796da66d89bf2ad4ffe181650a7dd') in 0.025895 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0025.png
+  artifactKey: Guid(de0f82270e5a833499b3766261da30a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0025.png using Guid(de0f82270e5a833499b3766261da30a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5cfda0a11629339ec1d92942c01a36d') in 0.010074 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0016.png
+  artifactKey: Guid(c37e50de916dcbd43aa08afbaefb99ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0016.png using Guid(c37e50de916dcbd43aa08afbaefb99ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '38b71a3f4c77a400c97d828d8fb6f63d') in 0.024363 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0026.png
+  artifactKey: Guid(6b67a26c9c0c975498fe28cec672c64f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0026.png using Guid(6b67a26c9c0c975498fe28cec672c64f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3abfaade51e2567f83a2e54bc2c8148') in 0.022448 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0013.png
+  artifactKey: Guid(e07806556ed955d4ca6e684a3d4743f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0013.png using Guid(e07806556ed955d4ca6e684a3d4743f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5541ecdbdb94ddc582e5a1efb4acfe5') in 0.021998 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0019.png
+  artifactKey: Guid(7d737b5652465dc44b914e5a4347f721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0019.png using Guid(7d737b5652465dc44b914e5a4347f721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9e636ad1756e53475f0ee0ff46ed6d0f') in 0.020462 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0012.png
+  artifactKey: Guid(ccbebefe84bfb6e49b2e909c097c14c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0012.png using Guid(ccbebefe84bfb6e49b2e909c097c14c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '416b8271ad4459d9662e50d7680bc555') in 0.009857 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0034.png
+  artifactKey: Guid(f9bbc7d442e7d564f910b12984b77816) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0034.png using Guid(f9bbc7d442e7d564f910b12984b77816) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a6b6b6f502bd15c4bb82b8136e320255') in 0.022575 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0031.png
+  artifactKey: Guid(2dfca0fb16b44b349a473fa218c3e618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0031.png using Guid(2dfca0fb16b44b349a473fa218c3e618) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a658c672e0788e1dffa1133dbb91dc58') in 0.024189 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0015.png
+  artifactKey: Guid(8bbab5ee453915b47a879755c61f268d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0015.png using Guid(8bbab5ee453915b47a879755c61f268d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '325852cd75b4f543fae951cda546f823') in 0.025303 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0007.png
+  artifactKey: Guid(e938b1d7e7328ba498ae79e217ae8271) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0007.png using Guid(e938b1d7e7328ba498ae79e217ae8271) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b08602eb4479917c64a0a8d0f61b9cc') in 0.024943 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0006.png
+  artifactKey: Guid(baa34a4f21259624bb5e91eda508b380) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0006.png using Guid(baa34a4f21259624bb5e91eda508b380) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8175ad311e4226b1a36fb8dd3bc94839') in 0.020944 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0000.png
+  artifactKey: Guid(04d48f95d8fc6e7409dab407aa81f36f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0000.png using Guid(04d48f95d8fc6e7409dab407aa81f36f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'de0adbb65cb7298fc9c5b91bab3a22e4') in 0.021294 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0030.png
+  artifactKey: Guid(4ae9001829561eb43bdfa7d222d80e51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0030.png using Guid(4ae9001829561eb43bdfa7d222d80e51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '85fe2ed843c5fc1b62c9fd874ea9e0c6') in 0.022693 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0008.png
+  artifactKey: Guid(9afde911597b2d9409d7498477f67b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0008.png using Guid(9afde911597b2d9409d7498477f67b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45c76df94cac341cf7cc1bf019714e56') in 0.022560 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0011.png
+  artifactKey: Guid(33f4d1e9c0b6d1548b19b11c08371cdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0011.png using Guid(33f4d1e9c0b6d1548b19b11c08371cdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8bb2886be927e9beebb2cfc336decb82') in 0.009500 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0002.png
+  artifactKey: Guid(6fa0ed10c6ce2bf4cbb14fa35816a471) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Ui/Uis/Tiles/Large tiles/Thin outline/tile_0002.png using Guid(6fa0ed10c6ce2bf4cbb14fa35816a471) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '566a5aceb991bae84283f3741afd245e') in 0.022192 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
