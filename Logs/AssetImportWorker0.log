@@ -1,6 +1,6 @@
 Using pre-set license
 Built from '2022.3/staging' branch; Version is '2022.3.23f1 (dbb3f7c5b5c6) revision 14398455'; Using compiler version '192829333'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26100) 64bit CoreSingleLanguage' Language: 'es' Physical Memory: 7501 MB
+OS: 'Windows 11  (10.0.22631) 64bit Professional' Language: 'es' Physical Memory: 32560 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
 
 COMMAND LINE ARGUMENTS:
@@ -11,13 +11,13 @@ C:\Program Files\Unity\Hub\Editor\2022.3.23f1\Editor\Unity.exe
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
+E:/Facultad/wardens-path
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-54005
-Successfully changed project path to: C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
-C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
+51517
+Successfully changed project path to: E:/Facultad/wardens-path
+E:/Facultad/wardens-path
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -49,65 +49,65 @@ C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path
     "memorysetup-temp-allocator-size-cloud-worker=32768"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [22920] Host "[IP] 192.168.1.24 [Port] 0 [Flags] 2 [Guid] 4188678198 [EditorId] 4188678198 [Version] 1048832 [Id] WindowsEditor(7,Notebook_Simon) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+Player connection [13660] Host "[IP] 192.168.0.173 [Port] 0 [Flags] 2 [Guid] 2689090388 [EditorId] 2689090388 [Version] 1048832 [Id] WindowsEditor(7,Admin) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
 
-Player connection [22920] Host "[IP] 192.168.1.24 [Port] 0 [Flags] 2 [Guid] 4188678198 [EditorId] 4188678198 [Version] 1048832 [Id] WindowsEditor(7,Notebook_Simon) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [13660] Host "[IP] 192.168.0.173 [Port] 0 [Flags] 2 [Guid] 2689090388 [EditorId] 2689090388 [Version] 1048832 [Id] WindowsEditor(7,Admin) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
 
-[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
-Refreshing native plugins compatible for Editor in 73.33 ms, found 4 plugins.
+[Physics::Module] Initialized MultithreadedJobDispatcher with 11 workers.
+Refreshing native plugins compatible for Editor in 16.46 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 2022.3.23f1 (dbb3f7c5b5c6)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/simon/OneDrive/Documentos/GitHub/wardens-path/Assets
+[Subsystems] Discovering subsystems at path E:/Facultad/wardens-path/Assets
 GfxDevice: creating device client; threaded=0; jobified=0
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: AMD Radeon(TM) Graphics (ID=0x164c)
-    Vendor:   ATI
-    VRAM:     3750 MB
-    Driver:   31.0.21921.1000
+    Renderer: NVIDIA GeForce RTX 3050 (ID=0x2582)
+    Vendor:   NVIDIA
+    VRAM:     8042 MB
+    Driver:   32.0.15.7640
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56736
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56572
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.23f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.022611 seconds.
-- Loaded All Assemblies, in  1.372 seconds
+Registered in 0.008316 seconds.
+- Loaded All Assemblies, in  0.417 seconds
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.462 seconds
-Domain Reload Profiling: 1829ms
-	BeginReloadAssembly (767ms)
+- Finished resetting the current domain, in  0.334 seconds
+Domain Reload Profiling: 749ms
+	BeginReloadAssembly (124ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (3ms)
-	RebuildCommonClasses (74ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (166ms)
-	LoadAllAssembliesAndSetupDomain (342ms)
-		LoadAssemblies (763ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (67ms)
+	LoadAllAssembliesAndSetupDomain (170ms)
+		LoadAssemblies (120ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (335ms)
-			TypeCache.Refresh (333ms)
-				TypeCache.ScanAssembly (303ms)
-			ScanForSourceGeneratedMonoScriptInfo (1ms)
+		AnalyzeDomain (168ms)
+			TypeCache.Refresh (165ms)
+				TypeCache.ScanAssembly (150ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (463ms)
+	FinalizeReload (335ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (359ms)
+		SetupLoadedEditorAssemblies (267ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (18ms)
-			SetLoadedEditorAssemblies (11ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (8ms)
 			RefreshPlugins (0ms)
 			BeforeProcessingInitializeOnLoad (2ms)
-			ProcessInitializeOnLoadAttributes (249ms)
-			ProcessInitializeOnLoadMethodAttributes (77ms)
+			ProcessInitializeOnLoadAttributes (185ms)
+			ProcessInitializeOnLoadMethodAttributes (60ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -115,54 +115,55 @@ Domain Reload Profiling: 1829ms
 ========================================================================
 Worker process is ready to serve import requests
 Begin MonoManager ReloadAssembly
-- Loaded All Assemblies, in  2.319 seconds
-Refreshing native plugins compatible for Editor in 38.31 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.890 seconds
+Refreshing native plugins compatible for Editor in 4.89 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  2.179 seconds
-Domain Reload Profiling: 4493ms
-	BeginReloadAssembly (332ms)
+- Finished resetting the current domain, in  0.755 seconds
+Domain Reload Profiling: 1642ms
+	BeginReloadAssembly (181ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (6ms)
+		DisableScriptedObjects (7ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (43ms)
-	RebuildCommonClasses (63ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (87ms)
-	LoadAllAssembliesAndSetupDomain (1814ms)
-		LoadAssemblies (1395ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (597ms)
+		LoadAssemblies (407ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (640ms)
-			TypeCache.Refresh (493ms)
-				TypeCache.ScanAssembly (437ms)
-			ScanForSourceGeneratedMonoScriptInfo (110ms)
-			ResolveRequiredComponents (35ms)
-	FinalizeReload (2181ms)
+		AnalyzeDomain (285ms)
+			TypeCache.Refresh (241ms)
+				TypeCache.ScanAssembly (218ms)
+			ScanForSourceGeneratedMonoScriptInfo (33ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (755ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1629ms)
+		SetupLoadedEditorAssemblies (583ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (26ms)
-			SetLoadedEditorAssemblies (11ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (4ms)
 			RefreshPlugins (0ms)
-			BeforeProcessingInitializeOnLoad (251ms)
-			ProcessInitializeOnLoadAttributes (1112ms)
-			ProcessInitializeOnLoadMethodAttributes (202ms)
-			AfterProcessingInitializeOnLoad (26ms)
+			BeforeProcessingInitializeOnLoad (80ms)
+			ProcessInitializeOnLoadAttributes (372ms)
+			ProcessInitializeOnLoadMethodAttributes (113ms)
+			AfterProcessingInitializeOnLoad (8ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (13ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.32 seconds
-Refreshing native plugins compatible for Editor in 73.68 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.09 seconds
+Refreshing native plugins compatible for Editor in 7.88 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 5781 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 86 unused Assets / (354.1 KB). Loaded Objects now: 6248.
-Memory consumption went from 226.7 MB to 226.3 MB.
-Total: 12.043900 ms (FindLiveObjects: 1.682500 ms CreateObjectMapping: 1.608700 ms MarkObjects: 8.086200 ms  DeleteObjects: 0.662900 ms)
+Unloading 86 unused Assets / (352.6 KB). Loaded Objects now: 6246.
+Memory consumption went from 226.3 MB to 226.0 MB.
+Total: 9.645000 ms (FindLiveObjects: 1.821700 ms CreateObjectMapping: 1.344600 ms MarkObjects: 6.047600 ms  DeleteObjects: 0.429100 ms)
 
 AssetImportParameters requested are different than current active one (requested -> active):
   custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
   custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
   custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
   custom:CustomObjectIndexerAttribute: 72b91833f83ae208fae7752999fa3104 -> 
@@ -176,9 +177,281 @@ AssetImportParameters requested are different than current active one (requested
   custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
 ========================================================================
 Received Import Request.
-  Time since last request: 135122.651087 seconds.
-  path: Assets/Assets/Ui/Uis/Tilesheets/Small tiles/Thin outline/Scenes/SampleScene.unity
-  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Assets/Ui/Uis/Tilesheets/Small tiles/Thin outline/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd94ff2f561f6a30f9947feb4e11f5db7') in 0.011576 seconds
+  Time since last request: 263879.722940 seconds.
+  path: Assets/Scripts/UI
+  artifactKey: Guid(1d04b9cfcf1a1a348a362f6c3246992f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/UI using Guid(1d04b9cfcf1a1a348a362f6c3246992f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a142d1590f390cb35a104dd1d6de589') in 0.003849 seconds
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 282.372023 seconds.
+  path: Assets/Assets/Map
+  artifactKey: Guid(046a8f59fdab67a45ae9b44cee635017) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map using Guid(046a8f59fdab67a45ae9b44cee635017) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7c92b8274a0c87eb08d107d90f9e68b8') in 0.000592 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.008093 seconds.
+  path: Assets/Assets/Map/FBX format
+  artifactKey: Guid(3450a2b7cf60f9a45afbfe0ff40f6877) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format using Guid(3450a2b7cf60f9a45afbfe0ff40f6877) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94c4dcb29c9ef539a465004908cd6e8b') in 0.000681 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.589226 seconds.
+  path: Assets/Assets/Map/FBX format/Catapum.prefab
+  artifactKey: Guid(d8a471f1dd7aa8b4898025a9d32d6118) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/Catapum.prefab using Guid(d8a471f1dd7aa8b4898025a9d32d6118) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a3cb885912ef7dee275b682671401df') in 0.370532 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Assets/Map/FBX format/tile-corner-round.fbx
+  artifactKey: Guid(b75335bc62d3ad0408be29feb4acd490) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-corner-round.fbx using Guid(b75335bc62d3ad0408be29feb4acd490) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd61d85a483c9e04ce510f5d7181ee4b5') in 0.089370 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Assets/Map/FBX format/selection-b.fbx
+  artifactKey: Guid(a6c4fe1b1a0a4cb43a24a59670e5d51b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/selection-b.fbx using Guid(a6c4fe1b1a0a4cb43a24a59670e5d51b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '779c975f3e391190ebfb831b0008b99c') in 0.035934 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Assets/Map/FBX format/spawn-round.fbx
+  artifactKey: Guid(420298be4d6cfa24194adefe43dc10fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/spawn-round.fbx using Guid(420298be4d6cfa24194adefe43dc10fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4566b51db0d6cac2557a942257a925ab') in 0.032752 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Assets/Map/FBX format/tile-river-straight.fbx
+  artifactKey: Guid(7fa164bf4733c024fa5279d98c67f553) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-river-straight.fbx using Guid(7fa164bf4733c024fa5279d98c67f553) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f6a13f803b2f97126bb61fdb32aa2daf') in 0.031646 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Assets/Map/FBX format/tile-river-corner.fbx
+  artifactKey: Guid(77fa44a642a984d44bd4c537d4632e5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-river-corner.fbx using Guid(77fa44a642a984d44bd4c537d4632e5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab1af11bd2cace84e9fb9a70c34a6f3a') in 0.032173 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Map/FBX format/tile-river-waterfall.fbx
+  artifactKey: Guid(163988a5814020b44bec3476ba7fef61) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-river-waterfall.fbx using Guid(163988a5814020b44bec3476ba7fef61) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd7cc703b7fee7307bffbd0532efd8b59') in 0.030291 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Assets/Map/FBX format/tile-corner-inner.fbx
+  artifactKey: Guid(1e351461006eae7448334c6405da9752) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-corner-inner.fbx using Guid(1e351461006eae7448334c6405da9752) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cbe431ce14497145ba7d480917dc9f7a') in 0.035906 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Assets/Map/FBX format/tile-river-transition.fbx
+  artifactKey: Guid(d4b64f7f9667dd54382fd2b373765ef0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-river-transition.fbx using Guid(d4b64f7f9667dd54382fd2b373765ef0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b01183f3a0c463ecdc3394d5855a5401') in 0.030726 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Map/FBX format/selection-a.fbx
+  artifactKey: Guid(2db801a40ba5c7a4580c849593065422) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/selection-a.fbx using Guid(2db801a40ba5c7a4580c849593065422) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d3920fabfe9baab362f6a06fb1d7ab8') in 0.031432 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Assets/Map/FBX format/tile-crystal.fbx
+  artifactKey: Guid(5c980e9b85ce0c34e8bdee3cf6de7d42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-crystal.fbx using Guid(5c980e9b85ce0c34e8bdee3cf6de7d42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f759500156f24288d51989c248f69a5b') in 0.034036 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Assets/Map/FBX format/detail-dirt-large.fbx
+  artifactKey: Guid(a775058964c559a448a60bfd1ecf60c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/detail-dirt-large.fbx using Guid(a775058964c559a448a60bfd1ecf60c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9b7b8c4f412f31cf2c40e01f78420173') in 0.034095 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Assets/Map/FBX format/tile-end.fbx
+  artifactKey: Guid(f9bce48fbfb12cd4b8f78cceea08480e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-end.fbx using Guid(f9bce48fbfb12cd4b8f78cceea08480e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0b1f4f1c1b97d3355aa8ab4a192e384a') in 0.032804 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Assets/Map/FBX format/tile-river-bridge.fbx
+  artifactKey: Guid(c256601c02bbd004eae84dbba0fd9dbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-river-bridge.fbx using Guid(c256601c02bbd004eae84dbba0fd9dbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aac66a9d1f1a135e5a1e969ac14e4dda') in 0.030942 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Assets/Map/FBX format/tile-river-slope-large.fbx
+  artifactKey: Guid(3874d477c2fbe8740b7b81aa318c06c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-river-slope-large.fbx using Guid(3874d477c2fbe8740b7b81aa318c06c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3c3f06bf9babfe370cb54e33f63cc72e') in 0.034387 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Assets/Map/FBX format/tile-dirt.fbx
+  artifactKey: Guid(d5a72cf0c2a8e0345b15095fa91bd633) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-dirt.fbx using Guid(d5a72cf0c2a8e0345b15095fa91bd633) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33014fe3cc8a639afbc75eca42b9de58') in 0.033416 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Assets/Map/FBX format/detail-rocks.fbx
+  artifactKey: Guid(4b0e987338a4a634a9118d8fe7fd7608) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/detail-rocks.fbx using Guid(4b0e987338a4a634a9118d8fe7fd7608) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '625a420a5007e39fe0e43775bd2f535a') in 0.030064 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Assets/Map/FBX format/spawn-square.fbx
+  artifactKey: Guid(939643473d3f9c347852cc5a0cfa996a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/spawn-square.fbx using Guid(939643473d3f9c347852cc5a0cfa996a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '61de0540a29ad4b00e9087c455079fb8') in 0.031057 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 2.252536 seconds.
+  path: Assets/Assets/Map/FBX format/tile-spawn-end.fbx
+  artifactKey: Guid(5b89084abb3697b409e04d7ac53bf88a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-spawn-end.fbx using Guid(5b89084abb3697b409e04d7ac53bf88a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe79b1e1ef3aee3369ac0b3a33e2da95') in 0.038597 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Assets/Map/FBX format/tile-tree-double.fbx
+  artifactKey: Guid(076e16562d494254b9c90ac1b8575482) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-tree-double.fbx using Guid(076e16562d494254b9c90ac1b8575482) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3f453ce893a79bb176a57e5c115d4fdc') in 0.038586 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Map/FBX format/tile-tree.fbx
+  artifactKey: Guid(dc504071b43c88340b67db0ca4ac84a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-tree.fbx using Guid(dc504071b43c88340b67db0ca4ac84a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '853ffed9187042959040cacc24d585af') in 0.031690 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Assets/Map/FBX format/tile-transition.fbx
+  artifactKey: Guid(5260d61893ea7524d8beeb08c6aa419f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-transition.fbx using Guid(5260d61893ea7524d8beeb08c6aa419f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe95332bc7e1844f0ca77371a85b27fe') in 0.034413 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Assets/Map/FBX format/tile-straight.fbx
+  artifactKey: Guid(e775ac2a98950454a8ec4e3a8570327d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-straight.fbx using Guid(e775ac2a98950454a8ec4e3a8570327d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d732ed76ac386a22d7bc74d1668dac4') in 0.035684 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Map/FBX format/tile-straight-slope.fbx
+  artifactKey: Guid(6adef259cbc251b4693f518693d206e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-straight-slope.fbx using Guid(6adef259cbc251b4693f518693d206e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6889e6f1ed1eace8b13f1540fed2a876') in 0.042364 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.177699 seconds.
+  path: Assets/Assets/Map/FBX format/tile-wide-split.fbx
+  artifactKey: Guid(d4435a47028847e42afbf2c2822207ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/tile-wide-split.fbx using Guid(d4435a47028847e42afbf2c2822207ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f8ba8353e2e078fcf8c04c7e9f593cda') in 0.032982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Map/FBX format/wood-structure.fbx
+  artifactKey: Guid(9548b08702cb7d144ad37007ebc25d08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/wood-structure.fbx using Guid(9548b08702cb7d144ad37007ebc25d08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'af01dc20828bfb2e0108ab6782f1daa1') in 0.038804 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Map/FBX format/weapon-ammo-cannonball.fbx
+  artifactKey: Guid(ffddf87084312264fa9896f15557ea9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/weapon-ammo-cannonball.fbx using Guid(ffddf87084312264fa9896f15557ea9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e1232d6c90c21e67dcb568efd15bd1fd') in 0.039256 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Assets/Map/FBX format/wood-structure-high.fbx
+  artifactKey: Guid(c1f1ab624063c0943877892e80016a86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/wood-structure-high.fbx using Guid(c1f1ab624063c0943877892e80016a86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26bd25b31afa6aaa5e0918d82255fdfc') in 0.042733 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Assets/Map/FBX format/wood-structure-part.fbx
+  artifactKey: Guid(d74895975e9b03e4a92eca0c2918e855) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/wood-structure-part.fbx using Guid(d74895975e9b03e4a92eca0c2918e855) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '780bad9317e1d31b56c6e05b54c55fbe') in 0.038067 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Assets/Map/FBX format/weapon-ammo-boulder.fbx
+  artifactKey: Guid(5065c713c3ae032409e4ccb08a8c7176) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/weapon-ammo-boulder.fbx using Guid(5065c713c3ae032409e4ccb08a8c7176) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd27171897191c3d3ed207a359421c71d') in 0.041042 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Assets/Map/FBX format/weapon-cannon.fbx
+  artifactKey: Guid(9b2642986d73bec4ebe203ae2b88a8c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/weapon-cannon.fbx using Guid(9b2642986d73bec4ebe203ae2b88a8c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cfbb46a05f4ea3317c40e39b15ad0442') in 0.044758 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Assets/Map/FBX format/weapon-turret.fbx
+  artifactKey: Guid(3b44b6a1b36272a49851ef971914937b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Assets/Map/FBX format/weapon-turret.fbx using Guid(3b44b6a1b36272a49851ef971914937b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a0a635c784f84472ee7a09bdbb82a5c') in 0.036526 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
