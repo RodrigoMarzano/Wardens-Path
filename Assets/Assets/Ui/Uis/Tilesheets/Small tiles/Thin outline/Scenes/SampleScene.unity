@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028378, g: 0.22571412, b: 0.30692285, a: 1}
+  m_IndirectSpecularColor: {r: 0.18028352, g: 0.22571376, b: 0.30692244, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -817331,6 +817331,74 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 2045441751}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2045517234
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.364851
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.2314
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.2297177
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7004629159345819003, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_Name
+      value: Jugador
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 71984743d567ffb4fbb565929aff4977, type: 3}
 --- !u!1001 &2045656299
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -849509,6 +849577,7 @@ GameObject:
   - component: {fileID: 2128345472}
   - component: {fileID: 2128345471}
   - component: {fileID: 2128345470}
+  - component: {fileID: 2128345473}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -849524,13 +849593,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2128345468}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.063892774, y: 0.87007123, z: -0.11715261, w: -0.47451994}
-  m_LocalPosition: {x: -4.87, y: 1.77, z: 8.92}
+  m_LocalRotation: {x: 0.38268343, y: 0, z: 0, w: 0.92387956}
+  m_LocalPosition: {x: 0, y: 5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1067594943}
-  m_LocalEulerAnglesHint: {x: 15.337, y: 237.21399, z: 0}
+  m_LocalEulerAnglesHint: {x: 45, y: 0, z: 0}
 --- !u!114 &2128345470
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -849614,10 +849683,10 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: -100
   far clip plane: 1000
   field of view: 60
-  orthographic: 0
+  orthographic: 1
   orthographic size: 5
   m_Depth: 0
   m_CullingMask:
@@ -849634,6 +849703,22 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
+--- !u!114 &2128345473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2128345468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 344d3106b913a334aa822dd18f213124, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  yOffset: 0
+  zOffset: 0
+  minZoom: 1
+  maxZoom: 10
 --- !u!1001 &2129008096
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -856440,3 +856525,4 @@ SceneRoots:
   - {fileID: 285207163}
   - {fileID: 1269122027}
   - {fileID: 1168066076}
+  - {fileID: 2045517234}
