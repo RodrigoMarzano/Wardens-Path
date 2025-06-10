@@ -11,8 +11,8 @@ public class VidaEnemigo : MonoBehaviour
     public Dictionary<string, int> tablaDeDaños = new Dictionary<string, int>
     {
         { "Arrow", 10 },      
-        { "IronArrow", 15 },  
-        { "Rock", 20 } 
+        { "Rock", 20 },  
+        { "CannonBall", 30 } 
     };
 
     private void Start()
