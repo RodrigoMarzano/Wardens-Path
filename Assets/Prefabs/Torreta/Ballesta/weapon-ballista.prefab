@@ -31,8 +31,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.19152716, z: -0, w: 0.98148733}
   m_LocalPosition: {x: -8.111, y: 0.333, z: 6.46}
-  m_LocalScale: {x: 0.3, y: 0.3, z: 0.3}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.1, y: 0.1, z: 0.1}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1271334220111958102}
   - {fileID: 2185373528057764498}
@@ -202,7 +202,6 @@ MonoBehaviour:
     type: 3}
   shootPoint: {fileID: 2185373528057764498}
   detectionZone: {fileID: 7877581484571565760}
-  shootSound: {fileID: 0}
 --- !u!135 &7877581484571565760
 SphereCollider:
   m_ObjectHideFlags: 0
