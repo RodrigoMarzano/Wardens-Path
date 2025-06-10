@@ -52,6 +52,12 @@ public class Options : MonoBehaviour
         pausePanel.SetActive(false);
     }
 
+    public void BackFromSave()
+    {
+        savePanel.SetActive(false);
+        pausePanel.SetActive(true);
+    }
+
     public void OpenLevels()
     {
         Time.timeScale = 1f; 
