@@ -31,11 +31,17 @@ public class VidaOrcos : MonoBehaviour
         {
             currentHelth = 0;
         }
+        
+       
     }
 
+
     private void OnCollisionEnter(Collision collision)
+
     {
-        if(CompareTag("Arrow"))
+        
+       
+        if (CompareTag("Arrow"))
         {
             TakeDamage(1);
         }
@@ -52,4 +58,5 @@ public class VidaOrcos : MonoBehaviour
             TakeDamage(2);
         }
     }
+
 }

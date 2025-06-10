@@ -15,9 +15,9 @@ public class Ballesta : MonoBehaviour
     [Header("Zona de detección")]
     public Collider detectionZone;
 
-    [Header("Efectos")]
-    public AudioClip shootSound;
-    private AudioSource audioSource;
+    //[Header("Efectos")]
+    //public AudioClip shootSound;
+   // private AudioSource audioSource;
 
     private Transform targetEnemy;
     private float lastShotTime = -Mathf.Infinity;
@@ -26,8 +26,8 @@ public class Ballesta : MonoBehaviour
 
     void Start()
     {
-        animator = GetComponent<Animator>();
-        audioSource = GetComponent<AudioSource>();
+      //  animator = GetComponent<Animator>();
+       // audioSource = GetComponent<AudioSource>();
 
         
         if (detectionZone == null)
@@ -54,13 +54,16 @@ public class Ballesta : MonoBehaviour
     IEnumerator ShootRoutine(Transform target)
     {
         isShooting = true;
-        if (animator != null) animator.SetTrigger("Shoot");
+      //  if (animator != null) animator.SetTrigger("Shoot");
 
         yield return new WaitForSeconds(0.5f);
 
-        PlaySound(shootSound);
+      //  PlaySound(shootSound);
 
         GameObject bullet = Instantiate(bulletPrefab, shootPoint.position, shootPoint.rotation);
+        var arrow = bullet.GetComponent<Bullet>();
+        arrow.target = targetEnemy;
+        arrow.bulletVelocity = bulletSpeed;
         Rigidbody rb = bullet.GetComponent<Rigidbody>();
         if (rb != null)
         {
@@ -68,15 +71,17 @@ public class Ballesta : MonoBehaviour
             rb.velocity = shootDir * bulletSpeed;
         }
 
-        Destroy(bullet, 5f);
+        Destroy(bullet, 3f);
         lastShotTime = Time.time;
         isShooting = false;
     }
 
     private void OnTriggerEnter(Collider other)
     {
+        
         if (other.CompareTag("Enemigo"))
         {
+         
             targetEnemy = other.transform;
         }
     }
@@ -89,11 +94,11 @@ public class Ballesta : MonoBehaviour
         }
     }
 
-    void PlaySound(AudioClip clip)
+   /* void PlaySound(AudioClip clip)
     {
         if (clip != null)
         {
             audioSource.PlayOneShot(clip);
         }
-    }
+    }*/
 }
