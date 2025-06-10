@@ -6,13 +6,13 @@ public class MenuPrincipal : MonoBehaviour
     
     public void Play()
     {
-        SceneManager.LoadScene("SampleScene");  
+        SceneManager.LoadScene("Game");  
     }
 
     
     public void Options()
     {
-        SceneManager.LoadScene("Tuto_fin");  
+        SceneManager.LoadScene("");  
     }
 
     
