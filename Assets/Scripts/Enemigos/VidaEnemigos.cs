@@ -12,7 +12,7 @@ public class VidaEnemigo : MonoBehaviour
     {
         { "Arrow", 10 },      
         { "Rock", 50 },  
-        { "CannonBall", 30 } 
+        { "CannonBall", 80 } 
     };
 
     private void Start()
@@ -51,4 +51,6 @@ public class VidaEnemigo : MonoBehaviour
             Destroy(otro.gameObject);
         }
     }
+
+    
 }
