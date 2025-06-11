@@ -1,13 +1,16 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class MovimientoJugador : MonoBehaviour
 {
     [SerializeField] private float walkSpeed;
+    [SerializeField] private LayerMask terreno;
 
     private Vector3 movment;
+    private Vector3 lastMovment;
     private CharacterController controller;
     
     void Start()
@@ -27,6 +30,10 @@ public class MovimientoJugador : MonoBehaviour
     }
     private void MovePlayer()
     {
-        controller.Move(movment * walkSpeed * Time.deltaTime);
+        if (Physics.Raycast(transform.position, Vector3.down, 1f, terreno) || movment == -lastMovment)
+        {
+            controller.Move(movment * walkSpeed * Time.deltaTime);
+            lastMovment = movment;
+        }
     }
 }

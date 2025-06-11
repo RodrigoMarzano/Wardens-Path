@@ -35,21 +35,16 @@ public class HexTile : MonoBehaviour
         }
         meshRenderer.material.color = defaultColor;
     }
-    public void SelectTile()
-    {
-        if (isOccupied)
-        {
-            Debug.Log("Ya hay un edificio en este tile.");
-            return;
-        }
-        BuildMenu.instance.OpenMenu(this);
-    }
-
     public void PlaceBuilding(GameObject prefab)
     {
         if (prefab == null || isOccupied)
             return;
         buildingInstance = Instantiate(prefab, transform.position + buildingOffset, Quaternion.identity);
         isOccupied = true;
+    }
+    public void DestroyBuilding()
+    {
+        Destroy(buildingInstance);
+        isOccupied = false;
     }
 }

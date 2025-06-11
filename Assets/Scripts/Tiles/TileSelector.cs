@@ -4,7 +4,6 @@ using UnityEngine.Tilemaps;
 public class TileSelector : MonoBehaviour
 {
     public LayerMask terrenoElevado;
-    public GameObject a;
     Camera cam;
     private void Start()
     {
@@ -25,7 +24,7 @@ public class TileSelector : MonoBehaviour
                 GameObject clickedObject = hit.collider.gameObject;
                 if (clickedObject.TryGetComponent<HexTile>(out HexTile cell))
                 {
-                    cell.PlaceBuilding(a);
+                    BuildMenu.instance.OpenMenu(cell);
                 }
             }
         }
