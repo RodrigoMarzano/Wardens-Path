@@ -24,7 +24,7 @@ public class VidaEnemigo : MonoBehaviour
                 break;
             case TipoEnemigo.Zombie:
                 vidaActual = 30;
-                break;//ssssasdwasdadw
+                break;
         }
 
         Debug.Log($"Enemigo inicializado: {tipoEnemigo}, Vida: {vidaActual}");
@@ -54,7 +54,7 @@ public class VidaEnemigo : MonoBehaviour
         {
             Debug.Log($"Objeto dañino detectado: {otro.gameObject.tag}, Daño infligido: {tablaDeDaños[otro.gameObject.tag]}");
             RecibirDaño(tablaDeDaños[otro.gameObject.tag]);
-            Destroy(otro.gameObject);
+            //Destroy(otro.gameObject);
         }
         else
         {

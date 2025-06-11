@@ -44,7 +44,7 @@ public class Cannon : MonoBehaviour
             rb.velocity = shootDir * bulletSpeed;
         }
 
-        Destroy(bullet, 3f);
+       // Destroy(bullet, 3f);
         lastShotTime = Time.time;
         isShooting = false;
     }
