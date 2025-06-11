@@ -17,7 +17,7 @@ public class VidaEnemigo : MonoBehaviour
 
     private void Start()
     {
-        
+
         switch (tipoEnemigo)
         {
             case TipoEnemigo.Orco:
@@ -28,7 +28,6 @@ public class VidaEnemigo : MonoBehaviour
                 break;
         }
 
-        
     }
 
     public void RecibirDaño(int cantidadDaño)
