@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5832877060187403112}
   - component: {fileID: 3847900079300761591}
   - component: {fileID: 7569209882333521906}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: weapon-ammo-boulder
   m_TagString: Rock
   m_Icon: {fileID: 0}
