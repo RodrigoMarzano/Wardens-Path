@@ -26,5 +26,10 @@ public class MovimientoOrcos : MonoBehaviour
             other.gameObject.GetComponentInParent<BaseVida>().PerderVida(danio);
             Destroy(gameObject);
         }
+        if (other.CompareTag("Catapulta"))
+        {
+            other.gameObject.GetComponent<Catapulta>().targetEnemy=transform;
+            
+        }
     }
 }

@@ -11,7 +11,7 @@ public class VidaEnemigo : MonoBehaviour
     public Dictionary<string, int> tablaDeDaños = new Dictionary<string, int>
     {
         { "Arrow", 10 },      
-        { "Rock", 20 },  
+        { "Rock", 50 },  
         { "CannonBall", 30 } 
     };
 
@@ -46,6 +46,7 @@ public class VidaEnemigo : MonoBehaviour
     {
         if (tablaDeDaños.ContainsKey(otro.gameObject.tag))
         {
+            Debug.Log(otro.gameObject.tag); 
             RecibirDaño(tablaDeDaños[otro.gameObject.tag]);
             Destroy(otro.gameObject); 
         }
