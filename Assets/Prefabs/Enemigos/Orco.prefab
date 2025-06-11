@@ -419,6 +419,7 @@ GameObject:
   - component: {fileID: 4948774325498537107}
   - component: {fileID: 4191869576877766928}
   - component: {fileID: 8758054940219279858}
+  - component: {fileID: 5285579313175342516}
   m_Layer: 10
   m_Name: Orco
   m_TagString: Enemigo
@@ -502,3 +503,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   danio: 0
+--- !u!114 &5285579313175342516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8319408016768311401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9bdf1bd651f66245b57058a71ee34b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoEnemigo: 0
+  vidaActual: 0

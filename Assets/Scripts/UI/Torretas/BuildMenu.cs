@@ -7,9 +7,9 @@ public class BuildMenu : MonoBehaviour
     private HexTile selectedTile; // Guarda el tile donde se instanciará el edificio
 
     [Header("Prefabs de edificios")]
-    public GameObject housePrefab;
-    public GameObject towerPrefab;
-    public GameObject factoryPrefab;
+    public GameObject crossbowPrefab;
+    public GameObject catapultPrefab;
+    public GameObject cannonPrefab;
 
     private void Awake()
     {
@@ -33,21 +33,21 @@ public class BuildMenu : MonoBehaviour
         selectedTile.DestroyBuilding();
         CloseMenu();
     }
-    public void BuildHouse()
+    public void BuildCrossbow()
     {
-        selectedTile.PlaceBuilding(housePrefab);
+        selectedTile.PlaceBuilding(crossbowPrefab);
         CloseMenu();
     } 
 
-    public void BuildTower()
+    public void BuildCatapult()
     {
-        selectedTile.PlaceBuilding(towerPrefab);
+        selectedTile.PlaceBuilding(catapultPrefab);
         CloseMenu();
     }
 
-    public void BuildFactory()
+    public void BuildCannon()
     {
-        selectedTile.PlaceBuilding(factoryPrefab);
+        selectedTile.PlaceBuilding(cannonPrefab);
         CloseMenu();
     }
 }

@@ -108370,7 +108370,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -108390,7 +108390,9 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Torreta
+  m_Text: 'Crossbow
+
+'
 --- !u!222 &250992400
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -114070,7 +114072,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -114090,9 +114092,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Herreria
-
-'
+  m_Text: Cannon
 --- !u!222 &263317428
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -137388,7 +137388,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2137185291}
         m_TargetAssemblyTypeName: BuildMenu, Assembly-CSharp
-        m_MethodName: BuildFactory
+        m_MethodName: BuildCannon
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -351989,7 +351989,7 @@ PrefabInstance:
     - target: {fileID: 9090463084522590077, guid: 796012234a306a44081126994c24906a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.084
+      value: -10.381
       objectReference: {fileID: 0}
     - target: {fileID: 9090463084522590077, guid: 796012234a306a44081126994c24906a,
         type: 3}
@@ -351999,7 +351999,7 @@ PrefabInstance:
     - target: {fileID: 9090463084522590077, guid: 796012234a306a44081126994c24906a,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 15.054
+      value: 10.274
       objectReference: {fileID: 0}
     - target: {fileID: 9090463084522590077, guid: 796012234a306a44081126994c24906a,
         type: 3}
@@ -352039,11 +352039,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8319408016768311401, guid: 796012234a306a44081126994c24906a,
-        type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1476690343}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 796012234a306a44081126994c24906a, type: 3}
 --- !u!1001 &834002307
 PrefabInstance:
@@ -383831,7 +383827,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -503629,7 +503625,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -510278,7 +510274,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2137185291}
         m_TargetAssemblyTypeName: BuildMenu, Assembly-CSharp
-        m_MethodName: BuildHouse
+        m_MethodName: BuildCatapult
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -525631,7 +525627,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -525651,7 +525647,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Casa
+  m_Text: Catapult
 --- !u!222 &1240994990
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -635319,26 +635315,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1476595007}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1476690338 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8319408016768311401, guid: 796012234a306a44081126994c24906a,
-    type: 3}
-  m_PrefabInstance: {fileID: 833934918}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1476690343
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1476690338}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9bdf1bd651f66245b57058a71ee34b4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  tipoEnemigo: 0
-  vidaActual: 0
 --- !u!1001 &1476818313
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -651121,7 +651097,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2137185291}
         m_TargetAssemblyTypeName: BuildMenu, Assembly-CSharp
-        m_MethodName: BuildTower
+        m_MethodName: BuildCrossbow
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -839991,8 +839967,8 @@ RectTransform:
   - {fileID: 1510966239}
   - {fileID: 1208368351}
   - {fileID: 315734203}
-  - {fileID: 1145477917}
   - {fileID: 758924699}
+  - {fileID: 1145477917}
   m_Father: {fileID: 2059319786}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -921803,11 +921779,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   menuUI: {fileID: 1940259233}
-  housePrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
+  crossbowPrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
     type: 3}
-  towerPrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
+  catapultPrefab: {fileID: 2015784997304888229, guid: 091cbd2d54eebea4781b5cb4149b7a7e,
     type: 3}
-  factoryPrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
+  cannonPrefab: {fileID: 1516355265668435590, guid: 076f184a38f05ef4391c504e8a38bd36,
     type: 3}
 --- !u!1001 &2137477423
 PrefabInstance:
