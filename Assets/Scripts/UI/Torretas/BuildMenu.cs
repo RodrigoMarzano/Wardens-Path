@@ -4,7 +4,7 @@ public class BuildMenu : MonoBehaviour
 {
     public static BuildMenu instance;
     public GameObject menuUI;
-    private Tile selectedTile; // Guarda el tile donde se instanciará el edificio
+    private HexTile selectedTile; // Guarda el tile donde se instanciará el edificio
 
     [Header("Prefabs de edificios")]
     public GameObject housePrefab;
@@ -17,7 +17,7 @@ public class BuildMenu : MonoBehaviour
         menuUI.SetActive(false); // Oculta el menú al inicio
     }
 
-    public void OpenMenu(Tile tile)
+    public void OpenMenu(HexTile tile)
     {
         selectedTile = tile;
         menuUI.SetActive(true); // Muestra el menú
