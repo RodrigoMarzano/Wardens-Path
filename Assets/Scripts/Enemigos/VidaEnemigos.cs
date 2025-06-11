@@ -44,11 +44,11 @@ public class VidaEnemigo : MonoBehaviour
 
     private void OnTriggerEnter(Collider otro)
     {
-        if (tablaDeDaños.ContainsKey(otro.gameObject.tag))
+        if (otro.CompareTag("Enemigo") && tablaDeDaños.ContainsKey(otro.gameObject.tag))
         {
-            Debug.Log(otro.gameObject.tag); 
+            Debug.Log(otro.gameObject.tag);
             RecibirDaño(tablaDeDaños[otro.gameObject.tag]);
-            Destroy(otro.gameObject); 
+            Destroy(otro.gameObject);
         }
     }
 }
