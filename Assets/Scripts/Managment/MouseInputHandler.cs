@@ -10,8 +10,8 @@ using UnityEngine.Tilemaps;
 
 public class MouseInputHandler : MonoBehaviour
 {
-    [SerializeField] private LayerMask terrenoElevado;
-    [SerializeField] private LayerMask estructuras;
+    [SerializeField] private LayerMask highGround;
+    [SerializeField] private LayerMask buildings;
     [SerializeField] private LayerMask UILayer;
     [SerializeField] private GameObject canvas;
     
@@ -36,7 +36,7 @@ public class MouseInputHandler : MonoBehaviour
             if (EventSystem.current.IsPointerOverGameObject())
                 return;
             Ray ray = cam.ScreenPointToRay(Input.mousePosition);
-            if (Physics.Raycast(ray, out RaycastHit hit, Mathf.Infinity, terrenoElevado))
+            if (Physics.Raycast(ray, out RaycastHit hit, Mathf.Infinity, highGround))
             {
                 clickedObject = hit.collider.gameObject;
                 if (clickedObject.TryGetComponent<HexTile>(out HexTile cell))
@@ -44,12 +44,12 @@ public class MouseInputHandler : MonoBehaviour
                     BuildMenu.instance.OpenMenu(cell);
                 }
             }
-            else if (Physics.Raycast(ray, out RaycastHit hit2, Mathf.Infinity, estructuras))
+            else if (Physics.Raycast(ray, out RaycastHit hit2, Mathf.Infinity, buildings))
             {
                 clickedObject = hit2.collider.gameObject;
                 if (clickedObject.TryGetComponent<DayNight>(out DayNight dn))
                 {
-                    dn.selecionado = true;
+                    dn.slected = true;
                 }
             }
             else if (clickedObject != null)
@@ -59,7 +59,7 @@ public class MouseInputHandler : MonoBehaviour
     private void MouseHover()
     {
         Ray ray = cam.ScreenPointToRay(Input.mousePosition);
-        if (Physics.Raycast(ray, out RaycastHit hit, Mathf.Infinity, terrenoElevado))
+        if (Physics.Raycast(ray, out RaycastHit hit, Mathf.Infinity, highGround))
         {
             GameObject hovered = hit.collider.gameObject;
             if (hovered.TryGetComponent<HexTile>(out HexTile tile))

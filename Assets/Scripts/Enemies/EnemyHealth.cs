@@ -1,0 +1,26 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
+
+public class EnemyHealth : MonoBehaviour
+{
+    [SerializeField] private int health;
+
+    private UnityEvent onDeath = new();
+
+    private void Start()
+    {
+        onDeath.AddListener(Death);
+    }
+    public void TakeDamage(int dmg)
+    {
+        health -= dmg;
+        if (health <= 0) 
+            onDeath?.Invoke();
+    }
+    private void Death()
+    {
+        Destroy(gameObject);
+    }
+}

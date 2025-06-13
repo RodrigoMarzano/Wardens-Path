@@ -5,15 +5,16 @@ using UnityEngine.UI;
 
 public class DayNight : MonoBehaviour
 {
-    [Header("Referencias")]
+    [Header("References")]
     public GameObject finishDayMenu;
     [SerializeField] private Transform directionalLight;
-    [Header("Atributos")]
+
+    [Header("Attributes")]
     [SerializeField] private Quaternion rotationDay;
     [SerializeField] private Quaternion rotationNight;
     [SerializeField] private float transitionSpeed;
 
-    [HideInInspector] public bool selecionado;
+    [HideInInspector] public bool slected;
 
     public static UnityEvent startNightEvent = new();
     private float timeCount = 0f;
@@ -65,9 +66,9 @@ public class DayNight : MonoBehaviour
     }
     private void DayNightMenu()
     {
-        if (selecionado)
+        if (slected)
         {
-            selecionado = false;
+            slected = false;
             finishDayMenu.SetActive(true);  
         }
     }

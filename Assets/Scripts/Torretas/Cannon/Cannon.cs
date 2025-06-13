@@ -4,15 +4,15 @@ using UnityEngine;
 [RequireComponent(typeof(AudioSource))]
 public class Cannon : MonoBehaviour
 {
-    [Header("Configuración")]
-    public float bulletSpeed = 20f;
-    public float timeBetweenShots = 1.5f;
-
-    [Header("Disparo")]
-    public GameObject bulletPrefab;
+    [Header("References")]
+    public GameObject projectilePrefab;
     public Transform shootPoint;
 
-    public Transform targetEnemy;
+    [Header("Attributes")]
+    public float projectileVelocity = 20f;
+    public float timeBetweenShots = 1.5f;
+
+    [HideInInspector] public Transform targetEnemy;
     private float lastShotTime = -Mathf.Infinity;
     private bool isShooting = false;
 
@@ -36,12 +36,12 @@ public class Cannon : MonoBehaviour
         isShooting = true;
         yield return new WaitForSeconds(0.5f);
 
-        GameObject bullet = Instantiate(bulletPrefab, shootPoint.position, shootPoint.rotation);
-        Rigidbody rb = bullet.GetComponent<Rigidbody>();
+        GameObject projectile = Instantiate(projectilePrefab, shootPoint.position, shootPoint.rotation);
+        Rigidbody rb = projectile.GetComponent<Rigidbody>();
         if (rb != null)
         {
             Vector3 shootDir = (target.position - shootPoint.position).normalized;
-            rb.velocity = shootDir * bulletSpeed;
+            rb.velocity = shootDir * projectileVelocity;
         }
 
        // Destroy(bullet, 3f);

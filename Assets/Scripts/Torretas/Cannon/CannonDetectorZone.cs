@@ -7,7 +7,7 @@ public class CannonDetectorDetecter : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         
-        if (other.CompareTag("Enemigo"))
+        if (other.CompareTag("Enemy"))
         {
            
             cannon.SetTarget(other.transform);
@@ -16,7 +16,7 @@ public class CannonDetectorDetecter : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Enemigo"))
+        if (other.CompareTag("Enemy"))
         {
             cannon.ClearTarget();
         }
