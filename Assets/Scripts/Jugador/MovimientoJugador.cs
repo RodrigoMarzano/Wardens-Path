@@ -1,7 +1,4 @@
-using System;
 using System.Collections;
-using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 
 public class MovimientoJugador : MonoBehaviour
@@ -12,7 +9,9 @@ public class MovimientoJugador : MonoBehaviour
     private Vector3 movment;
     private Vector3 lastMovment;
     private CharacterController controller;
-    
+
+    public Animator animator;
+
     void Start()
     {
         controller = GetComponent<CharacterController>();
@@ -26,8 +25,13 @@ public class MovimientoJugador : MonoBehaviour
 
     private void MovementInputs()
     {
-        movment = new Vector3(Input.GetAxisRaw("Horizontal"),0,Input.GetAxisRaw("Vertical"));
+        movment = new Vector3(Input.GetAxisRaw("Horizontal"), 0, Input.GetAxisRaw("Vertical"));
+
+        // Animaciones
+        animator.SetFloat("MoveX", movment.x);
+        animator.SetFloat("MoveY", movment.z);
     }
+
     private void MovePlayer()
     {
         if (Physics.Raycast(transform.position, Vector3.down, 1f, terreno) || movment == -lastMovment)
