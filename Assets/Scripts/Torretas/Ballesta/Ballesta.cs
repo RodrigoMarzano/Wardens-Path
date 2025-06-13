@@ -79,7 +79,6 @@ public class Ballesta : MonoBehaviour
         
         if (other.CompareTag("Enemigo"))
         {
-         
             targetEnemy = other.transform;
         }
     }

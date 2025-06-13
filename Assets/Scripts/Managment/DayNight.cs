@@ -1,25 +1,38 @@
+using System.Threading;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
 
 public class DayNight : MonoBehaviour
 {
-    [SerializeField] private GameObject dirLight;
+    [Header("Referencias")]
+    public GameObject finishDayMenu;
+    [SerializeField] private Transform directionalLight;
+    [Header("Atributos")]
     [SerializeField] private Quaternion rotationDay;
     [SerializeField] private Quaternion rotationNight;
+    [SerializeField] private float transitionSpeed;
+
     [HideInInspector] public bool selecionado;
-    [HideInInspector] public static bool dayFinished = false;
-    public GameObject finishDayMenu;
-    public static UnityEvent dayFinishedEvent = new();
+
+    public static UnityEvent startNightEvent = new();
+    private float timeCount = 0f;
+    private bool startNight = false;
+    private bool isTransitioning = false;
+    private void Awake()
+    {
+        directionalLight.rotation = rotationDay;
+    }
     private void Start()
     {
         finishDayMenu.SetActive(false);
-        dayFinishedEvent.AddListener(SwitchDayNight);
-        dayFinishedEvent?.Invoke();
+        startNightEvent.AddListener(SwitchDayNight);
     }
     private void Update()
     {
         DayNightMenu();
+        if (isTransitioning)
+            DayNightCycle();
     }
     public void CloseMenu()
     {
@@ -28,21 +41,26 @@ public class DayNight : MonoBehaviour
     public void FinishDay()
     {
         finishDayMenu.SetActive(false);
-        dayFinishedEvent?.Invoke();
+        startNightEvent?.Invoke();
     }
     private void SwitchDayNight()
     {
-        if (dayFinished)
+        startNight = !startNight;
+        if (startNight)
+            EnemySpawner.instance.startWave?.Invoke();
+        timeCount = 0f;
+        isTransitioning = true;
+    }
+    private void DayNightCycle()
+    {
+        timeCount += Time.deltaTime * transitionSpeed;
+        float t = Mathf.Clamp01(timeCount);
+        Quaternion target = startNight ? rotationNight : rotationDay;
+        directionalLight.rotation = Quaternion.Lerp(directionalLight.rotation, target, t);
+        if (Quaternion.Angle(directionalLight.rotation, target) < 0.1f)
         {
-            Quaternion.Slerp(dirLight.transform.rotation, rotationNight, 1);
-            //dirLight.transform.rotation = rotationNight;
-            dayFinished = false;
-        }
-        else
-        {
-            Quaternion.Slerp(dirLight.transform.rotation, rotationDay, 1);
-            //dirLight.transform.rotation = rotationDay;
-            dayFinished = true;
+            directionalLight.rotation = target;
+            isTransitioning = false;
         }
     }
     private void DayNightMenu()
