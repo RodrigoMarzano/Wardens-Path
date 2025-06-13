@@ -14,6 +14,7 @@ public class BaseVida : MonoBehaviour
     public void PerderVida(float danio)
     {
         vida -= danio;
+        EnemySpawner.onEnemyDestroy.Invoke();
         if (vida <= 0) 
             vida = 0;
     }

@@ -27,38 +27,39 @@ public class VidaEnemigo : MonoBehaviour
                 break;
         }
 
-        Debug.Log($"Enemigo inicializado: {tipoEnemigo}, Vida: {vidaActual}");
+        //Debug.Log($"Enemigo inicializado: {tipoEnemigo}, Vida: {vidaActual}");
     }
 
     public void RecibirDaño(int cantidadDaño)
     {
-        Debug.Log($"Recibiendo daño: {cantidadDaño}, Vida antes del golpe: {vidaActual}");
+        //Debug.Log($"Recibiendo daño: {cantidadDaño}, Vida antes del golpe: {vidaActual}");
         vidaActual -= cantidadDaño;
 
         if (vidaActual <= 0)
         {
-            Debug.Log($"Enemigo {tipoEnemigo} ha sido destruido");
+            //Debug.Log($"Enemigo {tipoEnemigo} ha sido destruido");
             Destroy(gameObject);
+            EnemySpawner.onEnemyDestroy.Invoke();
         }
         else
         {
-            Debug.Log($"Vida restante del enemigo {tipoEnemigo}: {vidaActual}");
+            //Debug.Log($"Vida restante del enemigo {tipoEnemigo}: {vidaActual}");
         }
     }
 
     private void OnTriggerEnter(Collider otro)
     {
-        Debug.Log($"Colisión detectada con: {otro.gameObject.name}, Tag: {otro.gameObject.tag}");
+       // Debug.Log($"Colisión detectada con: {otro.gameObject.name}, Tag: {otro.gameObject.tag}");
 
         if (tablaDeDaños.ContainsKey(otro.gameObject.tag))
         {
-            Debug.Log($"Objeto dañino detectado: {otro.gameObject.tag}, Daño infligido: {tablaDeDaños[otro.gameObject.tag]}");
+           // Debug.Log($"Objeto dañino detectado: {otro.gameObject.tag}, Daño infligido: {tablaDeDaños[otro.gameObject.tag]}");
             RecibirDaño(tablaDeDaños[otro.gameObject.tag]);
             //Destroy(otro.gameObject);
         }
         else
         {
-            Debug.Log("El objeto que colisionó no está en la tabla de daños.");
+           // Debug.Log("El objeto que colisionó no está en la tabla de daños.");
         }
     }
 }

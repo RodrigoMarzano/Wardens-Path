@@ -49,7 +49,11 @@ public class EnemySpawner : MonoBehaviour
 
         if (enemiesAlive == 0 && enemiesLeftToSPawn == 0)
         {
-            EndWave();
+            if (DayNight.dayFinished)
+            {
+                DayNight.dayFinishedEvent?.Invoke();
+                EndWave();
+            }
         }
     }
 

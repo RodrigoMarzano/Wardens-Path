@@ -15,7 +15,7 @@ public class CannonBall : MonoBehaviour
 
     private void OnTriggerEnter(Collider otro)
     {
-        Debug.Log($"Colisión detectada con: {otro.gameObject.name}, Tag: {otro.gameObject.tag}");
+        //Debug.Log($"Colisión detectada con: {otro.gameObject.name}, Tag: {otro.gameObject.tag}");
 
         VidaEnemigo enemigo = otro.GetComponent<VidaEnemigo>();
         if (enemigo != null && enemigo.tablaDeDaños.ContainsKey("CannonBall"))
@@ -23,11 +23,11 @@ public class CannonBall : MonoBehaviour
             int dañoInfligido = enemigo.tablaDeDaños["CannonBall"];
             vida -= dañoInfligido;
 
-            Debug.Log($"CannonBall recibió {dañoInfligido} de daño, vida restante: {vida}");
+            //Debug.Log($"CannonBall recibió {dañoInfligido} de daño, vida restante: {vida}");
 
             if (vida <= 0)
             {
-                Debug.Log("CannonBall ha sido destruida.");
+                //Debug.Log("CannonBall ha sido destruida.");
                 Destroy(gameObject);
             }
         }
