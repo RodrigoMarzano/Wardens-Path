@@ -10,11 +10,12 @@ public class MovimientoJugador : MonoBehaviour
     private Vector3 lastMovment;
     private CharacterController controller;
 
-    public Animator animator;
+    private Animator animator;
 
     void Start()
     {
         controller = GetComponent<CharacterController>();
+        animator = GetComponent<Animator>();
     }
 
     void Update()
