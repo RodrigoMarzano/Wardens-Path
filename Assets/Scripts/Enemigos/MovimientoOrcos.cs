@@ -9,14 +9,22 @@ public class MovimientoOrcos : MonoBehaviour
     [SerializeField] private float danio;
     private NavMeshAgent agent;
     private Transform target;
+    public Animator animator;
+    private bool onMovement;
+
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
         target = GameObject.FindWithTag("Objetivo Enemigos").transform;
+        animator = GetComponent<Animator>();
+        onMovement = true;
     }
     void Update()
     {
         agent.destination = target.position;
+        
+
+        animator.SetBool("onMovement", onMovement);
     }
 
     private void OnTriggerEnter(Collider other)
@@ -28,8 +36,8 @@ public class MovimientoOrcos : MonoBehaviour
         }
         if (other.CompareTag("Catapulta"))
         {
-            other.gameObject.GetComponent<Catapulta>().targetEnemy=transform;
-            
+            other.gameObject.GetComponent<Catapulta>().targetEnemy = transform;
+
         }
     }
 }

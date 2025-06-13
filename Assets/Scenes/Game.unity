@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028352, g: 0.22571376, b: 0.30692244, a: 1}
+  m_IndirectSpecularColor: {r: 0.18028352, g: 0.22571376, b: 0.3069224, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -218587,6 +218587,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.5472471, y: 0.67802376, z: 0.5030522}
   m_Center: {x: 0.01598527, y: 0.34065846, z: 0.04038895}
+--- !u!95 &518791038
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 518791033}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 40b3cf24d9dd11440862c0f98ed8a8c5, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 1
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &519045018
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -866905,7 +866926,6 @@ MonoBehaviour:
   rotationDay: {x: 0.40821812, y: -0.2345697, z: 0.10938172, w: 0.875426}
   rotationNight: {x: 0.033414394, y: -0.6421758, z: 0.028038004, w: 0.76531535}
   selecionado: 0
-  dayFinished: 0
   finishDayMenu: {fileID: 1204766100}
 --- !u!1001 &2009116407
 PrefabInstance:
@@ -883697,6 +883717,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1973396668641124471, guid: 71984743d567ffb4fbb565929aff4977,
         type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 518791038}
+    - target: {fileID: 1973396668641124471, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
       propertyPath: terreno.m_Bits
       value: 128
       objectReference: {fileID: 0}
@@ -883714,6 +883739,21 @@ PrefabInstance:
         type: 3}
       propertyPath: layers.Array.data[1].m_Bits
       value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 4484250411334728665, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.053
+      objectReference: {fileID: 0}
+    - target: {fileID: 4878758185706547967, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4878758185706547967, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.052999996
       objectReference: {fileID: 0}
     - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
         type: 3}
@@ -883765,6 +883805,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6437492552722504712, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6437492552722504712, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.052999996
+      objectReference: {fileID: 0}
     - target: {fileID: 7004629159345819003, guid: 71984743d567ffb4fbb565929aff4977,
         type: 3}
       propertyPath: m_Name
@@ -883793,6 +883843,10 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 518791037}
+    - targetCorrespondingSourceObject: {fileID: 7004629159345819003, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 518791038}
   m_SourcePrefab: {fileID: 100100000, guid: 71984743d567ffb4fbb565929aff4977, type: 3}
 --- !u!1001 &2045656299
 PrefabInstance:
