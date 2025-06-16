@@ -12,6 +12,7 @@ public class MouseInputHandler : MonoBehaviour
 {
     [SerializeField] private LayerMask highGround;
     [SerializeField] private LayerMask buildings;
+    [SerializeField] private LayerMask resources;
     [SerializeField] private LayerMask UILayer;
     [SerializeField] private GameObject canvas;
     
@@ -39,7 +40,7 @@ public class MouseInputHandler : MonoBehaviour
             if (Physics.Raycast(ray, out RaycastHit hit, Mathf.Infinity, highGround))
             {
                 clickedObject = hit.collider.gameObject;
-                if (clickedObject.TryGetComponent<HexTile>(out HexTile cell))
+                if (clickedObject.TryGetComponent<TurretTile>(out TurretTile cell))
                 {
                     BuildMenu.instance.OpenMenu(cell);
                 }
@@ -52,6 +53,14 @@ public class MouseInputHandler : MonoBehaviour
                     dn.slected = true;
                 }
             }
+            else if (Physics.Raycast(ray, out RaycastHit hit3, Mathf.Infinity, resources))
+            {
+                clickedObject = hit3.collider.gameObject;
+                if (clickedObject.TryGetComponent<ResourceTile>(out ResourceTile rt))
+                {
+                    rt.SetState(rt.GetCurrentState()+1);
+                }
+            }
             else if (clickedObject != null)
                 menues.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));    
         }
@@ -62,7 +71,7 @@ public class MouseInputHandler : MonoBehaviour
         if (Physics.Raycast(ray, out RaycastHit hit, Mathf.Infinity, highGround))
         {
             GameObject hovered = hit.collider.gameObject;
-            if (hovered.TryGetComponent<HexTile>(out HexTile tile))
+            if (hovered.TryGetComponent<TurretTile>(out TurretTile tile))
                 tile.isHovering = true;
         }
     }

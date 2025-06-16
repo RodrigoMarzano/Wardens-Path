@@ -21,6 +21,7 @@ public class EnemyHealth : MonoBehaviour
     }
     private void Death()
     {
+        EnemySpawner.instance.onEnemyDestroy?.Invoke();
         Destroy(gameObject);
     }
 }

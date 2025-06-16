@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class HexTile : MonoBehaviour
+public class TurretTile : MonoBehaviour
 {
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;

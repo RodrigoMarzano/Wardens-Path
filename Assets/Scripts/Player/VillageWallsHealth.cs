@@ -15,7 +15,7 @@ public class VillageWallsHealth : MonoBehaviour
     public void LoseHealth(float dmg)
     {
         vida -= dmg;
-        EnemySpawner.onEnemyDestroy.Invoke();
+        EnemySpawner.instance.onEnemyDestroy?.Invoke();
         if (vida <= 0)
         {
             vida = 0;

@@ -14,10 +14,8 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private float difficultScalingFactor = 0.75f;
     [SerializeField] private float enemiesPerSecondCap = 15f;
 
-    [Header("Events")]
-    public static UnityEvent onEnemyDestroy = new();
-
     [HideInInspector] public static EnemySpawner instance;
+    [HideInInspector] public UnityEvent onEnemyDestroy = new();
     [HideInInspector] public UnityEvent startWave = new();
 
     private int currentWave = 1;
