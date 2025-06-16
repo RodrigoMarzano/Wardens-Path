@@ -97,9 +97,10 @@ GameObject:
   - component: {fileID: 6165135395847644326}
   - component: {fileID: 7403800943477111389}
   - component: {fileID: 406654882695521520}
+  - component: {fileID: 8050279702501059515}
   m_Layer: 11
   m_Name: Cannon
-  m_TagString: Untagged
+  m_TagString: Cannon
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -278,12 +279,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3f99b59182dad74c938a8bfff631a60, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bulletSpeed: 10
-  timeBetweenShots: 1.5
-  bulletPrefab: {fileID: 2207267215203307939, guid: 7b9d67416bcd85743b7dbc91e1a44952,
+  projectilePrefab: {fileID: 2207267215203307939, guid: 7b9d67416bcd85743b7dbc91e1a44952,
     type: 3}
   shootPoint: {fileID: 4943425233154872132}
+  projectileVelocity: 5
+  timeBetweenShots: 1.5
   targetEnemy: {fileID: 0}
+--- !u!135 &8050279702501059515
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1516355265668435590}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 6
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &6260663040932237558
 GameObject:
   m_ObjectHideFlags: 0

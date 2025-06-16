@@ -36,5 +36,9 @@ public class OrcsMovement : MonoBehaviour
         {
             other.gameObject.GetComponent<Catapult>().targetEnemy = transform;
         }
+        if (other.CompareTag("Cannon"))
+        {
+            other.gameObject.GetComponent<Cannon>().targetEnemy = transform;
+        }
     }
 }
