@@ -25,7 +25,7 @@ public class Catapult : MonoBehaviour
     {
         if (isShooting || targetEnemy == null) return;
 
-        // No disparamos si el objetivo está demasiado cerca
+  
         if (Vector3.Distance(transform.position, targetEnemy.position) <= innerNoFireZone.radius)
             return;
 
