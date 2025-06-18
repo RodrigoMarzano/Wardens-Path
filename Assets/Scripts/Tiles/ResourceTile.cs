@@ -17,26 +17,57 @@ public class ResourceTile : MonoBehaviour
     public List<TileState> tileStates;
     public Slider healthBar;
 
+
+    public int woodAmount = 0;
+    public int stoneAmount = 0;
+    public float maxWoodStamina = 100f;
+    public float maxStoneStamina = 100f;
+    private float currentWoodStamina;
+    private float currentStoneStamina;
+
     private int currentState = 0;
     public float maxHealth = 100f;
     private float currentHealth;
     private bool isBroken = false;
-    private int totalClicks = 20;
+
 
     void Start()
     {
         currentHealth = maxHealth;
+        currentWoodStamina = maxWoodStamina;
+        currentStoneStamina = maxStoneStamina;
         UpdateHealthBar();
+        UpdateStaminaUI();
     }
+
+    void UpdateStaminaUI()
+    {
+        ResourceManager.Instance.UpdateStaminaUI(currentWoodStamina, maxWoodStamina, currentStoneStamina, maxStoneStamina);
+    }
+
+
 
     public void SetState(int index)
     {
         if (index < 0 || index >= tileStates.Count) return;
 
+
+        if (gameObject.CompareTag("Wood") && currentWoodStamina <= 0)
+        {
+            Debug.Log("No hay suficiente estamina para cambiar el tile de madera.");
+            return;
+        }
+        else if (gameObject.CompareTag("Stone") && currentStoneStamina <= 0)
+        {
+            Debug.Log("No hay suficiente estamina para cambiar el tile de piedra.");
+            return;
+        }
+
         currentState = index;
         meshFilter.mesh = tileStates[index].mesh;
         meshCollider.sharedMesh = tileStates[index].mesh;
     }
+
     public int GetCurrentState() => currentState;
 
     void OnMouseDown()
@@ -48,11 +79,24 @@ public class ResourceTile : MonoBehaviour
     {
         if (isBroken) return;
 
+        // Verificar estamina antes de aplicar daño
+        if (gameObject.CompareTag("Wood") && currentWoodStamina <= 0)
+        {
+            Debug.Log("⚠ No hay suficiente estamina para recolectar madera.");
+            return;
+        }
+        else if (gameObject.CompareTag("Stone") && currentStoneStamina <= 0)
+        {
+            Debug.Log("⚠ No hay suficiente estamina para recolectar piedra.");
+            return;
+        }
+
+        CollectResource(); // Solo recolecta si hay estamina
+
         currentHealth -= damage;
         currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
         UpdateHealthBar();
 
-        
         int newState = Mathf.RoundToInt(((maxHealth - currentHealth) / maxHealth) * (tileStates.Count - 1));
         SetState(newState);
 
@@ -61,6 +105,7 @@ public class ResourceTile : MonoBehaviour
             MakeTileUseless();
         }
     }
+
 
     void UpdateHealthBar()
     {
@@ -75,5 +120,46 @@ public class ResourceTile : MonoBehaviour
         Debug.Log("El tile ya no sirve.");
         isBroken = true;
         SetState(tileStates.Count - 1);
+    }
+    void CollectResource()
+    {
+        if (isBroken) return;
+
+        if (gameObject.CompareTag("Wood"))
+        {
+            if (currentWoodStamina > 0)
+            {
+                ResourceManager.Instance.AddResources(0, 10, 0);
+                ResourceManager.Instance.UpdateStaminaUI(currentWoodStamina, maxWoodStamina, currentStoneStamina, maxStoneStamina);
+                currentWoodStamina -= 10f;
+                Debug.Log($"Madera recolectada. Estamina restante: {currentWoodStamina}/{maxWoodStamina}");
+            }
+            else
+            {
+                Debug.Log("⚠ Estamina de madera agotada.");
+            }
+        }
+        else if (gameObject.CompareTag("Stone"))
+        {
+            if (currentStoneStamina > 0)
+            {
+                ResourceManager.Instance.AddResources(0, 0, 10);
+                ResourceManager.Instance.UpdateStaminaUI(currentWoodStamina, maxWoodStamina, currentStoneStamina, maxStoneStamina);
+
+                currentStoneStamina -= 10f;
+                Debug.Log($"Piedra recolectada. Estamina restante: {currentStoneStamina}/{maxStoneStamina}");
+            }
+            else
+            {
+                Debug.Log("⚠ Estamina de piedra agotada.");
+            }
+        }
+    }
+
+    public void RestoreStamina()
+    {
+        currentWoodStamina = maxWoodStamina;
+        currentStoneStamina = maxStoneStamina;
+        UpdateStaminaUI();
     }
 }

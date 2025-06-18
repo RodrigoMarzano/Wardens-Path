@@ -5,6 +5,7 @@ using UnityEngine.Events;
 
 public class EnemyHealth : MonoBehaviour
 {
+    public int coinsDropped = 5;
     [SerializeField] private int health;
 
     private UnityEvent onDeath = new();
@@ -22,6 +23,9 @@ public class EnemyHealth : MonoBehaviour
     private void Death()
     {
         EnemySpawner.instance.onEnemyDestroy?.Invoke();
+        ResourceManager.Instance.AddResources(coinsDropped, 0, 0);
+        
+
         Destroy(gameObject);
     }
 }
