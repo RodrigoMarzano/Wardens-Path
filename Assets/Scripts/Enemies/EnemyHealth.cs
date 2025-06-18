@@ -23,8 +23,8 @@ public class EnemyHealth : MonoBehaviour
     private void Death()
     {
         EnemySpawner.instance.onEnemyDestroy?.Invoke();
-        ResourceManager.Instance.AddResources(coinsDropped, 0, 0);
-        
+        ResourceManager.Instance.AddGold(coinsDropped);
+
 
         Destroy(gameObject);
     }

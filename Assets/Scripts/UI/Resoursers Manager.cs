@@ -5,15 +5,38 @@ public class ResourceManager : MonoBehaviour
 {
     public static ResourceManager Instance;
 
-    private int gold = 0;
-    private int wood = 0;
-    private int stone = 0;
-
+    [Header("References")]
     public Text goldText;
     public Text woodText;
     public Text stoneText;
     public Slider woodStaminaSlider;
     public Slider stoneStaminaSlider;
+
+    [Header("Attributes")]
+    public int maxStamina = 100;
+    public int woodStaminaCost = 10;
+    public int stoneStaminaCost = 10;
+    public int woodDamage = 5;
+    public int stoneDamage = 5;
+
+    [HideInInspector] public int Stamina
+    {
+        get => stamina;
+        set
+        {
+            stamina = value;
+            if (stamina < 0)
+            {
+                stamina = 0;
+                noStamina = true;
+            }
+        }
+    }
+    [HideInInspector] public bool noStamina = false;
+    private int stamina = 100;
+    private int gold = 0;
+    private int wood = 0;
+    private int stone = 0;
 
     void Awake()
     {
@@ -22,33 +45,52 @@ public class ResourceManager : MonoBehaviour
 
     void Start()
     {
+        maxStamina = Stamina;
         UpdateUI();
     }
-
+    
     public void UpdateUI()
     {
         goldText.text = $"{gold}";
         woodText.text = $"{wood}";
         stoneText.text = $"{stone}";
     }
-
-    public void UpdateStaminaUI(float woodStamina, float maxWoodStamina, float stoneStamina, float maxStoneStamina)
+    
+    public void AddGold(int amount)
     {
-        Debug.Log($"🔍 Actualizando UI - Madera: {woodStamina}/{maxWoodStamina} - Piedra: {stoneStamina}/{maxStoneStamina}");
-
-        if (woodStaminaSlider != null)
-            woodStaminaSlider.value = woodStamina / maxWoodStamina;
-
-        if (stoneStaminaSlider != null)
-            stoneStaminaSlider.value = stoneStamina / maxStoneStamina;
+        gold += amount;
+        UpdateUI();
+    }
+    public void AddWood(int amount, ResourceTile rt)
+    {
+        int s = Stamina;
+        Stamina -= woodStaminaCost;
+        if (noStamina)
+        {
+            Stamina = s;
+            return;
+        }
+        wood += amount;
+        rt.currentHealth -= woodDamage;
+        UpdateUI();
+    }
+    public void AddStone(int amount, ResourceTile rt)
+    {
+        int s = Stamina;
+        Stamina -= stoneStaminaCost;
+        if (noStamina)
+        {
+            Stamina = s;
+            return;
+        }
+        stone += amount;
+        rt.currentHealth -= stoneDamage;
+        UpdateUI();
     }
 
-
-    public void AddResources(int g, int w, int s)
+    public void ResetStamina ()
     {
-        gold += g;
-        wood += w;
-        stone += s;
+        Stamina = maxStamina;
         UpdateUI();
     }
 }

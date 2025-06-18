@@ -754531,15 +754531,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a56264ec880c7d4e9fdd1aef02e842b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  meshFilter: {fileID: 0}
-  meshCollider: {fileID: 0}
-  tileStates: []
-  healthBar: {fileID: 0}
-  woodAmount: 0
-  stoneAmount: 0
-  maxWoodStamina: 100
-  maxStoneStamina: 100
+  yieldAmmount: 0
   maxHealth: 100
+  healthBar: {fileID: 0}
+  tileStates: []
+  currentHealth: 0
 --- !u!1001 &1660755784
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -971359,6 +971355,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c81d188b50cb2b4a8d1aadf7bf8e392, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  maxStamina: 100
+  noStamina: 0
+  woodStaminaCost: 10
+  stoneStaminaCost: 10
+  woodDamage: 5
+  stoneDamage: 5
   goldText: {fileID: 728681896}
   woodText: {fileID: 1202544061}
   stoneText: {fileID: 525529698}

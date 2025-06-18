@@ -515,7 +515,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: b8099be35251f454fb8c264a66d68146,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.801783
+      value: -11.031816
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b8099be35251f454fb8c264a66d68146,
         type: 3}
@@ -525,7 +525,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: b8099be35251f454fb8c264a66d68146,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 6.7594485
+      value: 6.617867
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b8099be35251f454fb8c264a66d68146,
         type: 3}
@@ -599,12 +599,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 3064300306174225644}
   m_SourcePrefab: {fileID: 100100000, guid: b8099be35251f454fb8c264a66d68146, type: 3}
---- !u!33 &4814614011110126145 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: -5754084199372789682, guid: b8099be35251f454fb8c264a66d68146,
-    type: 3}
-  m_PrefabInstance: {fileID: 8283688748401826319}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8466532529579064804 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b8099be35251f454fb8c264a66d68146,
@@ -651,8 +645,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a56264ec880c7d4e9fdd1aef02e842b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  meshFilter: {fileID: 4814614011110126145}
-  meshCollider: {fileID: 2629393322090963993}
+  yieldAmmount: 10
+  maxHealth: 100
+  healthBar: {fileID: 5613835069051453224}
   tileStates:
   - name: Full
     mesh: {fileID: -5720556590480990760, guid: b8099be35251f454fb8c264a66d68146, type: 3}
@@ -673,5 +668,4 @@ MonoBehaviour:
     mesh: {fileID: 6202518890732439607, guid: 65f056246625e144196994eea72b3fe4, type: 3}
     meshCollider: {fileID: 8741672207524149776, guid: 9342351273dda384fa8e1f2900eb566a,
       type: 3}
-  healthBar: {fileID: 5613835069051453224}
-  maxHealth: 100
+  currentHealth: 0
