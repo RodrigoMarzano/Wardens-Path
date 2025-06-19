@@ -418,7 +418,6 @@ GameObject:
   - component: {fileID: 5815722135083381337}
   - component: {fileID: 8810852274665755035}
   - component: {fileID: 1973396668641124471}
-  - component: {fileID: 6930171724057066537}
   - component: {fileID: 2761043581157590183}
   m_Layer: 6
   m_Name: Player
@@ -488,27 +487,6 @@ MonoBehaviour:
   environment:
     serializedVersion: 2
     m_Bits: 8576
---- !u!65 &6930171724057066537
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7004629159345819003}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.5472471, y: 0.67802376, z: 0.5030522}
-  m_Center: {x: 0.01598527, y: 0.34065846, z: 0.04038895}
 --- !u!95 &2761043581157590183
 Animator:
   serializedVersion: 5
