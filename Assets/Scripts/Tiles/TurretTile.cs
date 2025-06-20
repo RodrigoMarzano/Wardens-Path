@@ -8,8 +8,10 @@ public class TurretTile : MonoBehaviour
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;
 
-    [HideInInspector] public bool isOccupied = false; // Saber si el tile ya tiene un edificio
+    [SerializeField] private int turretCost = 50;
+    [HideInInspector] public bool isOccupied = false; 
     [HideInInspector] public bool isHovering = false;
+    [HideInInspector] public bool isSelected = false;
     private Vector3 buildingOffset = Vector3.up * 0.25f;
     private GameObject buildingInstance;
     private MeshRenderer meshRenderer;
@@ -27,18 +29,29 @@ public class TurretTile : MonoBehaviour
         isHovering = false;
     }
     private void HoverHandler()
+{
+    if (isHovering || isSelected)
     {
-        if (isHovering)
-        {
-            meshRenderer.material.color = hoverColor;
-            return;
-        }
-        meshRenderer.material.color = defaultColor;
+        meshRenderer.material.color = hoverColor;
+        return;
     }
+    meshRenderer.material.color = defaultColor;
+}
     public void PlaceBuilding(GameObject prefab)
     {
         if (prefab == null || isOccupied)
             return;
+
+        if (ResourceManager.Instance == null)
+            return;
+
+        
+        if (!ResourceManager.Instance.TrySpendGold(turretCost))
+        {
+            Debug.Log("No hay suficiente oro para colocar esta torreta.");
+            return;
+        }
+
         buildingInstance = Instantiate(prefab, transform.position + buildingOffset, Quaternion.identity);
         isOccupied = true;
     }

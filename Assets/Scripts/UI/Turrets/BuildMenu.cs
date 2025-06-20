@@ -4,29 +4,40 @@ public class BuildMenu : MonoBehaviour
 {
     public static BuildMenu instance;
     public GameObject menuUI;   
-    private TurretTile selectedTile; // Guarda el tile donde se instanciará el edificio
+    private TurretTile selectedTile; 
 
     [Header("Buildings Prefabs")]
     public GameObject crossbowPrefab;
     public GameObject catapultPrefab;
     public GameObject cannonPrefab;
+    
+
 
     private void Awake()
     {
-        instance = this; // Singleton para acceder desde `Tile.cs`
-        menuUI.SetActive(false); // Oculta el menú al inicio
+        instance = this; 
+        menuUI.SetActive(false); 
     }
 
     public void OpenMenu(TurretTile tile)
     {
+        if (selectedTile != null)
+            selectedTile.isSelected = false; 
+
         selectedTile = tile;
-        menuUI.SetActive(true); // Muestra el menú
+        selectedTile.isSelected = true; 
+        menuUI.SetActive(true);
     }
+
 
     public void CloseMenu()
     {
-        menuUI.SetActive(false); // Oculta el menú
+        if (selectedTile != null)
+            selectedTile.isSelected = false;
+
+        menuUI.SetActive(false);
     }
+
 
     public void DestroyBuilding()
     {
@@ -50,4 +61,9 @@ public class BuildMenu : MonoBehaviour
         selectedTile.PlaceBuilding(cannonPrefab);
         CloseMenu();
     }
+    public void CloseMenuExternally()
+    {
+        CloseMenu();
+    }
+
 }
