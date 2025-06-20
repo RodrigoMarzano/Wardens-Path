@@ -22,7 +22,7 @@ public class Camara : MonoBehaviour
     private Camera cam;
     void Start()
     {
-        jugador = GameObject.FindGameObjectWithTag("Character").transform;
+        jugador = GameObject.FindGameObjectWithTag("Player").transform;
         cam = GetComponent<Camera>();
     }
 

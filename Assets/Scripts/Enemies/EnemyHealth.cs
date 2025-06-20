@@ -7,6 +7,7 @@ using UnityEngine.Events;
 
 public class EnemyHealth : MonoBehaviour
 {
+    public int coinsDropped = 5;
     [SerializeField] private int health;
     public int damage = 1;
 
@@ -26,6 +27,9 @@ public class EnemyHealth : MonoBehaviour
     {
         turrets.ForEach(turret => turret.enemyDeath?.Invoke(transform));
         EnemySpawner.instance.onEnemyDestroy?.Invoke();
+        ResourceManager.Instance.AddGold(coinsDropped);
+
+
         Destroy(gameObject);
     }
 }

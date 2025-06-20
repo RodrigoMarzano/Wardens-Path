@@ -58,7 +58,7 @@ public class MouseInputHandler : MonoBehaviour
                 clickedObject = hit3.collider.gameObject;
                 if (clickedObject.TryGetComponent<ResourceTile>(out ResourceTile rt))
                 {
-                    rt.SetState(rt.GetCurrentState()+1);
+                    rt.TakeDamage();
                 }
             }
             else if (clickedObject != null)

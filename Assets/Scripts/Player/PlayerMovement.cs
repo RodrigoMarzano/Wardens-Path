@@ -34,10 +34,45 @@ public class PlayerMovement : MonoBehaviour
 
     private void MovePlayer()
     {
-        if (Physics.Raycast(transform.position, Vector3.down, 1f, environment) || movment == -lastMovment)
+        if (movment == Vector3.zero) return;
+
+        Vector3 moveDir = movment.normalized;
+        Vector3 checkPosCurrent = transform.position;
+        Vector3 checkPosNext = transform.position + moveDir * 0.3f;
+
+        bool groundBelowCurrent = GroundCheck(checkPosCurrent);
+        bool groundBelowNext = GroundCheck(checkPosNext);
+
+        if ((groundBelowCurrent && groundBelowNext) || movment == -lastMovment)
         {
-            controller.Move(movment * walkSpeed * Time.deltaTime);
+            controller.Move(moveDir * walkSpeed * Time.deltaTime);
             lastMovment = movment;
         }
+    }
+
+    private bool GroundCheck(Vector3 position)
+    {
+        Vector3[] offsets = {
+        Vector3.zero,
+        transform.right * 0.2f,
+        -transform.right * 0.2f,
+        transform.forward * 0.2f,
+        -transform.forward * 0.2f
+    };
+
+        foreach (var offset in offsets)
+        {
+            Vector3 origin = position + offset;
+            if (Physics.Raycast(origin, Vector3.down, out RaycastHit hit, 1.5f, environment)
+                && hit.collider.CompareTag("Ground"))
+            {
+                Debug.DrawRay(origin, Vector3.down * 1.5f, Color.green, 0.1f);
+                return true;
+            }
+
+            Debug.DrawRay(origin, Vector3.down * 1.5f, Color.red, 0.1f);
+        }
+
+        return false;
     }
 }

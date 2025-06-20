@@ -49,8 +49,11 @@ public class DayNight : MonoBehaviour
         startNight = !startNight;
         if (startNight)
             EnemySpawner.instance.startWave?.Invoke();
+        else
+            ResourceManager.Instance.ResetStamina();
         timeCount = 0f;
         isTransitioning = true;
+        
     }
     private void DayNightCycle()
     {
