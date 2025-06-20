@@ -2,12 +2,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Bolt : MonoBehaviour
+public class Bolt : Projectile
 {
-    Rigidbody rb;
-    [HideInInspector] public Transform target;
     [HideInInspector] public float projectileVelocity;
-    [HideInInspector] public int damage;
+    private Rigidbody rb;
+    private Transform target;
 
     void Start()
     {
@@ -17,28 +16,25 @@ public class Bolt : MonoBehaviour
     private void FixedUpdate()
     {
         if (target == null)
-        {
             Destroy(gameObject);
-            return;
-        }
 
         Vector3 aimPoint = target.position + Vector3.up * (target.lossyScale.y / 2);
         Vector3 direction = (aimPoint - transform.position).normalized;
         rb.velocity = direction * projectileVelocity;
         transform.LookAt(aimPoint);
     }
-    public void Initialize(Transform _target, float _projectileVelocity, int _damage)
+    public void InitializeBolt(int dmg, Transform _target, float projectileVel)
     {
+        damage = dmg;
         target = _target;
-        projectileVelocity = _projectileVelocity;
-        damage = _damage;
+        projectileVelocity = projectileVel;
     }
     private void OnTriggerEnter(Collider other)
     {
-        other.TryGetComponent<EnemyHealth>(out EnemyHealth enemigo);
-        if(enemigo != null)
+        other.TryGetComponent<EnemyHealth>(out EnemyHealth enemy);
+        if (enemy != null)
         {
-            enemigo.TakeDamage(damage);
+            enemy.TakeDamage(damage);
             Destroy(gameObject);
         }
     }

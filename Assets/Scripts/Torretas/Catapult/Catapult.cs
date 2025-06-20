@@ -1,74 +1,41 @@
 ﻿using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 
 [RequireComponent(typeof(AudioSource))]
-public class Catapult : MonoBehaviour
+public class Catapult : Turrets
 {
     [Header("References")]
-    [SerializeField] private GameObject projectilePrefab;
-    [SerializeField] private Transform shootPoint;
     [SerializeField] private SphereCollider innerNoFireZone;
 
-    [Header("Attributes")]
-    [SerializeField] private int damage = 20;
-    [SerializeField] private float timeBetweenShots = 1.5f;
-    [SerializeField] private float projectileLifetime = 15f;
-    [SerializeField] private float flightTime = 4f;
-
-    private float lastShotTime = -Mathf.Infinity;
-    private bool isShooting = false;
-
-    [HideInInspector] public Transform targetEnemy;
-
-    void Update()
+    protected override void ShootTarget()
     {
-        if (isShooting || targetEnemy == null) return;
-
-  
-        if (Vector3.Distance(transform.position, targetEnemy.position) <= innerNoFireZone.radius)
+        if (Vector3.Distance(transform.position, target.position) <= innerNoFireZone.radius)
             return;
-
         if (Time.time >= lastShotTime + timeBetweenShots)
-            StartCoroutine(ShootRoutine());
+            ShootRoutine();
     }
-
-    IEnumerator ShootRoutine()
+    private void ShootRoutine()
     {
         isShooting = true;
-        yield return new WaitForSeconds(0.5f);
-        NavMeshAgent agent = targetEnemy.GetComponent<NavMeshAgent>();
+        if (target == null)
+            return;
+        NavMeshAgent agent = target.GetComponent<NavMeshAgent>();
         Vector3 enemyVel = (agent != null) ? agent.velocity : Vector3.zero;
-        Vector3 futurePos = targetEnemy.position + enemyVel * flightTime;
+        Vector3 futurePos = target.position + enemyVel * projectileVelocity;
         Vector3 d = futurePos - shootPoint.position;
-        float t = flightTime;
+        float t = projectileVelocity;
         float g = Physics.gravity.y;
         float vx = d.x / t;
         float vz = d.z / t;
         float vy = (d.y - 0.5f * g * t * t) / t;
-        Vector3 initialVelocity = new Vector3(vx, vy, vz);
+        Vector3 initialVelocity = new(vx, vy, vz);
         GameObject proj = Instantiate(projectilePrefab, shootPoint.position, Quaternion.identity);
-        Rigidbody rb = proj.GetComponent<Rigidbody>();
-        proj.GetComponent<Rock>().damage = damage;
-        rb.velocity = initialVelocity;
-        Destroy(proj, projectileLifetime);
+        proj.GetComponent<Projectile>().Initialize(damage);
+        proj.GetComponent<Rigidbody>().velocity = initialVelocity;
         lastShotTime = Time.time;
         isShooting = false;
     }
 }
-/*  private void OnTriggerEnter(Collider other)
-  {
-      if ((other.CompareTag("Enemy") || other.gameObject.GetComponent<Collider>() != null) &&
-          !innerNoFireZone.bounds.Contains(other.transform.position))
-      {
-          targetEnemy = other.transform;
-      }
-  }
-
-  private void OnTriggerExit(Collider other)
-  {
-      if (other.CompareTag("Enemy") || other.gameObject.GetComponent<Collider>() != null)
-      {
-          targetEnemy = null;
-      }
-  }*/

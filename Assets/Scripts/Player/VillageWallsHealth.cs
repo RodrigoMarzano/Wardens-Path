@@ -22,4 +22,9 @@ public class VillageWallsHealth : MonoBehaviour
             defeatMenu.SetActive(true);
         }
     }
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.TryGetComponent<EnemyHealth>(out EnemyHealth eh))
+            LoseHealth(eh.damage);
+    }
 }

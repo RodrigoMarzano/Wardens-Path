@@ -552,7 +552,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e3eb235e8f4fe434693647775753bf60, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  damage: 1
 --- !u!114 &311139215293286276
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -566,3 +565,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   health: 50
+  damage: 1
+  turrets: []

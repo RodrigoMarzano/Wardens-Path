@@ -248,11 +248,11 @@ MonoBehaviour:
   projectilePrefab: {fileID: 178900089049991533, guid: 64bb823a776883b48b4c13c010539a63,
     type: 3}
   shootPoint: {fileID: 2185373528057764498}
-  detectionZone: {fileID: 7877581484571565760}
   projectileVelocity: 5
-  projectileLifeTime: 8
   timeBetweenShots: 1.5
-  damage: 10
+  damage: 2
+  targetEnemies: []
+  target: {fileID: 0}
 --- !u!1 &5095595629780659305
 GameObject:
   m_ObjectHideFlags: 0

@@ -6,10 +6,9 @@ using static UnityEngine.GraphicsBuffer;
 
 public class OrcsMovement : MonoBehaviour
 {
-    [SerializeField] private float damage;
+    [HideInInspector] public Transform target;
     private NavMeshAgent agent;
     private Animator animator;
-    private Transform target;
     private bool onMovement;
 
     void Start()
@@ -23,22 +22,5 @@ public class OrcsMovement : MonoBehaviour
     {
         agent.destination = target.position;
         animator.SetBool("onMovement", onMovement);
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.gameObject == target.gameObject)
-        {
-            other.gameObject.GetComponentInParent<VillageWallsHealth>().LoseHealth(damage);
-            Destroy(gameObject);
-        }
-        if (other.CompareTag("Catapult"))
-        {
-            other.gameObject.GetComponent<Catapult>().targetEnemy = transform;
-        }
-        if (other.CompareTag("Cannon"))
-        {
-            other.gameObject.GetComponent<Cannon>().targetEnemy = transform;
-        }
     }
 }

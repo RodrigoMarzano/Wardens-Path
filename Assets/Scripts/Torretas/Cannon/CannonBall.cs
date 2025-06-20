@@ -2,22 +2,20 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class CannonBall : MonoBehaviour
+public class CannonBall : Projectile
 {
-    [SerializeField] private float projectileLifeTime = 5f;
-    [SerializeField] private int damage = 10;
-
-    private void Start()
-    {
-        Destroy(gameObject, projectileLifeTime);
-    }
-
+    private int cont = 0;
     private void OnTriggerEnter(Collider other)
     {
-        other.TryGetComponent<EnemyHealth>(out EnemyHealth enemy);
-        if (enemy != null)
+        if (cont <= 3)
         {
-            enemy.TakeDamage(damage);
+            other.TryGetComponent<EnemyHealth>(out EnemyHealth enemy);
+            if (enemy != null)
+            {
+                enemy.TakeDamage(damage);
+                cont++;
+            }
         }
+        else Destroy(gameObject);
     }
 }
