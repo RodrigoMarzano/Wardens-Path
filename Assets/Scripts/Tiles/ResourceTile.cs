@@ -1,5 +1,8 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class ResourceTile : MonoBehaviour
@@ -11,6 +14,7 @@ public class ResourceTile : MonoBehaviour
         public Mesh mesh;
         public MeshCollider meshCollider;
     }
+    public class IsInRange : UnityEvent<bool> { }
 
     [Header("Attributes")]
     [SerializeField] private int yieldAmmount = 10;
@@ -21,14 +25,17 @@ public class ResourceTile : MonoBehaviour
     public List<TileState> tileStates;
 
     [HideInInspector] public float currentHealth;
+    [HideInInspector] public IsInRange isInRange = new();
 
     private MeshFilter meshFilter;
     private MeshCollider meshCollider;
-    private int currentState = 0;
     private ResourceManager rm;
+    private int currentState = 0;
+    private bool inRange = false;
 
     void Awake()
     {
+        isInRange.AddListener(InRange);
         rm = GameObject.Find("GameManager").GetComponent<ResourceManager>();
         meshFilter = GetComponent<MeshFilter>();
         meshCollider = GetComponent<MeshCollider>();
@@ -40,7 +47,6 @@ public class ResourceTile : MonoBehaviour
         healthBar.gameObject.SetActive(false);
         UpdateHealthBar();
     }
-
     public void SetState(int index)
     {
         if (index < 0 || index >= tileStates.Count) return;
@@ -51,7 +57,7 @@ public class ResourceTile : MonoBehaviour
 
     public void TakeDamage()
     {
-        if (rm.noStamina) return;
+        if (rm.noStamina || !inRange) return;
 
         currentHealth -= 10;
         currentHealth = Mathf.Max(currentHealth, 0); 
@@ -94,17 +100,9 @@ public class ResourceTile : MonoBehaviour
         else if (gameObject.CompareTag("Stone"))
             rm.AddStone(yieldAmmount, this);
     }
-
-    void OnTriggerEnter(Collider other)
+    private void InRange(bool state)
     {
-        if (other.CompareTag("Player") && healthBar != null)
-            healthBar.gameObject.SetActive(true);
+        inRange = state;
+        healthBar.gameObject.SetActive(state);
     }
-
-    void OnTriggerExit(Collider other)
-    {
-        if (other.CompareTag("Player") && healthBar != null)
-            healthBar.gameObject.SetActive(false);
-    }
-
 }

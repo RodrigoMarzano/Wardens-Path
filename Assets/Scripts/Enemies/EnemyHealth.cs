@@ -28,8 +28,6 @@ public class EnemyHealth : MonoBehaviour
         turrets.ForEach(turret => turret.enemyDeath?.Invoke(transform));
         EnemySpawner.instance.onEnemyDestroy?.Invoke();
         ResourceManager.Instance.AddGold(coinsDropped);
-
-
         Destroy(gameObject);
     }
 }

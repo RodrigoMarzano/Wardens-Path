@@ -4,25 +4,28 @@ using UnityEngine;
 
 public class VillageWallsHealth : MonoBehaviour
 {
-    [SerializeField] private float vida;
+    [SerializeField] private float health;
     [SerializeField] private GameObject defeatMenu;
     private void Awake()
     {
         defeatMenu.SetActive(false);
     }
-    public void LoseHealth(float dmg)
+    private void LoseHealth(float dmg)
     {
-        vida -= dmg;
+        health -= dmg;
         EnemySpawner.instance.onEnemyDestroy?.Invoke();
-        if (vida <= 0)
+        if (health <= 0)
         {
-            vida = 0;
+            health = 0;
             defeatMenu.SetActive(true);
         }
     }
     private void OnTriggerEnter(Collider other)
     {
         if (other.TryGetComponent<EnemyHealth>(out EnemyHealth eh))
+        {
             LoseHealth(eh.damage);
+            Destroy(eh.gameObject);
+        }
     }
 }
