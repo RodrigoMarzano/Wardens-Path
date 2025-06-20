@@ -15,7 +15,6 @@ public class InnerZone : MonoBehaviour
         if(!inInnerZone.Contains(other.transform))
             inInnerZone.Add(other.transform);
     }
-
     private void OnTriggerExit(Collider other)
     {
         if (inInnerZone.Contains(other.transform))

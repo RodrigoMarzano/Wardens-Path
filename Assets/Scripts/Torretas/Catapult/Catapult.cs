@@ -4,20 +4,11 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 
-[RequireComponent(typeof(AudioSource))]
 public class Catapult : Turrets
 {
     [Header("References")]
     [SerializeField] private SphereCollider innerNoFireZone;
-
-    protected override void ShootTarget()
-    {
-        if (Vector3.Distance(transform.position, target.position) <= innerNoFireZone.radius)
-            return;
-        if (Time.time >= lastShotTime + timeBetweenShots)
-            ShootRoutine();
-    }
-    private void ShootRoutine()
+    protected override void ShootRoutine()
     {
         isShooting = true;
         if (target == null)

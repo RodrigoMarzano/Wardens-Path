@@ -13,7 +13,7 @@ public abstract class Projectile : MonoBehaviour
     {
         Destroy(gameObject,10f);
     }
-    public virtual void Initialize(int dmg)
+    public void Initialize(int dmg)
     {
         damage = dmg;
     }

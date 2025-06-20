@@ -42,7 +42,16 @@ public abstract class Turrets : MonoBehaviour
         SelectTarget(targetEnemies);
         ShootTarget();
     }
-    protected virtual void ShootTarget() { }
+    private void ShootTarget()
+    {
+        Vector3 directionToTarget = (target.position - transform.position).normalized;
+        directionToTarget.y = 0f;
+        Quaternion targetRotation = Quaternion.LookRotation(directionToTarget);
+        transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 5f * Time.deltaTime);
+        if (Time.time >= lastShotTime + timeBetweenShots)
+            ShootRoutine();
+    }
+    protected virtual void ShootRoutine() { }
     private void SelectTarget(List<Transform> tl) // tl: transform list
     {
         float closest = Mathf.Infinity;

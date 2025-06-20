@@ -7,12 +7,10 @@ public class Bolt : Projectile
     [HideInInspector] public float projectileVelocity;
     private Rigidbody rb;
     private Transform target;
-
     void Start()
     {
         rb = GetComponent<Rigidbody>();
     }
-
     private void FixedUpdate()
     {
         if (target == null)
