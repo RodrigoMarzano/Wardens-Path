@@ -9,7 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7035219496304489724}
-  - component: {fileID: 4885972270958188355}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -33,27 +32,6 @@ Transform:
   - {fileID: 6835297374614266018}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4885972270958188355
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1288728851485006561}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a8e1f85490157624681b50394c34e796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  enemyPrefabs: []
-  spawner: {fileID: 8319408016768311401, guid: 796012234a306a44081126994c24906a, type: 3}
-  baseEnemies: 8
-  enemiesPerSecond: 0.5
-  difficultScalingFactor: 0.75
-  enemiesPerSecondCap: 15
-  startWave:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!1 &4784739892458897929
 GameObject:
   m_ObjectHideFlags: 0
