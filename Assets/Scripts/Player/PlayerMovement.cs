@@ -47,6 +47,8 @@ public class PlayerMovement : MonoBehaviour
         {
             controller.Move(moveDir * walkSpeed * Time.deltaTime);
             lastMovment = movment;
+            Quaternion toRotation = Quaternion.LookRotation(moveDir, Vector3.up);
+            transform.rotation = Quaternion.RotateTowards(transform.rotation, toRotation, 720 * Time.deltaTime);
         }
     }
 
@@ -54,10 +56,10 @@ public class PlayerMovement : MonoBehaviour
     {
         Vector3[] offsets = {
         Vector3.zero,
-        transform.right * 0.2f,
-        -transform.right * 0.2f,
-        transform.forward * 0.2f,
-        -transform.forward * 0.2f
+        transform.right * 0.08f,
+        -transform.right * 0.08f,
+        transform.forward * 0.08f,
+        -transform.forward * 0.08f
     };
 
         foreach (var offset in offsets)
