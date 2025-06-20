@@ -11,6 +11,7 @@ public class TurretTile : MonoBehaviour
     [HideInInspector] public bool isOccupied = false; 
     [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
+    [HideInInspector] public bool isForcedHover = false;
     private Vector3 buildingOffset = Vector3.up * 0.25f;
     private GameObject buildingInstance;
     private MeshRenderer meshRenderer;
@@ -28,14 +29,16 @@ public class TurretTile : MonoBehaviour
         isHovering = false;
     }
     private void HoverHandler()
-{
-    if (isHovering || isSelected)
     {
-        meshRenderer.material.color = hoverColor;
-        return;
+        if (isHovering || isSelected || isForcedHover)
+        {
+            meshRenderer.material.color = hoverColor;
+        }
+        else
+        {
+            meshRenderer.material.color = defaultColor;
+        }
     }
-    meshRenderer.material.color = defaultColor;
-}
     public void PlaceBuilding(GameObject turretPrefab)
     {
         if (isOccupied || turretPrefab == null) return;
@@ -53,5 +56,19 @@ public class TurretTile : MonoBehaviour
     {
         Destroy(buildingInstance);
         isOccupied = false;
+    }
+    public void LockVisual()
+    {
+        transform.localScale = new Vector3(0.87f, 0.87f, 0.87f);
+        isOccupied = true;
+    }
+
+    public void UnlockVisual()
+    {
+        transform.localScale = new Vector3(0.87f, 1.6f, 0.87f);
+        isOccupied = false;
+        isHovering = false;
+        isForcedHover = false;
+        
     }
 }

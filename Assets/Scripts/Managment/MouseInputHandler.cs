@@ -61,6 +61,14 @@ public class MouseInputHandler : MonoBehaviour
                     rt.TakeDamage();
                 }
             }
+            else if (Physics.Raycast(ray, out RaycastHit hit4, Mathf.Infinity))
+            {
+                clickedObject = hit4.collider.gameObject;
+                if (clickedObject.TryGetComponent<Carpenter>(out Carpenter carpenter))
+                {
+                    carpenter.OpenMenu();
+                }
+            }
             else if (clickedObject != null)
             {
                 menues.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));
@@ -68,7 +76,6 @@ public class MouseInputHandler : MonoBehaviour
             }
         }
     }
-
     private void MouseHover()
     {
         Ray ray = cam.ScreenPointToRay(Input.mousePosition);

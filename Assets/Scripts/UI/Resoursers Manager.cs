@@ -40,8 +40,8 @@ public class ResourceManager : MonoBehaviour
     [HideInInspector] public bool noStamina = false;
     private int stamina = 100;
     private int gold = 100;
-    private int wood = 0;
-    private int stone = 0;
+    private int wood = 500;
+    private int stone = 500;
 
     void Awake()
     {
@@ -116,6 +116,16 @@ public class ResourceManager : MonoBehaviour
         gold -= amount;
         UpdateUI();
         goldText.GetComponent<AnimatedText>().Animate(); // Opcional, pero queda lindis lindis
+        return true;
+    }
+    public bool TrySpendWood(int amount)
+    {
+        if (wood < amount)
+            return false;
+
+        wood -= amount;
+        UpdateUI();
+        woodText.GetComponent<AnimatedText>().Animate();
         return true;
     }
 
