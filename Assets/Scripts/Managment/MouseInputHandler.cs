@@ -62,9 +62,13 @@ public class MouseInputHandler : MonoBehaviour
                 }
             }
             else if (clickedObject != null)
-                menues.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));    
+            {
+                menues.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));
+               // BuildMenu.instance.CloseMenu();
+            }
         }
     }
+
     private void MouseHover()
     {
         Ray ray = cam.ScreenPointToRay(Input.mousePosition);

@@ -9,15 +9,15 @@ public class ResourceManager : MonoBehaviour
     public Text goldText;
     public Text woodText;
     public Text stoneText;
-    public Slider woodStaminaSlider;
-    public Slider stoneStaminaSlider;
-
+    
     [Header("Attributes")]
     public int maxStamina = 100;
     public int woodStaminaCost = 10;
     public int stoneStaminaCost = 10;
     public int woodDamage = 5;
     public int stoneDamage = 5;
+    public Slider staminaSlider;
+
 
     [HideInInspector] public int Stamina
     {
@@ -30,11 +30,16 @@ public class ResourceManager : MonoBehaviour
                 stamina = 0;
                 noStamina = true;
             }
+
+            if (staminaSlider != null)
+            {
+                staminaSlider.value = stamina;
+            }
         }
     }
     [HideInInspector] public bool noStamina = false;
     private int stamina = 100;
-    private int gold = 0;
+    private int gold = 100;
     private int wood = 0;
     private int stone = 0;
 
@@ -46,9 +51,15 @@ public class ResourceManager : MonoBehaviour
     void Start()
     {
         maxStamina = Stamina;
+        if (staminaSlider != null)
+        {
+            staminaSlider.maxValue = maxStamina;
+            staminaSlider.value = Stamina;
+        }
         UpdateUI();
     }
-    
+
+
     public void UpdateUI()
     {
         goldText.text = $"{gold}";
@@ -60,6 +71,7 @@ public class ResourceManager : MonoBehaviour
     {
         gold += amount;
         UpdateUI();
+        goldText.GetComponent<AnimatedText>().Animate();
     }
     public void AddWood(int amount, ResourceTile rt)
     {
@@ -73,6 +85,7 @@ public class ResourceManager : MonoBehaviour
         wood += amount;
         rt.currentHealth -= woodDamage;
         UpdateUI();
+        woodText.GetComponent<AnimatedText>().Animate();
     }
     public void AddStone(int amount, ResourceTile rt)
     {
@@ -86,6 +99,7 @@ public class ResourceManager : MonoBehaviour
         stone += amount;
         rt.currentHealth -= stoneDamage;
         UpdateUI();
+        stoneText.GetComponent<AnimatedText>().Animate();
     }
 
     public void ResetStamina ()
@@ -93,4 +107,16 @@ public class ResourceManager : MonoBehaviour
         Stamina = maxStamina;
         UpdateUI();
     }
+
+    public bool TrySpendGold(int amount)
+    {
+        if (gold < amount)
+            return false;
+
+        gold -= amount;
+        UpdateUI();
+        goldText.GetComponent<AnimatedText>().Animate(); // Opcional, pero queda lindis lindis
+        return true;
+    }
+
 }

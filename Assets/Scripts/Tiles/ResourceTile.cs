@@ -37,6 +37,7 @@ public class ResourceTile : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
+        healthBar.gameObject.SetActive(false);
         UpdateHealthBar();
     }
 
@@ -50,14 +51,33 @@ public class ResourceTile : MonoBehaviour
 
     public void TakeDamage()
     {
-        CollectResource();
         if (rm.noStamina) return;
-        UpdateHealthBar();
-        int newState = Mathf.RoundToInt(((maxHealth - currentHealth) / maxHealth) * (tileStates.Count - 1));
-        if (currentHealth >= 0)
-            SetState(newState);
-    }
 
+        currentHealth -= 10;
+        currentHealth = Mathf.Max(currentHealth, 0); 
+
+        UpdateHealthBar();
+
+        int newState;
+        float healthRatio = currentHealth / maxHealth;
+
+        if (healthRatio > 0.75f)
+            newState = 0;
+        else if (healthRatio > 0.5f)
+            newState = 1;
+        else if (healthRatio > 0.375f)
+            newState = 2;
+        else if (healthRatio > 0.0f)
+            newState = 3;
+        else
+            newState = 4; 
+
+        SetState(newState);
+
+        if (newState < tileStates.Count - 1)
+            CollectResource();
+    }
+    
     void UpdateHealthBar()
     {
         if (healthBar != null)
@@ -66,9 +86,25 @@ public class ResourceTile : MonoBehaviour
 
     void CollectResource()
     {
+        if (currentState >= tileStates.Count - 1)
+            return;
+
         if (gameObject.CompareTag("Wood"))
             rm.AddWood(yieldAmmount, this);
         else if (gameObject.CompareTag("Stone"))
             rm.AddStone(yieldAmmount, this);
     }
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Player") && healthBar != null)
+            healthBar.gameObject.SetActive(true);
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("Player") && healthBar != null)
+            healthBar.gameObject.SetActive(false);
+    }
+
 }

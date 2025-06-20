@@ -14,7 +14,7 @@ public class Catapult : MonoBehaviour
     [SerializeField] private int damage = 20;
     [SerializeField] private float timeBetweenShots = 1.5f;
     [SerializeField] private float projectileLifetime = 15f;
-    [SerializeField] private float flightTime = 4f;
+    [SerializeField] private float flightTime = 2f;
 
     private float lastShotTime = -Mathf.Infinity;
     private bool isShooting = false;
