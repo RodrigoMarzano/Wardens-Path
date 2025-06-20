@@ -25,6 +25,9 @@ public abstract class Turrets : MonoBehaviour
     [HideInInspector] public List<Transform> nonShootableTargets;
     [HideInInspector] public RemoveEnemy enemyDeath = new();
 
+    [SerializeField] private GameObject rangeVisualizer;
+    [SerializeField] private bool showRange;
+
     protected float lastShotTime = -Mathf.Infinity;
     protected bool isShooting = false;
     protected Transform target;
@@ -37,6 +40,9 @@ public abstract class Turrets : MonoBehaviour
     }
     private void Update()
     {
+        if (rangeVisualizer != null)
+            rangeVisualizer.SetActive(showRange);
+
         targetEnemies.RemoveAll(te => te == null);
         if (isShooting || targetEnemies.Count == 0) return;
         SelectTarget(targetEnemies);
