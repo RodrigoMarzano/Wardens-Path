@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net;
@@ -27,6 +27,10 @@ public abstract class Turrets : MonoBehaviour
 
     [SerializeField] private GameObject rangeVisualizer;
     [SerializeField] private bool showRange;
+
+    [Header("Cost")]
+    [SerializeField] private int goldCost = 50;
+    public int GoldCost => goldCost;
 
     protected float lastShotTime = -Mathf.Infinity;
     protected bool isShooting = false;
@@ -72,6 +76,18 @@ public abstract class Turrets : MonoBehaviour
                 target = t;
             }
         }
+    }
+    public bool TryBuild(Vector3 position)
+    { 
+        if (ResourceManager.Instance == null)
+            return false;
+        if (!ResourceManager.Instance.TrySpendGold(goldCost))
+        {
+            return false;
+        }
+        Instantiate(gameObject, position, Quaternion.identity);
+        return true;
+
     }
     private void OnTriggerEnter(Collider other)
     {

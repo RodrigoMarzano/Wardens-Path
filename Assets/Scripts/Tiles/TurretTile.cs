@@ -8,7 +8,6 @@ public class TurretTile : MonoBehaviour
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;
 
-    [SerializeField] private int turretCost = 50;
     [HideInInspector] public bool isOccupied = false; 
     [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
@@ -37,23 +36,18 @@ public class TurretTile : MonoBehaviour
     }
     meshRenderer.material.color = defaultColor;
 }
-    public void PlaceBuilding(GameObject prefab)
+    public void PlaceBuilding(GameObject turretPrefab)
     {
-        if (prefab == null || isOccupied)
-            return;
+        if (isOccupied || turretPrefab == null) return;
 
-        if (ResourceManager.Instance == null)
-            return;
+        Turrets turret = turretPrefab.GetComponent<Turrets>();
+        if (turret == null) return;
 
-        
-        if (!ResourceManager.Instance.TrySpendGold(turretCost))
+        Vector3 placementPos = transform.position + buildingOffset;
+        if (turret.TryBuild(placementPos))
         {
-            Debug.Log("No hay suficiente oro para colocar esta torreta.");
-            return;
+            isOccupied = true;
         }
-
-        buildingInstance = Instantiate(prefab, transform.position + buildingOffset, Quaternion.identity);
-        isOccupied = true;
     }
     public void DestroyBuilding()
     {

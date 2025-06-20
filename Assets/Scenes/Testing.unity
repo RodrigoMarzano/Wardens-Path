@@ -139406,7 +139406,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f0a13b407b1c07a418ced89a975b6669,
         type: 3}
       propertyPath: m_Name
-      value: building-mine
+      value: Mine
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f0a13b407b1c07a418ced89a975b6669,
         type: 3}
@@ -666487,12 +666487,17 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 1f3538bdca0430e458ffccbd22613ac1,
         type: 3}
       propertyPath: m_Name
-      value: building-archery
+      value: Carpenter
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 1f3538bdca0430e458ffccbd22613ac1,
         type: 3}
       propertyPath: m_Layer
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 1f3538bdca0430e458ffccbd22613ac1,
+        type: 3}
+      propertyPath: m_TagString
+      value: Carpenter
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 1f3538bdca0430e458ffccbd22613ac1,
         type: 3}
@@ -777461,7 +777466,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -954922,7 +954926,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1042303,7 +1042306,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1272296,12 +1272298,17 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c53533e6fcf664248b4f32ebb091a427,
         type: 3}
       propertyPath: m_Name
-      value: Blacksmith
+      value: blacksmithing
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c53533e6fcf664248b4f32ebb091a427,
         type: 3}
       propertyPath: m_Layer
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c53533e6fcf664248b4f32ebb091a427,
+        type: 3}
+      propertyPath: m_TagString
+      value: blacksmithing
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c53533e6fcf664248b4f32ebb091a427,
         type: 3}
@@ -1420947,7 +1420954,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1762739,7 +1762745,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1786379,7 +1786384,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1968288,7 +1968292,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -2374957,7 +2374960,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -2402847,7 +2402849,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
