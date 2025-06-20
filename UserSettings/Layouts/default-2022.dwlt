@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 989
   m_ShowMode: 4
-  m_Title: Scene
+  m_Title: Project
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 371}
   m_MaxSize: {x: 10000, y: 10000}
@@ -118,7 +118,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 1
-  controlID: 3699
+  controlID: 117
 --- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -143,7 +143,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 3700
+  controlID: 118
 --- !u!114 &7
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -168,7 +168,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 3663
+  controlID: 147
 --- !u!114 &8
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -193,7 +193,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 3657
+  controlID: 57
 --- !u!114 &9
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -259,7 +259,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ConsoleWindow
+  m_Name: ProjectBrowser
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -268,15 +268,15 @@ MonoBehaviour:
     y: 593
     width: 1525
     height: 346
-  m_MinSize: {x: 101, y: 121}
-  m_MaxSize: {x: 4001, y: 4021}
-  m_ActualView: {fileID: 19}
+  m_MinSize: {x: 231, y: 271}
+  m_MaxSize: {x: 10001, y: 10021}
+  m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
   - {fileID: 19}
   - {fileID: 20}
-  m_Selected: 1
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 1
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -296,8 +296,8 @@ MonoBehaviour:
     y: 0
     width: 395
     height: 939
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 71}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 21}
   m_Panes:
   - {fileID: 21}
@@ -700,9 +700,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -11.336121, y: 2.5709822, z: 8.382088}
+    m_Target: {x: -13.770278, y: 4.0419793, z: 11.798001}
     speed: 2
-    m_Value: {x: -11.336121, y: 2.5709822, z: 8.382088}
+    m_Value: {x: -13.770278, y: 4.0419793, z: 11.798001}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -748,20 +748,20 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.23381537, y: -0.45208976, z: 0.12415016, w: -0.851902}
+    m_Target: {x: -0.18695654, y: -0.4699982, z: 0.103217304, w: -0.8570231}
     speed: 2
-    m_Value: {x: -0.23379141, y: -0.4520434, z: 0.12413743, w: -0.8518147}
+    m_Value: {x: -0.18686374, y: -0.46976492, z: 0.103166066, w: -0.8565977}
   m_Size:
-    m_Target: 0.9531015
+    m_Target: 1.6514904
     speed: 2
-    m_Value: 0.9531015
+    m_Value: 1.6514904
   m_Ortho:
     m_Target: 0
     speed: 2
     m_Value: 0
   m_CameraSettings:
-    m_Speed: 0.089600876
-    m_SpeedNormalized: 0.04000044
+    m_Speed: 0.36819994
+    m_SpeedNormalized: 0.17999998
     m_SpeedMin: 0.01
     m_SpeedMax: 2
     m_EasingEnabled: 1
@@ -817,9 +817,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 38bafdff
-      m_LastClickedID: -148936
-      m_ExpandedIDs: 40c6fdffcc1bfeff3a7efeff18faffff8cc40000fecb0000
+      m_SelectedIDs: 
+      m_LastClickedID: 0
+      m_ExpandedIDs: 02ecfeffb2faffffbec7000044d80000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1020,7 +1020,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 1
+    m_EnableMouseInput: 0
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -1097,7 +1097,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs/Turrets/Catapult
+    - Assets/Materials
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -1105,16 +1105,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 96
   m_LastFolders:
-  - Assets/Prefabs/Turrets/Catapult
+  - Assets/Materials
   m_LastFoldersGridSize: 96
-  m_LastProjectPath: D:\repos\Unity 22.3\Motores 2\wardens-path
+  m_LastProjectPath: C:\Users\joaqu\OneDrive\Documentos\GitHub\wardens-path
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 175}
-    m_SelectedIDs: d2940900
-    m_LastClickedID: 627922
-    m_ExpandedIDs: 00000000f4300100f6300100f8300100fa300100fc300100fe3001000031010002310100043101000631010008310100e094090000ca9a3b
+    scrollPos: {x: 0, y: 0}
+    m_SelectedIDs: e4bf0400
+    m_LastClickedID: 311268
+    m_ExpandedIDs: 00000000983701009a3701009c3701009e370100a0370100a2370100a4370100a6370100a8370100aa370100ac370100f03a0100f43a010000ca9a3b
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1142,7 +1142,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 5c730000
     m_LastClickedID: 29532
-    m_ExpandedIDs: 00000000f4300100f6300100f8300100fa300100fc300100fe300100003101000231010004310100063101000831010000ca9a3b
+    m_ExpandedIDs: 00000000983701009a3701009c3701009e370100a0370100a2370100a4370100a6370100a8370100aa370100ac370100
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1170,7 +1170,7 @@ MonoBehaviour:
     m_SelectedInstanceIDs: 
     m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: c6230000fad50000f4710000000000001cc80100422b01003c2b01004eba0e0048ba0e00542b0100
+    m_ExpandedInstanceIDs: c6230000fad50000f47100001cc80100422b01003c2b01004eba0e0048ba0e00542b010000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
