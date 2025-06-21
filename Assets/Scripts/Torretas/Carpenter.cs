@@ -1,15 +1,17 @@
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class Carpenter : MonoBehaviour
 {
     [SerializeField] private GameObject carpenterUI;
-    [SerializeField] private List<TurretTile> lockedParcels;
-
-    private TurretTile selectedTile;
+    private List<TurretTile> lockedParcels;
 
     private void Start()
     {
+        GameObject scafolding = GameObject.Find("TurretTiles");
+        lockedParcels = new List<TurretTile>(scafolding.GetComponentsInChildren<TurretTile>());
+
         foreach (var parcel in lockedParcels)
         {
             if (parcel != null)
@@ -38,26 +40,15 @@ public class Carpenter : MonoBehaviour
                 parcel.isForcedHover = false;
         }
     }
-    public void SelectTile(TurretTile tile)
-    {
-        if (selectedTile != null)
-            selectedTile.isSelected = false;
-
-        selectedTile = tile;
-        selectedTile.isSelected = true;
-    }
-
     public void UnlockParcels()
     {
+        TurretTile selectedTile = BuildMenu.instance.selectedTile;
+        if (!lockedParcels.Contains(selectedTile))
+            return;
         if (ResourceManager.Instance.TrySpendWood(40))
         {
-            foreach (var parcel in lockedParcels)
-            {
-                if (parcel != null)
-                    parcel.UnlockVisual();
-            }
-
-            CloseMenu();
+                selectedTile.UnlockVisual(); 
+           CloseMenu();
         }
         else
         {

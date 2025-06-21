@@ -69680,6 +69680,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &62024446
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -98061,6 +98062,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!4 &89989786 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
@@ -375892,7 +375894,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -375917,7 +375919,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -666385,11 +666387,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   carpenterUI: {fileID: 1791631433}
-  lockedParcels:
-  - {fileID: 89989783}
-  - {fileID: 61974201}
-  - {fileID: 665795871}
-  - {fileID: 1036510601}
 --- !u!64 &602932856
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -680074,6 +680071,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &616038539
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -734648,6 +734646,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &665843417
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -752613,6 +752612,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &680937167
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -855928,6 +855928,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &769770895
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -889014,6 +889015,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &798085529
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -925677,7 +925679,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 602932853}
         m_TargetAssemblyTypeName: Carpenter, Assembly-CSharp
-        m_MethodName: UnlockSelectedTile
+        m_MethodName: UnlockParcels
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1059337,7 +1059339,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1059362,7 +1059364,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1092949,46 +1092951,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 981667464}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &981702297
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 981702298}
-  m_Layer: 13
-  m_Name: High Ground
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &981702298
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 981702297}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.285, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 89989786}
-  - {fileID: 61974199}
-  - {fileID: 665795869}
-  - {fileID: 1036510599}
-  - {fileID: 769621881}
-  - {fileID: 798057835}
-  - {fileID: 1751008672}
-  - {fileID: 615946179}
-  - {fileID: 680872756}
-  m_Father: {fileID: 1166163411}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &981810354
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1152010,6 +1151972,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &1036617552
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1214656,7 +1214619,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1214681,7 +1214644,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1295510,7 +1295473,7 @@ GameObject:
   - component: {fileID: 1166163411}
   - component: {fileID: 1166163410}
   m_Layer: 13
-  m_Name: Turrets
+  m_Name: TurretTiles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1295541,7 +1295504,15 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 981702298}
+  - {fileID: 89989786}
+  - {fileID: 61974199}
+  - {fileID: 665795869}
+  - {fileID: 1036510599}
+  - {fileID: 769621881}
+  - {fileID: 798057835}
+  - {fileID: 1751008672}
+  - {fileID: 615946179}
+  - {fileID: 680872756}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1166409688
@@ -1303347,7 +1303318,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1303372,7 +1303343,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1501795,7 +1501766,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1501820,7 +1501791,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1562336,7 +1562307,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1562361,7 +1562332,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1625837,7 +1625808,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1625862,7 +1625833,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -1973583,6 +1973554,7 @@ MonoBehaviour:
   isHovering: 0
   isSelected: 0
   isForcedHover: 0
+  isUp: 0
 --- !u!1001 &1751078724
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2198331,7 +2198303,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -2198356,7 +2198328,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -2349329,7 +2349301,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 981702298}
+    m_TransformParent: {fileID: 1166163411}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -2349354,7 +2349326,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.285
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 53af145ca38340442a11684c700ceddc,
         type: 3}
@@ -2408060,6 +2408032,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   menuUI: {fileID: 1940259233}
+  selectedTile: {fileID: 0}
   crossbowPrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
     type: 3}
   catapultPrefab: {fileID: 2015784997304888229, guid: 091cbd2d54eebea4781b5cb4149b7a7e,

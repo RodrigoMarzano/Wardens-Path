@@ -13,11 +13,11 @@ public class TurretTile : MonoBehaviour
     [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
     [HideInInspector] public bool isForcedHover = false;
+    [HideInInspector] public bool isUp = false;
     private Vector3 buildingOffset = Vector3.up * 0.25f;
     private GameObject buildingInstance;
     private MeshRenderer meshRenderer;
     private Color defaultColor;
-
     private void Start()
     {
         if (meshRenderer == null)
@@ -66,6 +66,7 @@ public class TurretTile : MonoBehaviour
     {
         transform.localScale = new Vector3(0.87f, 0.87f, 0.87f);
         isOccupied = true;
+        isUp = false;
     }
 
     public void UnlockVisual()
@@ -74,6 +75,7 @@ public class TurretTile : MonoBehaviour
         isOccupied = false;
         isHovering = false;
         isForcedHover = false;
-        
+        isUp = true;
+
     }
 }
