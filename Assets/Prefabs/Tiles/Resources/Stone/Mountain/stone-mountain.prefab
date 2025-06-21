@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1001 &813178777441005316
+--- !u!1001 &3570480468311410710
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 331.29
+      value: -104.1904
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
@@ -21,7 +21,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.46
+      value: -36.523087
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
@@ -31,7 +31,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
@@ -70,11 +70,53 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c4ac6ac2da057e84aa8d382455814a93,
         type: 3}
-      propertyPath: m_StaticEditorFlags
-      value: 2147483647
+      propertyPath: m_TagString
+      value: Stone
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c4ac6ac2da057e84aa8d382455814a93,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 504736256786389113}
   m_SourcePrefab: {fileID: 100100000, guid: c4ac6ac2da057e84aa8d382455814a93, type: 3}
+--- !u!1 &4417341567713490247 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c4ac6ac2da057e84aa8d382455814a93,
+    type: 3}
+  m_PrefabInstance: {fileID: 3570480468311410710}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &504736256786389113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4417341567713490247}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a56264ec880c7d4e9fdd1aef02e842b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  yieldAmmount: 10
+  maxHealth: 100
+  healthBar: {fileID: 0}
+  tileStates:
+  - name: Full
+    mesh: {fileID: 0}
+    meshCollider: {fileID: 0}
+  - name: 1/4
+    mesh: {fileID: 0}
+    meshCollider: {fileID: 0}
+  - name: 1/2
+    mesh: {fileID: 0}
+    meshCollider: {fileID: 0}
+  - name: 3/4
+    mesh: {fileID: 0}
+    meshCollider: {fileID: 0}
+  - name: Empty
+    mesh: {fileID: 0}
+    meshCollider: {fileID: 0}
+  currentHealth: 0
