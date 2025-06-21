@@ -4,7 +4,7 @@ public class BuildMenu : MonoBehaviour
 {
     public static BuildMenu instance;
     public GameObject menuUI;   
-    private TurretTile selectedTile; 
+    public TurretTile selectedTile; 
 
     [Header("Buildings Prefabs")]
     public GameObject crossbowPrefab;
@@ -19,12 +19,16 @@ public class BuildMenu : MonoBehaviour
         menuUI.SetActive(false); 
     }
 
-    public void OpenMenu(TurretTile tile)
+    public void OpenMenu(TurretTile tile, bool isUp)
     {
         if (selectedTile != null)
             selectedTile.isSelected = false; 
 
         selectedTile = tile;
+        if (!isUp)
+        {
+            return;
+        }
         selectedTile.isSelected = true; 
         menuUI.SetActive(true);
     }

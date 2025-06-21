@@ -7,6 +7,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.Tilemaps;
+using UnityEngine.WSA;
 
 public class MouseInputHandler : MonoBehaviour
 {
@@ -42,7 +43,7 @@ public class MouseInputHandler : MonoBehaviour
                 clickedObject = hit.collider.gameObject;
                 if (clickedObject.TryGetComponent<TurretTile>(out TurretTile cell))
                 {
-                    BuildMenu.instance.OpenMenu(cell);
+                        BuildMenu.instance.OpenMenu(cell,cell.isUp);
                 }
             }
             else if (Physics.Raycast(ray, out RaycastHit hit2, Mathf.Infinity, buildings))
@@ -61,6 +62,14 @@ public class MouseInputHandler : MonoBehaviour
                     rt.TakeDamage();
                 }
             }
+            else if (Physics.Raycast(ray, out RaycastHit hit4, Mathf.Infinity))
+            {
+                clickedObject = hit4.collider.gameObject;
+                if (clickedObject.TryGetComponent<Carpenter>(out Carpenter carpenter))
+                {
+                    carpenter.OpenMenu();
+                }
+            }
             else if (clickedObject != null)
             {
                 menues.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));
@@ -68,7 +77,6 @@ public class MouseInputHandler : MonoBehaviour
             }
         }
     }
-
     private void MouseHover()
     {
         Ray ray = cam.ScreenPointToRay(Input.mousePosition);
@@ -76,7 +84,8 @@ public class MouseInputHandler : MonoBehaviour
         {
             GameObject hovered = hit.collider.gameObject;
             if (hovered.TryGetComponent<TurretTile>(out TurretTile tile))
-                tile.isHovering = true;
+                if (tile.isUp)
+                    tile.isHovering = true;
         }
     }
 }
