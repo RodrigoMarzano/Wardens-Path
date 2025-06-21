@@ -6,6 +6,8 @@ public class Carpenter : MonoBehaviour
     [SerializeField] private GameObject carpenterUI;
     [SerializeField] private List<TurretTile> lockedParcels;
 
+    private TurretTile selectedTile;
+
     private void Start()
     {
         foreach (var parcel in lockedParcels)
@@ -35,6 +37,14 @@ public class Carpenter : MonoBehaviour
             if (parcel != null)
                 parcel.isForcedHover = false;
         }
+    }
+    public void SelectTile(TurretTile tile)
+    {
+        if (selectedTile != null)
+            selectedTile.isSelected = false;
+
+        selectedTile = tile;
+        selectedTile.isSelected = true;
     }
 
     public void UnlockParcels()

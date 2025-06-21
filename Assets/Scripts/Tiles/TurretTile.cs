@@ -7,6 +7,7 @@ public class TurretTile : MonoBehaviour
 {
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;
+    [SerializeField] private Color selectedColor;
 
     [HideInInspector] public bool isOccupied = false; 
     [HideInInspector] public bool isHovering = false;
@@ -30,7 +31,11 @@ public class TurretTile : MonoBehaviour
     }
     private void HoverHandler()
     {
-        if (isHovering || isSelected || isForcedHover)
+        if (isSelected)
+        {
+            meshRenderer.material.color = selectedColor;
+        }
+        else if (isHovering || isForcedHover)
         {
             meshRenderer.material.color = hoverColor;
         }
