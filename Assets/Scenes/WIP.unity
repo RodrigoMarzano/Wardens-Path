@@ -325000,7 +325000,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d33ac8c064efdf54a8f325edd097eb87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vida: 20
+  health: 0
   defeatMenu: {fileID: 888086634}
 --- !u!114 &446620701
 MonoBehaviour:
@@ -515204,7 +515204,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -631097,7 +631096,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -690097,7 +690095,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -944295,7 +944292,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1074677,33 +1074673,43 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3252489686789077012, guid: 5dad24999b88ba647ad369b74f929365,
         type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3252489686789077012, guid: 5dad24999b88ba647ad369b74f929365,
+        type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4876270070574192170, guid: 5dad24999b88ba647ad369b74f929365,
+    - target: {fileID: 3252489686789077012, guid: 5dad24999b88ba647ad369b74f929365,
         type: 3}
-      propertyPath: m_Size.x
-      value: 1.8
+      propertyPath: m_AnchorMin.x
+      value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4876270070574192170, guid: 5dad24999b88ba647ad369b74f929365,
+    - target: {fileID: 5613835069051453224, guid: 5dad24999b88ba647ad369b74f929365,
         type: 3}
-      propertyPath: m_Size.y
-      value: 1.5
+      propertyPath: m_Value
+      value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4876270070574192170, guid: 5dad24999b88ba647ad369b74f929365,
+    - target: {fileID: 5613835069051453224, guid: 5dad24999b88ba647ad369b74f929365,
         type: 3}
-      propertyPath: m_Size.z
-      value: 1.8
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5613835069051453224, guid: 5dad24999b88ba647ad369b74f929365,
+        type: 3}
+      propertyPath: m_WholeNumbers
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6812123619533958386, guid: 5dad24999b88ba647ad369b74f929365,
+        type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6812123619533958386, guid: 5dad24999b88ba647ad369b74f929365,
         type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7472388078670258844, guid: 5dad24999b88ba647ad369b74f929365,
-        type: 3}
-      propertyPath: m_PresetInfoIsWorld
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8466532529579064804, guid: 5dad24999b88ba647ad369b74f929365,
         type: 3}
@@ -1074763,7 +1074769,11 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1032571380228577121, guid: 5dad24999b88ba647ad369b74f929365,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1918614280}
   m_SourcePrefab: {fileID: 100100000, guid: 5dad24999b88ba647ad369b74f929365, type: 3}
 --- !u!1001 &1443861354
 PrefabInstance:
@@ -1163954,7 +1163964,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1179683,7 +1179692,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1297092,7 +1297100,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1424298,6 +1424305,24 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1918423311}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1918614274 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1032571380228577121, guid: 5dad24999b88ba647ad369b74f929365,
+    type: 3}
+  m_PrefabInstance: {fileID: 1443822982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1918614280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1918614274}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21874f988bc008446a3e8770e36f63df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1918680662
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1519054,6 +1519079,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1973396668641124471, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: environment.m_Bits
+      value: 41344
+      objectReference: {fileID: 0}
     - target: {fileID: 5815722135083381337, guid: 71984743d567ffb4fbb565929aff4977,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1519123,6 +1519153,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_SkinWidth
       value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8810852274665755035, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 7799
+      objectReference: {fileID: 0}
+    - target: {fileID: 8810852274665755035, guid: 71984743d567ffb4fbb565929aff4977,
+        type: 3}
+      propertyPath: m_IncludeLayers.m_Bits
+      value: 106880
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1568902,7 +1568942,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1587892,7 +1587931,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 0.6320754, g: 0, b: 0, a: 0}
-  turretCost: 50
   isOccupied: 0
   isHovering: 0
   isSelected: 0

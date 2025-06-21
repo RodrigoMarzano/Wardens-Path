@@ -61,7 +61,6 @@ public class PlayerMovement : MonoBehaviour
         transform.forward * 0.08f,
         -transform.forward * 0.08f
     };
-
         foreach (var offset in offsets)
         {
             Vector3 origin = position + offset;
