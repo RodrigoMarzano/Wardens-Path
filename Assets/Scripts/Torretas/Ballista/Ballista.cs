@@ -4,6 +4,11 @@ using UnityEngine;
 
 public class Ballista : Turrets
 {
+    protected override void Start()
+    {
+        base.Start();
+        upgradeLevel = Blacksmith.instance.BallistaLevel;
+    }
     protected override void ShootRoutine()
     {
         isShooting = true;

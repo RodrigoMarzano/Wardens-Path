@@ -39,9 +39,9 @@ public class ResourceManager : MonoBehaviour
     }
     [HideInInspector] public bool noStamina = false;
     private int stamina = 100;
-    private int gold = 100;
-    private int wood = 0;
-    private int stone = 0;
+    private float gold = 100;
+    private float wood = 0;
+    private float stone = 500;
 
     void Awake()
     {
@@ -60,18 +60,24 @@ public class ResourceManager : MonoBehaviour
     }
 
 
-    public void UpdateUI()
+    private void UpdateUI(Text animation)
+    {
+        goldText.text = $"{gold}";
+        woodText.text = $"{wood}";
+        stoneText.text = $"{stone}";
+        animation.GetComponent<AnimatedText>().Animate();
+    }
+    private void UpdateUI()
     {
         goldText.text = $"{gold}";
         woodText.text = $"{wood}";
         stoneText.text = $"{stone}";
     }
-    
+
     public void AddGold(int amount)
     {
         gold += amount;
-        UpdateUI();
-        goldText.GetComponent<AnimatedText>().Animate();
+        UpdateUI(goldText);
     }
     public void AddWood(int amount, ResourceTile rt)
     {
@@ -84,8 +90,7 @@ public class ResourceManager : MonoBehaviour
         }
         wood += amount;
         rt.currentHealth -= woodDamage;
-        UpdateUI();
-        woodText.GetComponent<AnimatedText>().Animate();
+        UpdateUI(woodText);
     }
     public void AddStone(int amount, ResourceTile rt)
     {
@@ -98,14 +103,12 @@ public class ResourceManager : MonoBehaviour
         }
         stone += amount;
         rt.currentHealth -= stoneDamage;
-        UpdateUI();
-        stoneText.GetComponent<AnimatedText>().Animate();
+        UpdateUI(stoneText);
     }
 
     public void ResetStamina ()
     {
         Stamina = maxStamina;
-        UpdateUI();
     }
 
     public bool TrySpendGold(int amount)
@@ -114,9 +117,17 @@ public class ResourceManager : MonoBehaviour
             return false;
 
         gold -= amount;
-        UpdateUI();
-        goldText.GetComponent<AnimatedText>().Animate(); // Opcional, pero queda lindis lindis
+        UpdateUI(goldText);
         return true;
     }
-
+    public bool CompareStone(float value)
+    {
+        if (stone > value)
+        {
+            stone -= value;
+            UpdateUI(stoneText);
+            return true;
+        }
+        else return false;
+    }
 }

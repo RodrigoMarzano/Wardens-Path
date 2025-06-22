@@ -11,8 +11,6 @@ public class BuildMenu : MonoBehaviour
     public GameObject catapultPrefab;
     public GameObject cannonPrefab;
     
-
-
     private void Awake()
     {
         instance = this; 

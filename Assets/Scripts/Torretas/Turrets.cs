@@ -18,19 +18,17 @@ public abstract class Turrets : MonoBehaviour
     public Transform shootPoint;
 
     [Header("Attributes")]
+    [SerializeField] protected int goldCost = 50;
     [SerializeField] protected int damage;
     [SerializeField] protected float projectileVelocity = 5f;
     [SerializeField] protected float timeBetweenShots = 1.5f;
 
     [HideInInspector] public List<Transform> nonShootableTargets;
     [HideInInspector] public RemoveEnemy enemyDeath = new();
+    [HideInInspector] public int upgradeLevel = 0;
 
     [SerializeField] private GameObject rangeVisualizer;
     [SerializeField] private bool showRange;
-
-    [Header("Cost")]
-    [SerializeField] private int goldCost = 50;
-    public int GoldCost => goldCost;
 
     protected float lastShotTime = -Mathf.Infinity;
     protected bool isShooting = false;
@@ -38,15 +36,15 @@ public abstract class Turrets : MonoBehaviour
     
     private List<Transform> targetEnemies = new();
 
-    private void Start()
+    protected virtual void Start()
     {
+        Blacksmith.instance.turrets.Add(this);
         enemyDeath.AddListener((Transform tf) => targetEnemies.Remove(tf));
     }
     private void Update()
     {
         if (rangeVisualizer != null)
             rangeVisualizer.SetActive(showRange);
-
         targetEnemies.RemoveAll(te => te == null);
         if (isShooting || targetEnemies.Count == 0) return;
         SelectTarget(targetEnemies);
@@ -79,15 +77,10 @@ public abstract class Turrets : MonoBehaviour
     }
     public bool TryBuild(Vector3 position)
     { 
-        if (ResourceManager.Instance == null)
+        if (ResourceManager.Instance == null || !ResourceManager.Instance.TrySpendGold(goldCost))
             return false;
-        if (!ResourceManager.Instance.TrySpendGold(goldCost))
-        {
-            return false;
-        }
         Instantiate(gameObject, position, Quaternion.identity);
         return true;
-
     }
     private void OnTriggerEnter(Collider other)
     {

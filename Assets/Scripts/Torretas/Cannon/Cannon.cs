@@ -3,6 +3,11 @@ using UnityEngine;
 
 public class Cannon : Turrets
 {
+    protected override void Start()
+    {
+        base.Start();
+        upgradeLevel = Blacksmith.instance.CannonLevel;
+    }
     protected override void ShootRoutine()
     {
         isShooting = true;

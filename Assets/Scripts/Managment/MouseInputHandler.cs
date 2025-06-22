@@ -13,7 +13,6 @@ public class MouseInputHandler : MonoBehaviour
     [SerializeField] private LayerMask highGround;
     [SerializeField] private LayerMask buildings;
     [SerializeField] private LayerMask resources;
-    [SerializeField] private LayerMask UILayer;
     [SerializeField] private GameObject canvas;
     
     private Camera cam;
@@ -49,9 +48,9 @@ public class MouseInputHandler : MonoBehaviour
             {
                 clickedObject = hit2.collider.gameObject;
                 if (clickedObject.TryGetComponent<DayNight>(out DayNight dn))
-                {
                     dn.slected = true;
-                }
+                if (clickedObject.CompareTag("Blacksmith"))
+                    menues.FirstOrDefault(m => m.name == "Blacksmith").SetActive(true);
             }
             else if (Physics.Raycast(ray, out RaycastHit hit3, Mathf.Infinity, resources))
             {
