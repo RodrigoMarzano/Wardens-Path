@@ -6,7 +6,17 @@ public class Cannon : Turrets
     protected override void Start()
     {
         base.Start();
-        upgradeLevel = Blacksmith.instance.CannonLevel;
+        levelCap = Blacksmith.instance.CannonLevel;
+    }
+    public override void Upgrade()
+    {
+        base.Upgrade();
+        if (!canUpgrade)
+            return;
+        damage = Mathf.Round(damage * 1.4f);
+        attackSpeed *= 1.3f;
+        range.radius += .7f;
+        canUpgrade = false;
     }
     protected override void ShootRoutine()
     {
@@ -19,7 +29,6 @@ public class Cannon : Turrets
             Vector3 shootDir = (target.position - shootPoint.position).normalized;
             rb.velocity = shootDir * projectileVelocity;
         }
-
         lastShotTime = Time.time;
         isShooting = false;
     }

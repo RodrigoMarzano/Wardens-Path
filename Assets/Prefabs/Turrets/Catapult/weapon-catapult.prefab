@@ -249,10 +249,13 @@ MonoBehaviour:
   projectilePrefab: {fileID: 810062981051737216, guid: d432819a33b78b44a9299e7964bf2a79,
     type: 3}
   shootPoint: {fileID: 8445966470751270192}
-  damage: 5
+  range: {fileID: 1433286257050164223}
+  goldCost: 75
+  damage: 10
   projectileVelocity: 2
-  timeBetweenShots: 3
+  attackSpeed: 0.45
   nonShootableTargets: []
+  levelCap: 0
   innerNoFireZone: {fileID: 1782262793086014504}
 --- !u!1 &5590446116505613414
 GameObject:

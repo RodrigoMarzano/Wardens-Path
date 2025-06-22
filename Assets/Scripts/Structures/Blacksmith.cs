@@ -12,6 +12,7 @@ public class Blacksmith : MonoBehaviour
     [SerializeField] private Text ballistaText;
     [SerializeField] private Text catapultText;
     [SerializeField] private Text cannonText;
+    [SerializeField] private GameObject menu;
 
     [Header("Attributes")]
     [SerializeField] private float ballistaUpgradeCost;
@@ -21,13 +22,10 @@ public class Blacksmith : MonoBehaviour
     [HideInInspector] public List<Turrets> turrets;
     [HideInInspector] public static Blacksmith instance;
 
-    private int ballistaLevel = 0;
-    private int catapultLevel= 0;
-    private int cannonLevel = 0;
+    public int BallistaLevel { get; private set; } = 0;
+    public int CatapultLevel { get; private set; } = 0;
+    public int CannonLevel { get; private set; } = 0;
 
-    public int BallistaLevel => ballistaLevel;
-    public int CatapultLevel => catapultLevel;
-    public int CannonLevel => cannonLevel;
     private void Awake()
     {
         instance = this;
@@ -41,16 +39,14 @@ public class Blacksmith : MonoBehaviour
     }
     public void CloseMenu()
     {
-        GameObject clicked = EventSystem.current.currentSelectedGameObject;
-        Transform canvas = clicked.transform.parent;
-        canvas.gameObject.SetActive(false);
+        menu.SetActive(false);
     }
     public void UpgradeBallista()
     {
         if (ResourceManager.Instance.CompareStone(ballistaUpgradeCost))
             return;
-        ballistaLevel++;
-        turrets.Where(t => t is Ballista).ToList().ForEach(t => t.upgradeLevel = ballistaLevel);
+        BallistaLevel++;
+        turrets.Where(t => t is Ballista).ToList().ForEach(t => t.levelCap = BallistaLevel);
         ballistaUpgradeCost *= 1.7f;
         ballistaText.text = $"{ballistaUpgradeCost}";
     }
@@ -58,17 +54,17 @@ public class Blacksmith : MonoBehaviour
     {
         if (ResourceManager.Instance.CompareStone(catapultUpgradeCost))
             return;
-        catapultLevel++;
-        turrets.Where(t => t is Catapult).ToList().ForEach(t => t.upgradeLevel = catapultLevel);
+        CatapultLevel++;
+        turrets.Where(t => t is Catapult).ToList().ForEach(t => t.levelCap = CatapultLevel);
         catapultUpgradeCost *= 1.7f;
         catapultText.text = $"{catapultUpgradeCost}";
     }
     public void UpgradeCannon()
     {
-        if (!ResourceManager.Instance.CompareStone(cannonUpgradeCost))
+        if (ResourceManager.Instance.CompareStone(cannonUpgradeCost))
             return;
-        cannonLevel++;
-        turrets.Where(t => t is Cannon).ToList().ForEach(t => t.upgradeLevel = cannonLevel);
+        CannonLevel++;
+        turrets.Where(t => t is Cannon).ToList().ForEach(t => t.levelCap = CannonLevel);
         cannonUpgradeCost *= 1.7f;
         cannonText.text = $"{cannonUpgradeCost}";
     }

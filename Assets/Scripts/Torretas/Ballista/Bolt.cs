@@ -21,7 +21,7 @@ public class Bolt : Projectile
         rb.velocity = direction * projectileVelocity;
         transform.LookAt(aimPoint);
     }
-    public void InitializeBolt(int dmg, Transform _target, float projectileVel)
+    public void InitializeBolt(float dmg, Transform _target, float projectileVel)
     {
         damage = dmg;
         target = _target;

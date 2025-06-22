@@ -8,7 +8,7 @@ using UnityEngine.Events;
 public class EnemyHealth : MonoBehaviour
 {
     public int coinsDropped = 5;
-    [SerializeField] private int health;
+    [SerializeField] private float health;
     public int damage = 1;
 
     [HideInInspector] public List<Turrets> turrets;
@@ -17,7 +17,7 @@ public class EnemyHealth : MonoBehaviour
     {
         onDeath.AddListener(Death);
     }
-    public void TakeDamage(int dmg)
+    public void TakeDamage(float dmg)
     {
         health -= dmg;
         if (health <= 0)

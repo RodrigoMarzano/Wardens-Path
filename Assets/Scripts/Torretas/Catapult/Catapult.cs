@@ -11,7 +11,17 @@ public class Catapult : Turrets
     protected override void Start()
     {
         base.Start();
-        upgradeLevel = Blacksmith.instance.CatapultLevel;
+        levelCap = Blacksmith.instance.CatapultLevel;
+    }
+    public override void Upgrade()
+    {
+        base.Upgrade();
+        if (!canUpgrade)
+            return;
+        damage = Mathf.Round(damage * 1.6f);
+        attackSpeed *= 1.2f;
+        range.radius += 1f;
+        canUpgrade = false;
     }
     protected override void ShootRoutine()
     {

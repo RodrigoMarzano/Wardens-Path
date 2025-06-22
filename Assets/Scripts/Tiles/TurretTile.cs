@@ -12,8 +12,8 @@ public class TurretTile : MonoBehaviour
     [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
     private Vector3 buildingOffset = Vector3.up * 0.25f;
-    private GameObject buildingInstance;
     private MeshRenderer meshRenderer;
+    private Turrets turret;
     private Color defaultColor;
 
     private void Start()
@@ -40,18 +40,26 @@ public class TurretTile : MonoBehaviour
     {
         if (isOccupied || turretPrefab == null) return;
 
-        Turrets turret = turretPrefab.GetComponent<Turrets>();
-        if (turret == null) return;
+        Turrets t = turretPrefab.GetComponent<Turrets>();
+        if (t == null) return;
 
         Vector3 placementPos = transform.position + buildingOffset;
-        if (turret.TryBuild(placementPos))
-        {
+        turret = t.TryBuild(placementPos);
+        if (turret != null)
             isOccupied = true;
-        }
     }
     public void DestroyBuilding()
     {
-        Destroy(buildingInstance);
+        ResourceManager.Instance.AddGold(turret.GoldSpent * .8f);
+        Destroy(turret.gameObject);
         isOccupied = false;
+    }
+    public float ReturnUpgradePrice()
+    {
+        return turret.UpgradePrice;
+    }
+    public void Upgrade()
+    {
+        turret.Upgrade();
     }
 }

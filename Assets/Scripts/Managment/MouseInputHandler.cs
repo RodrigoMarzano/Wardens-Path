@@ -17,12 +17,12 @@ public class MouseInputHandler : MonoBehaviour
     
     private Camera cam;
     private GameObject clickedObject;
-    private List<GameObject> menues = new();
+    private List<GameObject> menus = new();
     private void Start()
     {
         cam = GameObject.Find("Camera").GetComponent<Camera>();
         foreach (Transform t in canvas.transform)
-            menues.Add(t.gameObject);
+            menus.Add(t.gameObject);
     }
     void Update()
     {
@@ -50,7 +50,7 @@ public class MouseInputHandler : MonoBehaviour
                 if (clickedObject.TryGetComponent<DayNight>(out DayNight dn))
                     dn.slected = true;
                 if (clickedObject.CompareTag("Blacksmith"))
-                    menues.FirstOrDefault(m => m.name == "Blacksmith").SetActive(true);
+                    menus.FirstOrDefault(m => m.name == "Blacksmith").SetActive(true);
             }
             else if (Physics.Raycast(ray, out RaycastHit hit3, Mathf.Infinity, resources))
             {
@@ -62,7 +62,7 @@ public class MouseInputHandler : MonoBehaviour
             }
             else if (clickedObject != null)
             {
-                menues.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));
+                menus.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));
                // BuildMenu.instance.CloseMenu();
             }
         }

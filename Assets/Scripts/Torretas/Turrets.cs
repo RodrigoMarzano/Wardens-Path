@@ -14,37 +14,40 @@ public abstract class Turrets : MonoBehaviour
     public class RemoveEnemy : UnityEvent<Transform> { }
 
     [Header("References")]
-    public GameObject projectilePrefab;
-    public Transform shootPoint;
+    [SerializeField] protected GameObject projectilePrefab;
+    [SerializeField] protected Transform shootPoint;
+    [SerializeField] protected SphereCollider range;
 
     [Header("Attributes")]
-    [SerializeField] protected int goldCost = 50;
-    [SerializeField] protected int damage;
+    [SerializeField] protected float goldCost = 50; 
+    [SerializeField] protected float upgradeScaleFactor = 1.4f; 
+    [SerializeField] protected float damage;
     [SerializeField] protected float projectileVelocity = 5f;
-    [SerializeField] protected float timeBetweenShots = 1.5f;
+    [SerializeField] protected float attackSpeed = 1f;
 
     [HideInInspector] public List<Transform> nonShootableTargets;
     [HideInInspector] public RemoveEnemy enemyDeath = new();
-    [HideInInspector] public int upgradeLevel = 0;
+    [HideInInspector] public int levelCap = 0;
 
-    [SerializeField] private GameObject rangeVisualizer;
-    [SerializeField] private bool showRange;
-
+    public float UpgradePrice { get; protected set; } = 0;
+    public float GoldSpent { get; protected set; } = 0;
     protected float lastShotTime = -Mathf.Infinity;
     protected bool isShooting = false;
+    protected bool canUpgrade = false;
+    protected int level = 0;
     protected Transform target;
     
     private List<Transform> targetEnemies = new();
 
     protected virtual void Start()
     {
+        UpgradePrice = goldCost;
+        UpdatePrice();
         Blacksmith.instance.turrets.Add(this);
         enemyDeath.AddListener((Transform tf) => targetEnemies.Remove(tf));
     }
     private void Update()
     {
-        if (rangeVisualizer != null)
-            rangeVisualizer.SetActive(showRange);
         targetEnemies.RemoveAll(te => te == null);
         if (isShooting || targetEnemies.Count == 0) return;
         SelectTarget(targetEnemies);
@@ -56,11 +59,25 @@ public abstract class Turrets : MonoBehaviour
         directionToTarget.y = 0f;
         Quaternion targetRotation = Quaternion.LookRotation(directionToTarget);
         transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, 5f * Time.deltaTime);
-        if (Time.time >= lastShotTime + timeBetweenShots)
+        if (Time.time >= lastShotTime + (1/attackSpeed))
             ShootRoutine();
     }
     protected virtual void ShootRoutine() { }
-    private void SelectTarget(List<Transform> tl) // tl: transform list
+    public virtual void Upgrade() 
+    {
+        if (levelCap > level)
+            if (canUpgrade = ResourceManager.Instance.TrySpendGold(UpgradePrice))
+            {
+                UpdatePrice();
+                level++;
+            }
+    }
+    private void UpdatePrice()
+    {
+        GoldSpent += UpgradePrice;
+        UpgradePrice = Mathf.Round(UpgradePrice * upgradeScaleFactor);
+    }
+    private void SelectTarget(List<Transform> tl)
     {
         float closest = Mathf.Infinity;
         foreach (Transform t in tl)
@@ -75,12 +92,12 @@ public abstract class Turrets : MonoBehaviour
             }
         }
     }
-    public bool TryBuild(Vector3 position)
+    public Turrets TryBuild(Vector3 position)
     { 
         if (ResourceManager.Instance == null || !ResourceManager.Instance.TrySpendGold(goldCost))
-            return false;
-        Instantiate(gameObject, position, Quaternion.identity);
-        return true;
+            return null;
+        GameObject instance = Instantiate(gameObject, position, Quaternion.identity);
+        return instance.GetComponent<Turrets>() ;
     }
     private void OnTriggerEnter(Collider other)
     {
