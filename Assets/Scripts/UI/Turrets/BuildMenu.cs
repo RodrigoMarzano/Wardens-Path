@@ -1,48 +1,65 @@
 using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.UI;
 
 public class BuildMenu : MonoBehaviour
 {
-    public static BuildMenu instance;
-    public GameObject menuUI;   
-    public TurretTile selectedTile; 
+    [Header("Menues")]
+    [SerializeField] private GameObject buyMenu;   
+    [SerializeField] private GameObject upgradeMenu;   
+    [SerializeField] private Text upgradeGold;
 
-    [Header("Buildings Prefabs")]
-    public GameObject crossbowPrefab;
-    public GameObject catapultPrefab;
-    public GameObject cannonPrefab;
+    [Header("Building Prefabs")]
+    [SerializeField] private GameObject crossbowPrefab;
+    [SerializeField] private GameObject catapultPrefab;
+    [SerializeField] private GameObject cannonPrefab;
     
+    [HideInInspector] public static BuildMenu instance;
 
-
+    private UnityEvent onUpgradeMenu = new();
+    private TurretTile selectedTile; 
     private void Awake()
     {
         instance = this; 
-        menuUI.SetActive(false); 
+        buyMenu.SetActive(false); 
     }
-
-    public void OpenMenu(TurretTile tile, bool isUp)
+    private void Start()
+    {
+        onUpgradeMenu.AddListener(UpdateUpgradePrice);
+    }
+    private void UpdateUpgradePrice()
+    {
+        float price = selectedTile.ReturnUpgradePrice();
+        upgradeGold.text = $"{price}";
+    }
+    public void OpenMenu(TurretTile tile)
     {
         if (selectedTile != null)
-            selectedTile.isSelected = false; 
-
+            selectedTile.isSelected = false;
         selectedTile = tile;
-        if (!isUp)
+        selectedTile.isSelected = true;
+        if (selectedTile.isOccupied)
         {
-            return;
+            UpdateUpgradePrice();
+            upgradeMenu.SetActive(true);
         }
-        selectedTile.isSelected = true; 
-        menuUI.SetActive(true);
+        else
+            buyMenu.SetActive(true);
     }
-
 
     public void CloseMenu()
     {
         if (selectedTile != null)
             selectedTile.isSelected = false;
-
-        menuUI.SetActive(false);
+        upgradeMenu.SetActive(false);
+        buyMenu.SetActive(false);
     }
 
-
+    public void Upgrade()
+    {
+        selectedTile.Upgrade();
+        UpdateUpgradePrice();
+    }
     public void DestroyBuilding()
     {
         selectedTile.DestroyBuilding();

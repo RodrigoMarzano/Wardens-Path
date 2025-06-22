@@ -7,17 +7,15 @@ public class TurretTile : MonoBehaviour
 {
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;
-    [SerializeField] private Color selectedColor;
 
     [HideInInspector] public bool isOccupied = false; 
     [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
-    [HideInInspector] public bool isForcedHover = false;
-    [HideInInspector] public bool isUp = false;
     private Vector3 buildingOffset = Vector3.up * 0.25f;
-    private GameObject buildingInstance;
     private MeshRenderer meshRenderer;
+    private Turrets turret;
     private Color defaultColor;
+
     private void Start()
     {
         if (meshRenderer == null)
@@ -30,52 +28,38 @@ public class TurretTile : MonoBehaviour
         isHovering = false;
     }
     private void HoverHandler()
+{
+    if (isHovering || isSelected)
     {
-        if (isSelected)
-        {
-            meshRenderer.material.color = selectedColor;
-        }
-        else if (isHovering || isForcedHover)
-        {
-            meshRenderer.material.color = hoverColor;
-        }
-        else
-        {
-            meshRenderer.material.color = defaultColor;
-        }
+        meshRenderer.material.color = hoverColor;
+        return;
     }
+    meshRenderer.material.color = defaultColor;
+}
     public void PlaceBuilding(GameObject turretPrefab)
     {
         if (isOccupied || turretPrefab == null) return;
 
-        Turrets turret = turretPrefab.GetComponent<Turrets>();
-        if (turret == null) return;
+        Turrets t = turretPrefab.GetComponent<Turrets>();
+        if (t == null) return;
 
         Vector3 placementPos = transform.position + buildingOffset;
-        if (turret.TryBuild(placementPos))
-        {
+        turret = t.TryBuild(placementPos);
+        if (turret != null)
             isOccupied = true;
-        }
     }
     public void DestroyBuilding()
     {
-        Destroy(buildingInstance);
+        ResourceManager.Instance.AddGold(turret.GoldSpent * .8f);
+        Destroy(turret.gameObject);
         isOccupied = false;
     }
-    public void LockVisual()
+    public float ReturnUpgradePrice()
     {
-        transform.localScale = new Vector3(0.87f, 0.87f, 0.87f);
-        isOccupied = true;
-        isUp = false;
+        return turret.UpgradePrice;
     }
-
-    public void UnlockVisual()
+    public void Upgrade()
     {
-        transform.localScale = new Vector3(0.87f, 1.6f, 0.87f);
-        isOccupied = false;
-        isHovering = false;
-        isForcedHover = false;
-        isUp = true;
-
+        turret.Upgrade();
     }
 }

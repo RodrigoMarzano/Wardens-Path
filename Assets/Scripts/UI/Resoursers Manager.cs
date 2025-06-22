@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.UI;
 
 public class ResourceManager : MonoBehaviour
@@ -17,7 +18,6 @@ public class ResourceManager : MonoBehaviour
     public int woodDamage = 5;
     public int stoneDamage = 5;
     public Slider staminaSlider;
-
 
     [HideInInspector] public int Stamina
     {
@@ -39,15 +39,32 @@ public class ResourceManager : MonoBehaviour
     }
     [HideInInspector] public bool noStamina = false;
     private int stamina = 100;
-    private int gold = 100;
-    private int wood = 500;
-    private int stone = 500;
+    private float gold = 500;
+    private float wood = 500;
+    private float stone = 500;
+    private float Gold { get => gold; 
+        set 
+        {
+            gold = Mathf.Round(value);
+        } 
+    }
+    private float Wood { get => wood; 
+        set 
+        {
+            wood = Mathf.Round(value);
+        } 
+    }
+    private float Stone { get => stone; 
+        set 
+        {
+            stone = Mathf.Round(value);
+        } 
+    }
 
     void Awake()
     {
         Instance = this;
     }
-
     void Start()
     {
         maxStamina = Stamina;
@@ -58,22 +75,26 @@ public class ResourceManager : MonoBehaviour
         }
         UpdateUI();
     }
-
-
-    public void UpdateUI()
+    private void UpdateUI(Text animation)
     {
-        goldText.text = $"{gold}";
-        woodText.text = $"{wood}";
-        stoneText.text = $"{stone}";
+        goldText.text = $"{Gold}";
+        woodText.text = $"{Wood}";
+        stoneText.text = $"{Stone}";
+        animation.GetComponent<AnimatedText>().Animate();
     }
-    
-    public void AddGold(int amount)
+    private void UpdateUI()
     {
-        gold += amount;
-        UpdateUI();
-        goldText.GetComponent<AnimatedText>().Animate();
+        goldText.text = $"{Gold}";
+        woodText.text = $"{Wood}";
+        stoneText.text = $"{Stone}";
     }
-    public void AddWood(int amount, ResourceTile rt)
+
+    public void AddGold(float amount)
+    {
+        Gold += amount;
+        UpdateUI(goldText);
+    }
+    public void AddWood(float amount, ResourceTile rt)
     {
         int s = Stamina;
         Stamina -= woodStaminaCost;
@@ -82,12 +103,11 @@ public class ResourceManager : MonoBehaviour
             Stamina = s;
             return;
         }
-        wood += amount;
+        Wood += amount;
         rt.currentHealth -= woodDamage;
-        UpdateUI();
-        woodText.GetComponent<AnimatedText>().Animate();
+        UpdateUI(woodText);
     }
-    public void AddStone(int amount, ResourceTile rt)
+    public void AddStone(float amount, ResourceTile rt)
     {
         int s = Stamina;
         Stamina -= stoneStaminaCost;
@@ -96,37 +116,31 @@ public class ResourceManager : MonoBehaviour
             Stamina = s;
             return;
         }
-        stone += amount;
+        Stone += amount;
         rt.currentHealth -= stoneDamage;
-        UpdateUI();
-        stoneText.GetComponent<AnimatedText>().Animate();
+        UpdateUI(stoneText);
     }
-
     public void ResetStamina ()
     {
         Stamina = maxStamina;
-        UpdateUI();
     }
-
-    public bool TrySpendGold(int amount)
+    public bool TrySpendGold(float amount)
     {
-        if (gold < amount)
+        if (amount > Gold)
             return false;
 
-        gold -= amount;
-        UpdateUI();
-        goldText.GetComponent<AnimatedText>().Animate(); // Opcional, pero queda lindis lindis
+        Gold -= amount;
+        UpdateUI(goldText);
         return true;
     }
-    public bool TrySpendWood(int amount)
+    public bool CompareStone(float amount)
     {
-        if (wood < amount)
+        if (Stone > amount)
+        {
+            Stone -= amount;
+            UpdateUI(stoneText);
             return false;
-
-        wood -= amount;
-        UpdateUI();
-        woodText.GetComponent<AnimatedText>().Animate();
-        return true;
+        }
+        else return true;
     }
-
 }

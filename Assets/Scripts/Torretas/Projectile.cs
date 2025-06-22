@@ -8,12 +8,12 @@ using static UnityEngine.GraphicsBuffer;
 
 public abstract class Projectile : MonoBehaviour
 {
-    public int damage;
+    public float damage;
     private void Start()
     {
         Destroy(gameObject,10f);
     }
-    public void Initialize(int dmg)
+    public void Initialize(float dmg)
     {
         damage = dmg;
     }

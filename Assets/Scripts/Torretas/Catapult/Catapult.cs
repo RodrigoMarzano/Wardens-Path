@@ -8,6 +8,21 @@ public class Catapult : Turrets
 {
     [Header("References")]
     [SerializeField] private SphereCollider innerNoFireZone;
+    protected override void Start()
+    {
+        base.Start();
+        levelCap = Blacksmith.instance.CatapultLevel;
+    }
+    public override void Upgrade()
+    {
+        base.Upgrade();
+        if (!canUpgrade)
+            return;
+        damage = Mathf.Round(damage * 1.6f);
+        attackSpeed *= 1.2f;
+        range.radius += 1f;
+        canUpgrade = false;
+    }
     protected override void ShootRoutine()
     {
         isShooting = true;

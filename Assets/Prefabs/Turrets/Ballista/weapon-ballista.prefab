@@ -204,7 +204,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 3.8251717
+  m_Radius: 2
   m_Center: {x: 0.0000000056986846, y: 0.51704603, z: 0.26676577}
 --- !u!54 &638755186801478765
 Rigidbody:
@@ -248,11 +248,13 @@ MonoBehaviour:
   projectilePrefab: {fileID: 178900089049991533, guid: 64bb823a776883b48b4c13c010539a63,
     type: 3}
   shootPoint: {fileID: 2185373528057764498}
-  projectileVelocity: 5
-  timeBetweenShots: 1.5
+  range: {fileID: 7877581484571565760}
+  goldCost: 50
   damage: 2
-  targetEnemies: []
-  target: {fileID: 0}
+  projectileVelocity: 5
+  attackSpeed: 1
+  nonShootableTargets: []
+  levelCap: 0
 --- !u!1 &5095595629780659305
 GameObject:
   m_ObjectHideFlags: 0

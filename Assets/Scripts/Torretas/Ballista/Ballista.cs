@@ -4,6 +4,21 @@ using UnityEngine;
 
 public class Ballista : Turrets
 {
+    protected override void Start()
+    {
+        base.Start();
+        levelCap = Blacksmith.instance.BallistaLevel;
+    }
+    public override void Upgrade()
+    {
+        base.Upgrade();
+        if (!canUpgrade)
+            return;
+        damage = Mathf.Round(damage * 1.8f);
+        attackSpeed *= 1.5f;
+        range.radius += .3f;
+        canUpgrade = false;
+    }
     protected override void ShootRoutine()
     {
         isShooting = true;
@@ -15,7 +30,6 @@ public class Ballista : Turrets
             Vector3 shootDir = (target.position - shootPoint.position).normalized;
             rb.velocity = shootDir * projectileVelocity;
         }
-
         lastShotTime = Time.time;
         isShooting = false;
     }
