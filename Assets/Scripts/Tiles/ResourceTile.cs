@@ -12,7 +12,6 @@ public class ResourceTile : MonoBehaviour
     {
         public string name;
         public Mesh mesh;
-        public MeshCollider meshCollider;
     }
     public class IsInRange : UnityEvent<bool> { }
 
@@ -28,7 +27,6 @@ public class ResourceTile : MonoBehaviour
     [HideInInspector] public IsInRange isInRange = new();
 
     private MeshFilter meshFilter;
-    private MeshCollider meshCollider;
     private ResourceManager rm;
     private int currentState = 0;
     private bool inRange = false;
@@ -36,9 +34,8 @@ public class ResourceTile : MonoBehaviour
     void Awake()
     {
         isInRange.AddListener(InRange);
-        rm = GameObject.Find("GameManager").GetComponent<ResourceManager>();
+        rm = GameObject.Find("UIGeneral").GetComponent<ResourceManager>();
         meshFilter = GetComponent<MeshFilter>();
-        meshCollider = GetComponent<MeshCollider>();
     }
 
     void Start()
@@ -52,7 +49,6 @@ public class ResourceTile : MonoBehaviour
         if (index < 0 || index >= tileStates.Count) return;
         currentState = index;
         meshFilter.mesh = tileStates[index].mesh;
-        meshCollider.sharedMesh = tileStates[index].mesh;
     }
 
     public void TakeDamage()

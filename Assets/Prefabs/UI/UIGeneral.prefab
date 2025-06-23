@@ -124,6 +124,7 @@ GameObject:
   - component: {fileID: 6786430207737480292}
   - component: {fileID: 7839859431916855280}
   - component: {fileID: 2275763788204039145}
+  - component: {fileID: 5159001589124207678}
   m_Layer: 5
   m_Name: UIGeneral
   m_TagString: Untagged
@@ -217,6 +218,28 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &5159001589124207678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2094659411339947196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c81d188b50cb2b4a8d1aadf7bf8e392, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  goldText: {fileID: 574889289325419170}
+  woodText: {fileID: 1004230754067294249}
+  stoneText: {fileID: 399843907086486678}
+  maxStamina: 100
+  woodStaminaCost: 10
+  stoneStaminaCost: 10
+  woodDamage: 5
+  stoneDamage: 5
+  staminaSlider: {fileID: 2810884573029070250}
+  noStamina: 0
 --- !u!1 &2843653037085015780
 GameObject:
   m_ObjectHideFlags: 0

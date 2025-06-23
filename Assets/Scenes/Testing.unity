@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028378, g: 0.22571412, b: 0.30692285, a: 1}
+  m_IndirectSpecularColor: {r: 0.18028352, g: 0.22571376, b: 0.30692244, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -69675,7 +69675,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -98057,7 +98056,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -494895,7 +494893,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d33ac8c064efdf54a8f325edd097eb87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vida: 20
+  health: 0
   defeatMenu: {fileID: 888086634}
 --- !u!114 &446620701
 MonoBehaviour:
@@ -680066,7 +680064,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -734641,7 +734638,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -752607,7 +752603,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -855923,7 +855918,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -889010,7 +889004,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1151967,7 +1151960,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -1973549,7 +1973541,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0.078704715, g: 1, b: 0, a: 0}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -2019128,7 +2019119,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1791631434
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2408015,9 +2408006,6 @@ MonoBehaviour:
   resources:
     serializedVersion: 2
     m_Bits: 32768
-  UILayer:
-    serializedVersion: 2
-    m_Bits: 0
   canvas: {fileID: 1184198916}
 --- !u!114 &2137185291
 MonoBehaviour:
@@ -2408031,14 +2408019,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20eb66f7a53657246a8ab6846fc564e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  menuUI: {fileID: 1940259233}
-  selectedTile: {fileID: 0}
-  crossbowPrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
-    type: 3}
+  buyMenu: {fileID: 0}
+  upgradeMenu: {fileID: 0}
+  upgradeGold: {fileID: 0}
+  ballistaPrefab: {fileID: 0}
   catapultPrefab: {fileID: 2015784997304888229, guid: 091cbd2d54eebea4781b5cb4149b7a7e,
     type: 3}
   cannonPrefab: {fileID: 1516355265668435590, guid: 076f184a38f05ef4391c504e8a38bd36,
     type: 3}
+  selectedTile: {fileID: 0}
 --- !u!114 &2137185292
 MonoBehaviour:
   m_ObjectHideFlags: 0

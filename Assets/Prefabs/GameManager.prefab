@@ -9,13 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4523036798050361013}
-  - component: {fileID: 6521644003645374774}
-  - component: {fileID: 1906565955421746223}
-  - component: {fileID: 5176380265403225297}
-  - component: {fileID: 5524307809321052248}
   - component: {fileID: 778103391279147133}
-  - component: {fileID: 8451482560742238661}
-  - component: {fileID: 2004599134274895053}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -31,84 +25,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5020767626538328862}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &6521644003645374774
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5020767626538328862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4c069ef230f200546910e564ac35764b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &1906565955421746223
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5020767626538328862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0f3e9b42523c04948a103fb5eecccc35, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pausePanel: {fileID: 0}
-  optionsPanel: {fileID: 0}
-  savePanel: {fileID: 0}
-  btnAtras: {fileID: 0}
---- !u!114 &5176380265403225297
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5020767626538328862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 95feb43bca689504fa47e2831bff6e90, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  highGround:
-    serializedVersion: 2
-    m_Bits: 8192
-  buildings:
-    serializedVersion: 2
-    m_Bits: 16384
-  resources:
-    serializedVersion: 2
-    m_Bits: 32768
-  canvas: {fileID: 0}
---- !u!114 &5524307809321052248
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5020767626538328862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 20eb66f7a53657246a8ab6846fc564e2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  buyMenu: {fileID: 0}
-  upgradeMenu: {fileID: 0}
-  upgradeGold: {fileID: 0}
-  crossbowPrefab: {fileID: 965664747620790780, guid: 3f9b7b95304d1dd4db438010684deb8c,
-    type: 3}
-  catapultPrefab: {fileID: 2015784997304888229, guid: 091cbd2d54eebea4781b5cb4149b7a7e,
-    type: 3}
-  cannonPrefab: {fileID: 1516355265668435590, guid: 076f184a38f05ef4391c504e8a38bd36,
-    type: 3}
 --- !u!114 &778103391279147133
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -134,44 +57,3 @@ MonoBehaviour:
   startWave:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &8451482560742238661
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5020767626538328862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4c81d188b50cb2b4a8d1aadf7bf8e392, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  goldText: {fileID: 0}
-  woodText: {fileID: 0}
-  stoneText: {fileID: 0}
-  maxStamina: 100
-  woodStaminaCost: 10
-  stoneStaminaCost: 10
-  woodDamage: 5
-  stoneDamage: 5
-  staminaSlider: {fileID: 0}
-  noStamina: 0
---- !u!114 &2004599134274895053
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5020767626538328862}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 97be23bedc0ce214391c5842a81f68b7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ballistaText: {fileID: 0}
-  catapultText: {fileID: 0}
-  cannonText: {fileID: 0}
-  ballistaUpgradeCost: 100
-  catapultUpgradeCost: 100
-  cannonUpgradeCost: 100
-  turrets: []

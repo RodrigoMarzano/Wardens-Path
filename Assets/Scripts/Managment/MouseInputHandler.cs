@@ -17,10 +17,14 @@ public class MouseInputHandler : MonoBehaviour
     [SerializeField] private GameObject canvas;
     
     private Camera cam;
+    private Carpenter carpenter;
+    private DayNight dayNight;
     private GameObject clickedObject;
     private List<GameObject> menus = new();
     private void Start()
     {
+        carpenter = GetComponent<Carpenter>();
+        dayNight = GetComponent<DayNight>();
         cam = GameObject.Find("Camera").GetComponent<Camera>();
         foreach (Transform t in canvas.transform)
             menus.Add(t.gameObject);
@@ -41,15 +45,15 @@ public class MouseInputHandler : MonoBehaviour
             {
                 clickedObject = hit.collider.gameObject;
                 if (clickedObject.TryGetComponent<TurretTile>(out TurretTile cell))
-                {
-                        BuildMenu.instance.OpenMenu(cell,cell.isUp);
-                }
+                    BuildMenu.instance.OpenMenu(cell,cell.isUp);
             }
             else if (Physics.Raycast(ray, out RaycastHit hit2, Mathf.Infinity, buildings))
             {
                 clickedObject = hit2.collider.gameObject;
-                if (clickedObject.TryGetComponent<DayNight>(out DayNight dn))
-                    dn.slected = true;
+                if (clickedObject.CompareTag("Save Point"))
+                    dayNight.slected = true;
+                if (clickedObject.CompareTag("Carpenter"))
+                    carpenter.OpenMenu();
                 if (clickedObject.CompareTag("Blacksmith"))
                     menus.FirstOrDefault(m => m.name == "Blacksmith").SetActive(true);
             }

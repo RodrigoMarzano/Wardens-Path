@@ -47,12 +47,8 @@ public class Carpenter : MonoBehaviour
             return;
         if (ResourceManager.Instance.TrySpendWood(40))
         {
-                selectedTile.UnlockVisual(); 
-           CloseMenu();
-        }
-        else
-        {
-            Debug.Log("No tenés suficiente madera.");
+            selectedTile.UnlockVisual(); 
+            CloseMenu();
         }
     }
 }

@@ -128,19 +128,24 @@ public class ResourceManager : MonoBehaviour
     {
         if (amount > Gold)
             return false;
-
         Gold -= amount;
         UpdateUI(goldText);
         return true;
     }
+    public bool TrySpendWood(int amount)
+    {
+        if (amount > Wood)
+            return false;
+        Wood -= amount;
+        UpdateUI(woodText);
+        return true;
+    }
     public bool CompareStone(float amount)
     {
-        if (Stone > amount)
-        {
-            Stone -= amount;
-            UpdateUI(stoneText);
+        if (amount > Stone)
             return false;
-        }
-        else return true;
+        Stone -= amount;
+        UpdateUI(stoneText);
+        return true;
     }
 }

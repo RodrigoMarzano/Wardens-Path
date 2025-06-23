@@ -10,14 +10,14 @@ public class BuildMenu : MonoBehaviour
     [SerializeField] private Text upgradeGold;
 
     [Header("Building Prefabs")]
-    [SerializeField] private GameObject crossbowPrefab;
+    [SerializeField] private GameObject ballistaPrefab;
     [SerializeField] private GameObject catapultPrefab;
     [SerializeField] private GameObject cannonPrefab;
     
     [HideInInspector] public static BuildMenu instance;
+    [HideInInspector] public TurretTile selectedTile; 
 
     private UnityEvent onUpgradeMenu = new();
-    private TurretTile selectedTile; 
     private void Awake()
     {
         instance = this; 
@@ -32,11 +32,13 @@ public class BuildMenu : MonoBehaviour
         float price = selectedTile.ReturnUpgradePrice();
         upgradeGold.text = $"{price}";
     }
-    public void OpenMenu(TurretTile tile)
+    public void OpenMenu(TurretTile tile, bool isUp)
     {
         if (selectedTile != null)
             selectedTile.isSelected = false;
         selectedTile = tile;
+        if (!isUp)
+            return;
         selectedTile.isSelected = true;
         if (selectedTile.isOccupied)
         {
@@ -65,9 +67,9 @@ public class BuildMenu : MonoBehaviour
         selectedTile.DestroyBuilding();
         CloseMenu();
     }
-    public void BuildCrossbow()
+    public void BuildBallista()
     {
-        selectedTile.PlaceBuilding(crossbowPrefab);
+        selectedTile.PlaceBuilding(ballistaPrefab);
         CloseMenu();
     } 
 
