@@ -42,7 +42,7 @@ public class Blacksmith : MonoBehaviour
     }
     public void UpgradeBallista()
     {
-        if (ResourceManager.Instance.CompareStone(ballistaUpgradeCost))
+        if (!ResourceManager.Instance.TrySpendStone(ballistaUpgradeCost))
             return;
         BallistaLevel++;
         turrets.Where(t => t is Ballista).ToList().ForEach(t => t.levelCap = BallistaLevel);
@@ -51,7 +51,7 @@ public class Blacksmith : MonoBehaviour
     }
     public void UpgradeCatapult()
     {
-        if (ResourceManager.Instance.CompareStone(catapultUpgradeCost))
+        if (!ResourceManager.Instance.TrySpendStone(catapultUpgradeCost))
             return;
         CatapultLevel++;
         turrets.Where(t => t is Catapult).ToList().ForEach(t => t.levelCap = CatapultLevel);
@@ -60,7 +60,7 @@ public class Blacksmith : MonoBehaviour
     }
     public void UpgradeCannon()
     {
-        if (ResourceManager.Instance.CompareStone(cannonUpgradeCost))
+        if (!ResourceManager.Instance.TrySpendStone(cannonUpgradeCost))
             return;
         CannonLevel++;
         turrets.Where(t => t is Cannon).ToList().ForEach(t => t.levelCap = CannonLevel);

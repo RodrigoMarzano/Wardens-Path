@@ -7,8 +7,6 @@ public class Carpenter : MonoBehaviour
 {
     [SerializeField] private GameObject carpenterUI;
     private List<TurretTile> lockedParcels;
-    private TurretTile selectedLockedTile = null;
-
     private void Start()
     {
         GameObject scafolding = GameObject.Find("TurretTiles");

@@ -132,7 +132,7 @@ public class ResourceManager : MonoBehaviour
         UpdateUI(goldText);
         return true;
     }
-    public bool TrySpendWood(int amount)
+    public bool TrySpendWood(float amount)
     {
         if (amount > Wood)
             return false;
@@ -140,7 +140,7 @@ public class ResourceManager : MonoBehaviour
         UpdateUI(woodText);
         return true;
     }
-    public bool CompareStone(float amount)
+    public bool TrySpendStone(float amount)
     {
         if (amount > Stone)
             return false;
