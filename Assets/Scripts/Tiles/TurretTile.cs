@@ -9,7 +9,7 @@ public class TurretTile : MonoBehaviour
     [SerializeField] private Color hoverColor;
     [SerializeField] private Color selectedColor;
 
-    [HideInInspector] public bool isOccupied = false; 
+    [HideInInspector] public bool isOccupied = false;
     [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
     [HideInInspector] public bool isForcedHover = false;
@@ -80,4 +80,5 @@ public class TurretTile : MonoBehaviour
         isForcedHover = false;
         isUp = true;
     }
+
 }
