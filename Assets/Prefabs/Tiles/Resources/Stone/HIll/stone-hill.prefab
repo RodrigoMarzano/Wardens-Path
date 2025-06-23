@@ -158,6 +158,7 @@ GameObject:
   - component: {fileID: 2061632141111958758}
   - component: {fileID: 4285338647434192940}
   - component: {fileID: 347452485137081369}
+  - component: {fileID: 5155785779223756121}
   m_Layer: 15
   m_Name: stone-hill
   m_TagString: Stone
@@ -173,9 +174,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2339735161878268409}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -106.01184, y: 0, z: -27.754421}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.87, y: 0.87, z: 0.87}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5759107427390264618}
@@ -250,6 +251,28 @@ MonoBehaviour:
   healthBar: {fileID: 3669768263360470063}
   tileStates: []
   currentHealth: 0
+--- !u!64 &5155785779223756121
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2339735161878268409}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -192002169342853591, guid: e886babbfbb248c43bf4c42256d33923, type: 3}
 --- !u!1 &3719414808848794295
 GameObject:
   m_ObjectHideFlags: 0

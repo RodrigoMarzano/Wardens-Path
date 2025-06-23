@@ -587,6 +587,7 @@ GameObject:
   - component: {fileID: 3892900550753218557}
   - component: {fileID: 119776371565027416}
   - component: {fileID: 2759986049031509138}
+  - component: {fileID: 7503613743224403041}
   - component: {fileID: 504736256786389113}
   m_Layer: 15
   m_Name: stone-mountain
@@ -663,6 +664,28 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &7503613743224403041
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4417341567713490247}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -2834531536156421332, guid: c4ac6ac2da057e84aa8d382455814a93, type: 3}
 --- !u!114 &504736256786389113
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -680,15 +703,15 @@ MonoBehaviour:
   healthBar: {fileID: 7971554727721788971}
   tileStates:
   - name: Full
-    mesh: {fileID: 0}
+    mesh: {fileID: 7105120208351015822, guid: 0cc719e41e9bc0847b4d7d58cd04d3a3, type: 3}
   - name: 1/4
-    mesh: {fileID: 0}
+    mesh: {fileID: -5971858994487058071, guid: fc4d3fa607365f24b8d0e5cd42b1ec3b, type: 3}
   - name: 1/2
-    mesh: {fileID: 0}
+    mesh: {fileID: 8234177802663574961, guid: e70a71f19bf5a6043bce3f4825f03911, type: 3}
   - name: 3/4
-    mesh: {fileID: 0}
+    mesh: {fileID: 5690975394302024261, guid: 50b93d82b001ca643a45cc12f72cea17, type: 3}
   - name: Empty
-    mesh: {fileID: 0}
+    mesh: {fileID: 988656143610355917, guid: aaa0963173110b842a31e69db6c1f2a7, type: 3}
   currentHealth: 0
 --- !u!1 &4482826972878819211
 GameObject:
