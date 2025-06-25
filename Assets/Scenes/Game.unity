@@ -1065412,6 +1065412,11 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: Blacksmith, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 6979055983266503671, guid: c53cb3c864be569469e160ce97676b9d,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7055792735259987242, guid: c53cb3c864be569469e160ce97676b9d,
         type: 3}
       propertyPath: m_Pivot.x

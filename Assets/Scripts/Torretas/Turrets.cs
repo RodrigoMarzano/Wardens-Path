@@ -55,6 +55,7 @@ public abstract class Turrets : MonoBehaviour
     }
     private void ShootTarget()
     {
+        if (target == null) return;
         Vector3 directionToTarget = (target.position - transform.position).normalized;
         directionToTarget.y = 0f;
         Quaternion targetRotation = Quaternion.LookRotation(directionToTarget);

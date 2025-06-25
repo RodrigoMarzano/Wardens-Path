@@ -21,6 +21,8 @@ public class Ballista : Turrets
     }
     protected override void ShootRoutine()
     {
+        if (target == null)
+            return;
         isShooting = true;
         GameObject proj = Instantiate(projectilePrefab, shootPoint.position, shootPoint.rotation);
         proj.GetComponent<Bolt>().InitializeBolt(damage, target, projectileVelocity);

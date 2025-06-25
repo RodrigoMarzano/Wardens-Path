@@ -20,6 +20,8 @@ public class Cannon : Turrets
     }
     protected override void ShootRoutine()
     {
+        if (target == null) 
+            return;
         isShooting = true;
         GameObject proj = Instantiate(projectilePrefab, shootPoint.position, shootPoint.rotation);
         proj.GetComponent<Projectile>().Initialize(damage);

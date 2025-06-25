@@ -14,7 +14,10 @@ public class Bolt : Projectile
     private void FixedUpdate()
     {
         if (target == null)
+        {
             Destroy(gameObject);
+            return;
+        }
 
         Vector3 aimPoint = target.position + Vector3.up * (target.lossyScale.y / 2);
         Vector3 direction = (aimPoint - transform.position).normalized;
