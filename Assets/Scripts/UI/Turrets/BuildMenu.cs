@@ -13,7 +13,7 @@ public class BuildMenu : MonoBehaviour
     [SerializeField] private GameObject ballistaPrefab;
     [SerializeField] private GameObject catapultPrefab;
     [SerializeField] private GameObject cannonPrefab;
-    
+
     [HideInInspector] public static BuildMenu instance;
     [HideInInspector] public TurretTile selectedTile; 
 
@@ -32,14 +32,15 @@ public class BuildMenu : MonoBehaviour
         float price = selectedTile.ReturnUpgradePrice();
         upgradeGold.text = $"{price}";
     }
-    public void OpenMenu(TurretTile tile, bool isUp)
+    public void OpenMenu(TurretTile tile)
     {
         if (selectedTile != null)
-            selectedTile.isSelected = false;
+            selectedTile.onColorChange.Invoke(ColorState.Default);
         selectedTile = tile;
-        if (!isUp)
-            return;
         selectedTile.isSelected = true;
+        selectedTile.onColorChange.Invoke(ColorState.Selected);
+        if (!tile.isUp)
+            return;
         if (selectedTile.isOccupied)
         {
             UpdateUpgradePrice();
@@ -52,7 +53,10 @@ public class BuildMenu : MonoBehaviour
     public void CloseMenu()
     {
         if (selectedTile != null)
+        {
+            selectedTile.onColorChange.Invoke(ColorState.Default);
             selectedTile.isSelected = false;
+        }
         upgradeMenu.SetActive(false);
         buyMenu.SetActive(false);
     }

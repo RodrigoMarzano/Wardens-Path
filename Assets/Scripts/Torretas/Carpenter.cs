@@ -11,16 +11,6 @@ public class Carpenter : MonoBehaviour
     {
         GameObject scafolding = GameObject.Find("TurretTiles");
         lockedParcels = new List<TurretTile>(scafolding.GetComponentsInChildren<TurretTile>());
-
-        foreach (var parcel in lockedParcels)
-        {
-            if (parcel != null)
-                parcel.LockVisual();
-        }
-    }
-    private void Update()
-    {
-        lockedParcels.Where(lp => lp.isSelected && lp.isUp).ToList().ForEach(lp => CloseMenu());
     }
 
     public void OpenMenu()
@@ -29,8 +19,11 @@ public class Carpenter : MonoBehaviour
 
         foreach (var parcel in lockedParcels)
         {
-            if (parcel != null && !parcel.isUp)  
+            if (parcel != null && !parcel.isUp)
+            {
+                parcel.onColorChange.Invoke(ColorState.Hovering);
                 parcel.isForcedHover = true;
+            }
         }
     }
 
@@ -41,7 +34,10 @@ public class Carpenter : MonoBehaviour
         foreach (var parcel in lockedParcels)
         {
             if (parcel != null)
-                parcel.isForcedHover = false;
+            {
+                parcel.onColorChange.Invoke(ColorState.Default);
+                parcel.isSelected = true;
+            }
         }
     }
     public void UnlockParcels()
@@ -52,6 +48,7 @@ public class Carpenter : MonoBehaviour
         if (ResourceManager.Instance.TrySpendWood(40))
         {
             selectedTile.UnlockVisual(); 
+            selectedTile.isSelected = true;
             CloseMenu();
         }
     }

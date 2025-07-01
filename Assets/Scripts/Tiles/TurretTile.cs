@@ -9,8 +9,8 @@ public class TurretTile : MonoBehaviour
     [SerializeField] private Color hoverColor;
     [SerializeField] private Color selectedColor;
 
+    [HideInInspector] public Action<ColorState> onColorChange;   
     [HideInInspector] public bool isOccupied = false;
-    [HideInInspector] public bool isHovering = false;
     [HideInInspector] public bool isSelected = false;
     [HideInInspector] public bool isForcedHover = false;
     [HideInInspector] public bool isUp = false;
@@ -24,20 +24,25 @@ public class TurretTile : MonoBehaviour
         if (meshRenderer == null)
             meshRenderer = GetComponent<MeshRenderer>();
         defaultColor = meshRenderer.material.color;
+        onColorChange += HoverHandler;
     }
-    private void Update()
+    private void HoverHandler(ColorState state)
     {
-        HoverHandler();
-        isHovering = false;
-    }
-    private void HoverHandler()
-    {
-        if (isSelected)
-            meshRenderer.material.color = selectedColor;
-        else if (isHovering || isForcedHover)
-            meshRenderer.material.color = hoverColor;
-        else
-            meshRenderer.material.color = defaultColor;
+        switch (state)
+        {
+            case ColorState.Selected:
+                meshRenderer.material.color = selectedColor;
+                break;
+            case ColorState.Hovering:
+                meshRenderer.material.color = hoverColor;
+                break;
+            case ColorState.Default:
+                meshRenderer.material.color = defaultColor;
+                break;
+            default:
+                meshRenderer.material.color = defaultColor;
+                break;
+        }
     }
     public void PlaceBuilding(GameObject turretPrefab)
     {
@@ -65,20 +70,18 @@ public class TurretTile : MonoBehaviour
     {
         turret.Upgrade();
     }
-    public void LockVisual()
-    {
-        transform.localScale = new Vector3(0.87f, 0.87f, 0.87f);
-        isOccupied = true;
-        isUp = false;
-    }
-
     public void UnlockVisual()
     {
         transform.localScale = new Vector3(0.87f, 1.6f, 0.87f);
-        isOccupied = false;
-        isHovering = false;
+        onColorChange?.Invoke(ColorState.Default);
         isForcedHover = false;
+        isOccupied = false;
         isUp = true;
     }
-
+}
+public enum ColorState
+{
+    Selected,
+    Hovering,
+    Default
 }

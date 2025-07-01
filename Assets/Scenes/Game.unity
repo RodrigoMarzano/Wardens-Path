@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.18028352, g: 0.22571376, b: 0.30692244, a: 1}
+  m_IndirectSpecularColor: {r: 0.18028378, g: 0.22571412, b: 0.30692285, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -125919,6 +125919,23 @@ PrefabInstance:
       propertyPath: baseEnemies
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 778103391279147133, guid: f1901f56765b1f24a97e6a76cd257014,
+        type: 3}
+      propertyPath: enemyPrefabs.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 778103391279147133, guid: f1901f56765b1f24a97e6a76cd257014,
+        type: 3}
+      propertyPath: enemyPrefabs.Array.data[0]
+      value: 
+      objectReference: {fileID: 6004507890839314849, guid: ef23fc3734b80cc46a211ea4d594b5f2,
+        type: 3}
+    - target: {fileID: 778103391279147133, guid: f1901f56765b1f24a97e6a76cd257014,
+        type: 3}
+      propertyPath: enemyPrefabs.Array.data[1]
+      value: 
+      objectReference: {fileID: 5186110810307348754, guid: 9846ee214b213234cbf0266571c2421d,
+        type: 3}
     - target: {fileID: 4523036798050361013, guid: f1901f56765b1f24a97e6a76cd257014,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -526094,7 +526111,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hoverColor: {r: 1, g: 0, b: 0, a: 1}
-  selectedColor: {r: 0, g: 1, b: 0, a: 1}
+  selectedColor: {r: 0.37492108, g: 1, b: 0, a: 1}
   isOccupied: 0
   isHovering: 0
   isSelected: 0
@@ -583447,6 +583464,12 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 299008368832691853, guid: 5d01b9100c3039648ba1646a556982c4,
     type: 3}
   m_PrefabInstance: {fileID: 786012317}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &786105944 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7925309194582583056, guid: c53cb3c864be569469e160ce97676b9d,
+    type: 3}
+  m_PrefabInstance: {fileID: 1422870442}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &786106113
 PrefabInstance:
@@ -1065397,6 +1065420,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4025160527824696033, guid: c53cb3c864be569469e160ce97676b9d,
+        type: 3}
+      propertyPath: blacksmithMenu
+      value: 
+      objectReference: {fileID: 786105944}
     - target: {fileID: 4914490507603448344, guid: c53cb3c864be569469e160ce97676b9d,
         type: 3}
       propertyPath: directionalLight

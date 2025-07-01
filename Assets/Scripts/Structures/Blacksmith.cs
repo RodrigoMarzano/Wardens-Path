@@ -12,6 +12,7 @@ public class Blacksmith : MonoBehaviour
     [SerializeField] private Text ballistaText;
     [SerializeField] private Text catapultText;
     [SerializeField] private Text cannonText;
+    [SerializeField] private GameObject blacksmithMenu;
 
     [Header("Attributes")]
     [SerializeField] private float ballistaUpgradeCost;
@@ -38,7 +39,7 @@ public class Blacksmith : MonoBehaviour
     }
     public void CloseMenu()
     {
-        gameObject.SetActive(false);
+        blacksmithMenu.SetActive(false);
     }
     public void UpgradeBallista()
     {

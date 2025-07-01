@@ -15,7 +15,8 @@ public class MouseInputHandler : MonoBehaviour
     [SerializeField] private LayerMask buildings;
     [SerializeField] private LayerMask resources;
     [SerializeField] private GameObject canvas;
-    
+
+    private TurretTile tile = null;
     private Camera cam;
     private Carpenter carpenter;
     private DayNight dayNight;
@@ -45,7 +46,7 @@ public class MouseInputHandler : MonoBehaviour
             {
                 clickedObject = hit.collider.gameObject;
                 if (clickedObject.TryGetComponent<TurretTile>(out TurretTile cell))
-                    BuildMenu.instance.OpenMenu(cell,cell.isUp);
+                    BuildMenu.instance.OpenMenu(cell);
             }
             else if (Physics.Raycast(ray, out RaycastHit hit2, Mathf.Infinity, buildings))
             {
@@ -61,23 +62,16 @@ public class MouseInputHandler : MonoBehaviour
             {
                 clickedObject = hit3.collider.gameObject;
                 if (clickedObject.TryGetComponent<ResourceTile>(out ResourceTile rt))
-                {
                     rt.TakeDamage();
-                }
             }
             else if (Physics.Raycast(ray, out RaycastHit hit4, Mathf.Infinity))
             {
                 clickedObject = hit4.collider.gameObject;
                 if (clickedObject.TryGetComponent<Carpenter>(out Carpenter carpenter))
-                {
                     carpenter.OpenMenu();
-                }
             }
             else if (clickedObject != null)
-            {
                 menus.Where(m => m.activeSelf).ToList().ForEach(m => m.SetActive(false));
-               // BuildMenu.instance.CloseMenu();
-            }
         }
     }
     private void MouseHover()
@@ -87,8 +81,14 @@ public class MouseInputHandler : MonoBehaviour
         {
             GameObject hovered = hit.collider.gameObject;
             if (hovered.TryGetComponent<TurretTile>(out TurretTile tile))
-                if (tile.isUp)
-                    tile.isHovering = true;
+            {
+                this.tile = tile;
+                if (tile.isUp && !tile.isSelected)
+                    tile.onColorChange.Invoke(ColorState.Hovering);
+            }
         }
+        else if (tile != null)
+            if (!tile.isForcedHover && !tile.isSelected)
+                tile.onColorChange?.Invoke(ColorState.Default);
     }
 }
