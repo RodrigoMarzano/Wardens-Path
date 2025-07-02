@@ -8,8 +8,9 @@ public class TurretTile : MonoBehaviour
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;
     [SerializeField] private Color selectedColor;
+    [SerializeField] private bool startUnlocked = false;
 
-    [HideInInspector] public Action<ColorState> onColorChange;   
+    [HideInInspector] public Action<ColorState> onColorChange;
     [HideInInspector] public bool isOccupied = false;
     [HideInInspector] public bool isSelected = false;
     [HideInInspector] public bool isForcedHover = false;
@@ -25,6 +26,8 @@ public class TurretTile : MonoBehaviour
             meshRenderer = GetComponent<MeshRenderer>();
         defaultColor = meshRenderer.material.color;
         onColorChange += HoverHandler;
+        if (startUnlocked)
+            UnlockVisual();
     }
     private void HoverHandler(ColorState state)
     {
