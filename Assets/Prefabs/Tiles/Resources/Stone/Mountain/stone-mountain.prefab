@@ -703,15 +703,15 @@ MonoBehaviour:
   healthBar: {fileID: 7971554727721788971}
   tileStates:
   - name: Full
-    mesh: {fileID: 7105120208351015822, guid: 0cc719e41e9bc0847b4d7d58cd04d3a3, type: 3}
+    mesh: {fileID: -2834531536156421332, guid: c4ac6ac2da057e84aa8d382455814a93, type: 3}
   - name: 1/4
-    mesh: {fileID: -5971858994487058071, guid: fc4d3fa607365f24b8d0e5cd42b1ec3b, type: 3}
+    mesh: {fileID: 4300000, guid: 8c78ce897e0386147838c87ddcbd6251, type: 2}
   - name: 1/2
-    mesh: {fileID: 8234177802663574961, guid: e70a71f19bf5a6043bce3f4825f03911, type: 3}
+    mesh: {fileID: 4300000, guid: 720a6696b9f0fe045972d769f39d5364, type: 2}
   - name: 3/4
-    mesh: {fileID: 5690975394302024261, guid: 50b93d82b001ca643a45cc12f72cea17, type: 3}
+    mesh: {fileID: 4300000, guid: c8106be9bcf5f764a84a71acd5b29a77, type: 2}
   - name: Empty
-    mesh: {fileID: 988656143610355917, guid: aaa0963173110b842a31e69db6c1f2a7, type: 3}
+    mesh: {fileID: -8134003407345992923, guid: 6bbf53aed6caa9c48b414d6d1608e1f2, type: 3}
   currentHealth: 0
 --- !u!1 &4482826972878819211
 GameObject:
