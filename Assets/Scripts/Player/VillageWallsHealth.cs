@@ -12,6 +12,10 @@ public class VillageWallsHealth : MonoBehaviour
     [Header("UI")]
     [SerializeField] private Slider healthSlider;
 
+    [Header("Visual del Corazón")]
+    [SerializeField] private Image heartUI;
+    [SerializeField] private Sprite[] heartStages;
+
     private void Awake()
     {
         defeatMenu.SetActive(false);
@@ -22,6 +26,8 @@ public class VillageWallsHealth : MonoBehaviour
             healthSlider.maxValue = maxHealth;
             healthSlider.value = health;
         }
+
+        UpdateHeartVisual();
     }
 
     private void LoseHealth(float dmg)
@@ -32,12 +38,28 @@ public class VillageWallsHealth : MonoBehaviour
         if (healthSlider != null)
             healthSlider.value = health;
 
+        UpdateHeartVisual();
+
         EnemySpawner.instance.onEnemyDestroy?.Invoke();
 
         if (health <= 0)
         {
             defeatMenu.SetActive(true);
         }
+    }
+
+    private void UpdateHeartVisual()
+    {
+        if (heartUI == null || heartStages == null || heartStages.Length == 0)
+            return;
+
+        float healthPercent = health / maxHealth;
+        int index = Mathf.Clamp(
+            Mathf.FloorToInt(healthPercent * heartStages.Length),
+            0,
+            heartStages.Length - 1
+        );
+        heartUI.sprite = heartStages[index];
     }
 
     private void OnTriggerEnter(Collider other)
@@ -48,4 +70,4 @@ public class VillageWallsHealth : MonoBehaviour
             Destroy(eh.gameObject);
         }
     }
-} 
+}

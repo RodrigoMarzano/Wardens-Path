@@ -138254,20 +138254,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1105495235486927886, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
-        type: 3}
-      propertyPath: m_MaxValue
-      value: 100
-      objectReference: {fileID: 0}
     - target: {fileID: 2094659411339947196, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
         type: 3}
       propertyPath: m_Name
       value: UIGeneral
-      objectReference: {fileID: 0}
-    - target: {fileID: 2810884573029070250, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
-        type: 3}
-      propertyPath: m_MaxValue
-      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 3293287186235015814, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
         type: 3}
@@ -138398,11 +138388,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchorMin.x
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8103356434595465253, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
-        type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -365
       objectReference: {fileID: 0}
     - target: {fileID: 8261772004597493235, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
         type: 3}
@@ -417372,6 +417357,18 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 1608677660}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &573891523 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4376967958057787599, guid: 2e39c7c4b1f0f6b4e87e3d66df1e416f,
+    type: 3}
+  m_PrefabInstance: {fileID: 189288972}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &573901128
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1339611,6 +1339608,13 @@ MonoBehaviour:
   maxHealth: 100
   defeatMenu: {fileID: 1288898749}
   healthSlider: {fileID: 99082244}
+  heartUI: {fileID: 573891523}
+  heartStages:
+  - {fileID: 161894506, guid: 13ac550fbf95a424d813b88a37d49aa8, type: 3}
+  - {fileID: 536499116, guid: 13ac550fbf95a424d813b88a37d49aa8, type: 3}
+  - {fileID: 1710850558, guid: 13ac550fbf95a424d813b88a37d49aa8, type: 3}
+  - {fileID: -286998689, guid: 13ac550fbf95a424d813b88a37d49aa8, type: 3}
+  - {fileID: 1099230421, guid: 13ac550fbf95a424d813b88a37d49aa8, type: 3}
 --- !u!1001 &1797342439
 PrefabInstance:
   m_ObjectHideFlags: 0
