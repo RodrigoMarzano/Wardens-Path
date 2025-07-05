@@ -19,6 +19,8 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (!GameState.canPlayerMove) return;
+
         MovementInputs();
         MovePlayer();
     }

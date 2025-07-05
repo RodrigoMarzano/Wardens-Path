@@ -1,25 +1,28 @@
-using System.Collections;
-using System.Collections.Generic;
-using System.Net.Sockets;
-using UnityEditor.SearchService;
 using UnityEngine;
 
 public class Camara : MonoBehaviour
 {
     [Header("Offsets")]
     [Range(-20, 20)]
-    [SerializeField] private float yOffset;
+    [SerializeField] private float yOffset = 8f;
     [Range(-20, 20)]
-    [SerializeField] private float zOffset;
-    [Header("Zooms")]
+    [SerializeField] private float zOffset = -4f;
+
+    [Header("Zoom")]
     [Range(0, 15)]
-    [SerializeField] private float minZoom = 1;
+    [SerializeField] private float minZoom = 2f;
     [Range(0, 15)]
-    [SerializeField] private float maxZoom = 10;
+    [SerializeField] private float maxZoom = 10f;
+
+    [Header("Modo libre")]
+    [SerializeField] private float walkSpeed = 5f;
+    [SerializeField] private float runSpeed = 10f;
+    [SerializeField] private LayerMask groundMask;
 
     private float scrollWheel;
-    private Transform jugador;
     private Camera cam;
+    private Transform jugador;
+
     void Start()
     {
         jugador = GameObject.FindGameObjectWithTag("Player").transform;
@@ -28,33 +31,50 @@ public class Camara : MonoBehaviour
 
     void Update()
     {
-        WheelInputs();
-        ApplyZoom();
-        MoveCamera();
+        HandleZoom();
+
+        if (GameState.isFreeCameraActive)
+            HandleFreeMovement();
+        else
+            FollowPlayer();
     }
 
-    private void MoveCamera()
+    private void HandleZoom()
     {
-        Vector3 cameraMovement = new Vector3(jugador.position.x, jugador.position.y + yOffset, jugador.position.z + zOffset);
-        transform.position = cameraMovement;
-    }
-    private void WheelInputs()
-    {
-       scrollWheel = Input.GetAxis("Mouse ScrollWheel");
-    }
-    private void ApplyZoom()
-    {
+        scrollWheel = Input.GetAxis("Mouse ScrollWheel");
         if (scrollWheel != 0)
         {
             cam.orthographicSize -= scrollWheel;
-            if (cam.orthographicSize < minZoom)
-            {
-                cam.orthographicSize = minZoom;
-            }
-            else if (cam.orthographicSize > maxZoom)
-            {
-                cam.orthographicSize = maxZoom;
-            }
+            cam.orthographicSize = Mathf.Clamp(cam.orthographicSize, minZoom, maxZoom);
+        }
+    }
+
+    private void FollowPlayer()
+    {
+        Vector3 newPos = new Vector3(
+            jugador.position.x,
+            jugador.position.y + yOffset,
+            jugador.position.z + zOffset
+        );
+        transform.position = newPos;
+    }
+
+    private void HandleFreeMovement()
+    {
+        Vector3 input = new Vector3(Input.GetAxisRaw("Horizontal"), 0, Input.GetAxisRaw("Vertical"));
+        if (input == Vector3.zero) return;
+
+        float speed = Input.GetKey(KeyCode.LeftShift) ? runSpeed : walkSpeed;
+
+        Vector3 direction = transform.forward * input.z + transform.right * input.x;
+        direction.y = 0;
+
+        Vector3 nextPos = transform.position + direction.normalized * speed * Time.deltaTime;
+
+        // Solo avanzar si hay terreno debajo
+        if (Physics.Raycast(nextPos, Vector3.down, 3f, groundMask))
+        {
+            transform.position = nextPos;
         }
     }
 }

@@ -15,6 +15,9 @@ public class Carpenter : MonoBehaviour
 
     public void OpenMenu()
     {
+        GameState.canPlayerMove = false;
+        GameState.isFreeCameraActive = true;
+
         carpenterUI.SetActive(true);
 
         foreach (var parcel in lockedParcels)
@@ -27,8 +30,12 @@ public class Carpenter : MonoBehaviour
         }
     }
 
+
     public void CloseMenu()
     {
+        GameState.canPlayerMove = true;
+        GameState.isFreeCameraActive = false;
+
         carpenterUI.SetActive(false);
 
         foreach (var parcel in lockedParcels)
@@ -40,6 +47,7 @@ public class Carpenter : MonoBehaviour
             }
         }
     }
+
     public void UnlockParcels()
     {
         TurretTile selectedTile = BuildMenu.instance.selectedTile;

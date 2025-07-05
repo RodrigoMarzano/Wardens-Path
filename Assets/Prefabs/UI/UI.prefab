@@ -2847,8 +2847,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2530706499193342101}
-        m_TargetAssemblyTypeName: BuildMenu, Assembly-CSharp
+      - m_Target: {fileID: 4025160527824696033}
+        m_TargetAssemblyTypeName: Blacksmith, Assembly-CSharp
         m_MethodName: CloseMenu
         m_Mode: 1
         m_Arguments:
@@ -8421,6 +8421,7 @@ MonoBehaviour:
   ballistaText: {fileID: 1249330816090006096}
   catapultText: {fileID: 2933543977518808209}
   cannonText: {fileID: 6025334389056788103}
+  blacksmithMenu: {fileID: 7925309194582583056}
   ballistaUpgradeCost: 100
   catapultUpgradeCost: 100
   cannonUpgradeCost: 100
