@@ -22,22 +22,50 @@ public class Camara : MonoBehaviour
     private float scrollWheel;
     private Camera cam;
     private Transform jugador;
+    private bool wasFreeCameraActive = false;
+    private Transform freeCamSpawn;
+
 
     void Start()
     {
         jugador = GameObject.FindGameObjectWithTag("Player").transform;
         cam = GetComponent<Camera>();
+        GameObject spawnObj = GameObject.Find("FreeCamSpawn");
+        if (spawnObj != null)
+            freeCamSpawn = spawnObj.transform;
+        
     }
+
 
     void Update()
     {
         HandleZoom();
 
         if (GameState.isFreeCameraActive)
+        {
+            if (!wasFreeCameraActive)
+            {
+                TeleportToFreeCamSpawn();
+                wasFreeCameraActive = true;
+            }
             HandleFreeMovement();
+        }
         else
+        {
+            wasFreeCameraActive = false;
             FollowPlayer();
+        }
     }
+
+
+    private void TeleportToFreeCamSpawn()
+    {
+        if (freeCamSpawn != null)
+        {
+            transform.position = freeCamSpawn.position;
+        }
+    }
+
 
     private void HandleZoom()
     {
@@ -71,7 +99,7 @@ public class Camara : MonoBehaviour
 
         Vector3 nextPos = transform.position + direction.normalized * speed * Time.deltaTime;
 
-        // Solo avanzar si hay terreno debajo
+        
         if (Physics.Raycast(nextPos, Vector3.down, 3f, groundMask))
         {
             transform.position = nextPos;
