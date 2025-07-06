@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4523036798050361013}
   - component: {fileID: 778103391279147133}
   - component: {fileID: 3761270521856557232}
+  - component: {fileID: 8268466173741042499}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -68,5 +69,19 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4c069ef230f200546910e564ac35764b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  capFrameRate: 1
+  frameRateCap: 60
+--- !u!114 &8268466173741042499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5020767626538328862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694c1c4e5e9dae74a91bfd0fd4823eb1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
