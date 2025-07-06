@@ -14,8 +14,6 @@ public class DayNight : MonoBehaviour
     [SerializeField] private Quaternion rotationNight;
     [SerializeField] private float transitionSpeed;
 
-    [HideInInspector] public bool slected;
-
     public static UnityEvent startNightEvent = new();
     private float timeCount = 0f;
     private bool startNight = false;
@@ -31,7 +29,6 @@ public class DayNight : MonoBehaviour
     }
     private void Update()
     {
-        DayNightMenu();
         if (isTransitioning)
             DayNightCycle();
     }
@@ -65,14 +62,6 @@ public class DayNight : MonoBehaviour
         {
             directionalLight.rotation = target;
             isTransitioning = false;
-        }
-    }
-    private void DayNightMenu()
-    {
-        if (slected)
-        {
-            slected = false;
-            finishDayMenu.SetActive(true);  
         }
     }
 }

@@ -19,13 +19,11 @@ public class MouseInputHandler : MonoBehaviour
     private TurretTile tile = null;
     private Camera cam;
     private Carpenter carpenter;
-    private DayNight dayNight;
     private GameObject clickedObject;
     private List<GameObject> menus = new();
     private void Start()
     {
         carpenter = GetComponent<Carpenter>();
-        dayNight = GetComponent<DayNight>();
         cam = GameObject.Find("Camera").GetComponent<Camera>();
         foreach (Transform t in canvas.transform)
             menus.Add(t.gameObject);
@@ -51,10 +49,10 @@ public class MouseInputHandler : MonoBehaviour
             else if (Physics.Raycast(ray, out RaycastHit hit2, Mathf.Infinity, buildings))
             {
                 clickedObject = hit2.collider.gameObject;
-                if (clickedObject.CompareTag("Save Point"))
-                    dayNight.slected = true;
                 if (clickedObject.CompareTag("Carpenter"))
                     carpenter.OpenMenu();
+                if (clickedObject.CompareTag("Save Point"))
+                    menus.FirstOrDefault(m => m.name == "DayNight").SetActive(true);
                 if (clickedObject.CompareTag("Blacksmith"))
                     menus.FirstOrDefault(m => m.name == "Blacksmith").SetActive(true);
             }
@@ -83,12 +81,31 @@ public class MouseInputHandler : MonoBehaviour
             if (hovered.TryGetComponent<TurretTile>(out TurretTile tile))
             {
                 this.tile = tile;
-                if (tile.isUp && !tile.isSelected)
-                    tile.onColorChange.Invoke(ColorState.Hovering);
+                switch (tile.CurrentState)
+                {
+                    case TileState.Unlocked:
+                        if (!GameState.isFreeCameraActive)
+                            tile.SetState(TileState.Hovering);
+                        break;
+                    case TileState.Purchasable:
+                        tile.SetState(TileState.HoveringPurchase);
+                        break;
+                    default:
+                        break;
+                }
             }
         }
         else if (tile != null)
-            if (!tile.isForcedHover && !tile.isSelected)
-                tile.onColorChange?.Invoke(ColorState.Default);
+            switch (tile.CurrentState)
+            {
+                case TileState.Hovering:
+                    tile.SetState(TileState.Unlocked);
+                    break;
+                case TileState.HoveringPurchase:
+                    tile.SetState(TileState.Purchasable);
+                    break;
+                default:
+                    break;
+            }
     }
 }

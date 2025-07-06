@@ -3226,7 +3226,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 695880025749896791}
         m_TargetAssemblyTypeName: Carpenter, Assembly-CSharp
-        m_MethodName: UnlockParcels
+        m_MethodName: UnlockTile
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -8456,7 +8456,6 @@ MonoBehaviour:
   rotationDay: {x: 0.40821806, y: -0.2345697, z: 0.109381706, w: 0.875426}
   rotationNight: {x: 0.033414394, y: -0.6421758, z: 0.028038004, w: 0.76531535}
   transitionSpeed: 0.2
-  slected: 0
 --- !u!1 &9061993549893111498
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class TurretTile : MonoBehaviour
@@ -8,83 +9,89 @@ public class TurretTile : MonoBehaviour
     [Header("Visuals")]
     [SerializeField] private Color hoverColor;
     [SerializeField] private Color selectedColor;
+    [SerializeField] private Color purchasableColor;
     [SerializeField] private bool startUnlocked = false;
+    
+    public bool StartUnlocked => startUnlocked;
+    [HideInInspector] public TileState CurrentState { get; private set; } = TileState.Locked;
+    [HideInInspector] public Turrets Turret { get; private set; }
+    [HideInInspector] public bool IsOccupied { get; private set; } = false;
 
-    [HideInInspector] public Action<ColorState> onColorChange;
-    [HideInInspector] public bool isOccupied = false;
-    [HideInInspector] public bool isSelected = false;
-    [HideInInspector] public bool isForcedHover = false;
-    [HideInInspector] public bool isUp = false;
     private Vector3 buildingOffset = Vector3.up * 0.25f;
     private MeshRenderer meshRenderer;
-    private Turrets turret;
     private Color defaultColor;
 
     private void Start()
     {
-        if (meshRenderer == null)
-            meshRenderer = GetComponent<MeshRenderer>();
+        meshRenderer = GetComponent<MeshRenderer>();
         defaultColor = meshRenderer.material.color;
-        onColorChange += HoverHandler;
-        if (startUnlocked)
-            UnlockVisual();
+        if (StartUnlocked)
+            UnlockTile();
     }
-    private void HoverHandler(ColorState state)
+    private void ChangeColor(TileState state)
     {
         switch (state)
         {
-            case ColorState.Selected:
-                meshRenderer.material.color = selectedColor;
-                break;
-            case ColorState.Hovering:
-                meshRenderer.material.color = hoverColor;
-                break;
-            case ColorState.Default:
+            case TileState.Unlocked:
                 meshRenderer.material.color = defaultColor;
                 break;
-            default:
+            case TileState.Hovering:
+                meshRenderer.material.color = hoverColor;
+                break;
+            case TileState.Selected:
+                meshRenderer.material.color = selectedColor;
+                break;
+            case TileState.Purchasable:
+                meshRenderer.material.color = purchasableColor;
+                break;
+            case TileState.HoveringPurchase:
+                meshRenderer.material.color = hoverColor;
+                break;
+            case TileState.SelectedPurchase:
+                meshRenderer.material.color = selectedColor;
+                break;
+            case TileState.Locked:
                 meshRenderer.material.color = defaultColor;
                 break;
         }
     }
+    public void SetState(TileState newState)
+    {
+        if (CurrentState == newState) return;
+        CurrentState = newState;
+        ChangeColor(newState);
+    }
     public void PlaceBuilding(GameObject turretPrefab)
     {
-        if (isOccupied || turretPrefab == null) return;
+        if (IsOccupied || turretPrefab == null) return;
 
         Turrets t = turretPrefab.GetComponent<Turrets>();
         if (t == null) return;
 
         Vector3 placementPos = transform.position + buildingOffset;
-        turret = t.TryBuild(placementPos);
-        if (turret != null)
-            isOccupied = true;
+        Turret = t.TryBuild(placementPos);
+        if (Turret != null)
+            IsOccupied = true;
     }
     public void DestroyBuilding()
     {
-        ResourceManager.Instance.AddGold(turret.GoldSpent * .8f);
-        Destroy(turret.gameObject);
-        isOccupied = false;
+        ResourceManager.Instance.AddGold(Turret.GoldSpent * .8f);
+        Destroy(Turret.gameObject);
+        IsOccupied = false;
     }
-    public float ReturnUpgradePrice()
-    {
-        return turret.UpgradePrice;
-    }
-    public void Upgrade()
-    {
-        turret.Upgrade();
-    }
-    public void UnlockVisual()
+    public void UnlockTile()
     {
         transform.localScale = new Vector3(0.87f, 1.6f, 0.87f);
-        onColorChange?.Invoke(ColorState.Default);
-        isForcedHover = false;
-        isOccupied = false;
-        isUp = true;
+        SetState(TileState.Unlocked);
     }
 }
-public enum ColorState
+public enum TileState
 {
-    Selected,
+    Unlocked,
     Hovering,
-    Default
+    Selected,
+    Purchasable,
+    HoveringPurchase,
+    SelectedPurchase,
+    Locked
 }

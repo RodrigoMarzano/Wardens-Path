@@ -29,41 +29,56 @@ public class BuildMenu : MonoBehaviour
     }
     private void UpdateUpgradePrice()
     {
-        float price = selectedTile.ReturnUpgradePrice();
+        float price = selectedTile.Turret.UpgradePrice;
         upgradeGold.text = $"{price}";
     }
     public void OpenMenu(TurretTile tile)
     {
-        if (selectedTile != null)
-            selectedTile.onColorChange.Invoke(ColorState.Default);
+        if (selectedTile != null) 
+            switch (selectedTile.CurrentState)
+            {
+                case TileState.Selected:
+                    selectedTile.SetState(TileState.Unlocked);
+                    break;
+                case TileState.SelectedPurchase:
+                    selectedTile.SetState(TileState.Purchasable);
+                    break;
+                default:
+                    break;
+            }
         selectedTile = tile;
-        selectedTile.isSelected = true;
-        selectedTile.onColorChange.Invoke(ColorState.Selected);
-        if (!tile.isUp)
-            return;
-        if (selectedTile.isOccupied)
+        if (tile.CurrentState == TileState.Hovering)
         {
-            UpdateUpgradePrice();
-            upgradeMenu.SetActive(true);
+            if (selectedTile.IsOccupied)
+            {
+                UpdateUpgradePrice();
+                upgradeMenu.SetActive(true);
+            }
+            else
+                buyMenu.SetActive(true);
         }
-        else
-            buyMenu.SetActive(true);
+        switch (tile.CurrentState)
+        {
+            case TileState.Hovering:
+                tile.SetState(TileState.Selected);
+                break;
+            case TileState.HoveringPurchase:
+                tile.SetState(TileState.SelectedPurchase);
+                break;
+            default:
+                break;
+        }
     }
-
     public void CloseMenu()
     {
         if (selectedTile != null)
-        {
-            selectedTile.onColorChange.Invoke(ColorState.Default);
-            selectedTile.isSelected = false;
-        }
+            selectedTile.SetState(TileState.Unlocked);
         upgradeMenu.SetActive(false);
         buyMenu.SetActive(false);
     }
-
     public void Upgrade()
     {
-        selectedTile.Upgrade();
+        selectedTile.Turret.Upgrade();
         UpdateUpgradePrice();
     }
     public void DestroyBuilding()
@@ -76,13 +91,11 @@ public class BuildMenu : MonoBehaviour
         selectedTile.PlaceBuilding(ballistaPrefab);
         CloseMenu();
     } 
-
     public void BuildCatapult()
     {
         selectedTile.PlaceBuilding(catapultPrefab);
         CloseMenu();
     }
-
     public void BuildCannon()
     {
         selectedTile.PlaceBuilding(cannonPrefab);
@@ -92,5 +105,4 @@ public class BuildMenu : MonoBehaviour
     {
         CloseMenu();
     }
-
 }

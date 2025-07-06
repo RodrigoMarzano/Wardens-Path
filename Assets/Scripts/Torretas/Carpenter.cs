@@ -6,13 +6,13 @@ using UnityEngine;
 public class Carpenter : MonoBehaviour
 {
     [SerializeField] private GameObject carpenterUI;
-    private List<TurretTile> lockedParcels;
+    private List<TurretTile> lockedTiles;
     private void Start()
     {
         GameObject scafolding = GameObject.Find("TurretTiles");
-        lockedParcels = new List<TurretTile>(scafolding.GetComponentsInChildren<TurretTile>());
+        lockedTiles = new List<TurretTile>(scafolding.GetComponentsInChildren<TurretTile>());
+        lockedTiles = lockedTiles.Where(t => !t.StartUnlocked).ToList();
     }
-
     public void OpenMenu()
     {
         GameState.canPlayerMove = false;
@@ -20,17 +20,9 @@ public class Carpenter : MonoBehaviour
 
         carpenterUI.SetActive(true);
 
-        foreach (var parcel in lockedParcels)
-        {
-            if (parcel != null && !parcel.isUp)
-            {
-                parcel.onColorChange.Invoke(ColorState.Hovering);
-                parcel.isForcedHover = true;
-            }
-        }
+        lockedTiles.Where(t => t != null && t.CurrentState == TileState.Locked).ToList()
+            .ForEach(t => t.SetState(TileState.Purchasable));
     }
-
-
     public void CloseMenu()
     {
         GameState.canPlayerMove = true;
@@ -38,26 +30,19 @@ public class Carpenter : MonoBehaviour
 
         carpenterUI.SetActive(false);
 
-        foreach (var parcel in lockedParcels)
-        {
-            if (parcel != null)
-            {
-                parcel.onColorChange.Invoke(ColorState.Default);
-                parcel.isSelected = true;
-            }
-        }
+        lockedTiles.Where(t => t != null).ToList().ForEach(t => t.SetState(TileState.Locked));
     }
-
-    public void UnlockParcels()
+    public void UnlockTile()
     {
-        TurretTile selectedTile = BuildMenu.instance.selectedTile;
-        if (!lockedParcels.Contains(selectedTile))
+        TurretTile tile = BuildMenu.instance.selectedTile;
+        if (!lockedTiles.Contains(tile))
             return;
         if (ResourceManager.Instance.TrySpendWood(40))
         {
-            selectedTile.UnlockVisual(); 
-            selectedTile.isSelected = true;
-            CloseMenu();
+            tile.UnlockTile();
+            lockedTiles.Remove(tile);
+            if (lockedTiles.Count == 0)
+                CloseMenu();
         }
     }
 }
